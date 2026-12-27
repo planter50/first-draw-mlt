@@ -1,0 +1,846 @@
+# exam | How the MLT exam works
+> Facts checked in December 2026. Confirm the details at ascp.org before you apply.
+## At a glance
+| | |
+| **Name** | Medical Laboratory Technician, **MLT(ASCP)**, from the ASCP Board of Certification |
+| **Questions** | 100, all multiple choice with one best answer |
+| **Time** | 2 hours and 30 minutes, so 90 seconds for each question |
+| **Type** | Computer adaptive. A right answer brings a harder question, and a wrong one an easier question |
+| **Passing** | **400** on a scale from 100 to 999 |
+| **Fee** | $235 for the application in 2026 |
+| **Tools** | An on-screen calculator. This site has one too, in the practice exam |
+| **Result** | Pass or fail on the screen for most people, and the official report by email within four business days |
+| **Good for** | 3 years. Renew with 36 continuing education points |
+## What is on it
+| Area | Share | Where on this site |
+| **Blood banking** | 15 to 20% | Unit 6, start of Unit 7 |
+| **Chemistry** | 20 to 25% | Units 4 and 5 |
+| **Hematology** | 20 to 25% | Units 2 and 3 |
+| **Microbiology** | 15 to 20% | End of Unit 8, and Unit 9 |
+| **Urine and body fluids** | 5 to 10% | Unit 8 |
+| **Immunology** | 5 to 10% | End of Unit 7, start of Unit 8 |
+| **Laboratory operations** | 5 to 10% | Unit 1 |
+These come from the ASCP content guideline of July 2025.
+## Your two and a half hours
+- You cannot skip a question. Choose an answer, **flag** it, and come back at the end.
+- A hard question can be a good sign: the test gives it to people who do well.
+- Some questions are only being tried out and do not count. You cannot tell which.
+- Read the **units** and the **reference range** in the question first.
+- Change an answer only if you can say why.
+## Who may take it
+| Route | You need |
+| **1** | An associate degree or 60 semester hours, and an MLT program accredited by NAACLS or ABHES within the last 5 years |
+| **2** | An associate degree or 60 semester hours with 6 in chemistry and 6 in biology, and 3 years of laboratory work in all main areas |
+| **3** | The same credits, and the 50-week U.S. military medical laboratory course within the last 10 years |
+There are separate rules for the international credential, MLT(ASCPi). Check your route with the eligibility tool on ascp.org.
+!! California uses the MLT exam for its state license as well. People who take it for the license alone get a shorter form: 80 questions in 2 hours.
+## If you do not pass
+You can apply again. ASCP allows up to five tries on one route. Your score report shows how you did in each area. Copy the weak ones into [Practice](#/practice).
+
+# start | New to the laboratory? Start here
+> You can use this site without having seen an analyzer. Learn these words first.
+## What the laboratory does
+About seven of ten medical decisions lean on a laboratory result. A technician makes sure that the sample is right, the machine is right and the number makes sense.
+## Words you will see everywhere
+[cards]
+Specimen or sample :: What was taken from the patient: blood, urine, a swab.
+Whole blood :: Blood with everything in it.
+Plasma :: The yellow liquid of blood that was **kept from clotting**.
+Serum :: The yellow liquid that is left **after clotting**. It has no fibrinogen.
+Additive :: A chemical in the tube, such as EDTA or heparin.
+Analyte :: What you want to measure, such as glucose.
+Reagent :: A chemical that makes the test work.
+Control :: A sample with a known value. You run it to check the test.
+Calibrator :: A sample with an exact value. The machine uses it to set its scale.
+Reference range :: The values found in 95% of healthy people.
+Critical value :: So far from normal that somebody must be phoned now.
+Antigen :: A marker on a cell or germ.
+Antibody :: A protein that recognizes one antigen.
+Titer :: How far you can dilute a sample until it stops reacting.
+Culture :: Letting germs grow so that you can see and name them.
+## Six departments
+- **Hematology** counts cells and looks at them.
+- **Chemistry** measures what is dissolved in blood.
+- **Blood bank** finds blood that is safe for each patient.
+- **Microbiology** grows germs, names them and tests drugs on them.
+- **Immunology** looks for antibodies.
+- **Urinalysis** tests urine and other fluids.
+## Letters that come up all day
+| | |
+| **CBC** | Complete blood count |
+| **BMP, CMP** | Basic and comprehensive metabolic panel |
+| **PT, aPTT** | Two clotting tests |
+| **DAT, IAT** | Direct and indirect antiglobulin test |
+| **UA** | Urinalysis |
+| **QC** | Quality control |
+| **STAT** | At once |
+The [glossary](#/glossary) has all the others.
+## Where to begin
+Start with [lesson 1.1](#/learn/draw), or take the first check-up. If your course is about one area at the moment, begin there. The units do not depend on each other much.
+
+# ranges | Reference ranges and critical values
+> For adults. Every laboratory sets its own, so expect small differences. On the exam, the ranges are often printed with the question.
+## Hematology
+| Test | Normal | Phone it at |
+| **WBC** | 4.5 to 11.5 ×10³/µL | under 2 or over 30, new blasts |
+| **RBC** | men 4.6 to 6.0, women 4.0 to 5.4 ×10⁶/µL | |
+| **Hemoglobin** | men 14 to 18, women 12 to 15 g/dL | under 7 or over 20 |
+| **Hematocrit** | men 40 to 54%, women 35 to 49% | under 21% or over 60% |
+| **MCV** | 80 to 100 fL | |
+| **MCH** | 26 to 32 pg | |
+| **MCHC** | 32 to 36 g/dL | Over 37: check the sample |
+| **RDW** | 11.5 to 14.5% | |
+| **Platelets** | 150 to 450 ×10³/µL | under 50 for a new patient, or over 1,000 |
+| **Reticulocytes** | 0.5 to 1.5% | |
+| **ESR** | men up to 15, women up to 20 mm in one hour | |
+## The differential
+| Cell | Percent | Absolute, ×10³/µL |
+| **Neutrophils** | 50 to 70 | 1.8 to 7.8 |
+| **Bands** | 0 to 5 | 0 to 0.7 |
+| **Lymphocytes** | 20 to 40 | 1.0 to 4.8 |
+| **Monocytes** | 3 to 10 | 0.1 to 0.8 |
+| **Eosinophils** | 1 to 4 | 0 to 0.45 |
+| **Basophils** | 0 to 1 | 0 to 0.2 |
+## Clotting
+| Test | Normal | Phone it at |
+| **PT** | 11 to 13 s | INR over 5 |
+| **aPTT** | 25 to 35 s | over 100 s |
+| **Thrombin time** | 14 to 19 s | |
+| **Fibrinogen** | 200 to 400 mg/dL | under 100 |
+| **D-dimer** | under 500 ng/mL FEU | |
+## Chemistry
+| Test | Normal | Phone it at |
+| **Sodium** | 136 to 145 mmol/L | under 120 or over 160 |
+| **Potassium** | 3.5 to 5.1 mmol/L | under 2.8 or over 6.2 |
+| **Chloride** | 98 to 107 mmol/L | |
+| **Total CO2** | 22 to 29 mmol/L | under 10 or over 40 |
+| **Glucose, fasting** | 70 to 99 mg/dL | under 45 or over 500 |
+| **BUN** | 6 to 20 mg/dL | |
+| **Creatinine** | 0.6 to 1.2 mg/dL | |
+| **Calcium** | 8.6 to 10.2 mg/dL | under 6.5 or over 13 |
+| **Phosphorus** | 2.5 to 4.5 mg/dL | under 1.0 |
+| **Magnesium** | 1.6 to 2.6 mg/dL | under 1.0 or over 4.7 |
+| **Total protein** | 6.4 to 8.3 g/dL | |
+| **Albumin** | 3.5 to 5.0 g/dL | |
+| **Total bilirubin** | 0.2 to 1.2 mg/dL | over 15 in a newborn |
+| **ALT, AST** | 7 to 56, 10 to 40 U/L | |
+| **ALP** | 40 to 130 U/L | |
+| **Uric acid** | 3.5 to 7.2 mg/dL | |
+| **Lactate** | 0.5 to 2.0 mmol/L | over 4 |
+| **TSH** | 0.4 to 4.0 mIU/L | |
+| **Osmolality** | 275 to 295 mOsm/kg | under 250 or over 325 |
+## Arterial blood gas
+| Test | Normal | Phone it at |
+| **pH** | 7.35 to 7.45 | under 7.20 or over 7.60 |
+| **pCO2** | 35 to 45 mmHg | under 20 or over 60 |
+| **HCO3** | 22 to 26 mmol/L | under 10 or over 40 |
+| **pO2** | 80 to 100 mmHg | under 40 |
+| **O2 saturation** | 95% or more | |
+## Spinal fluid
+| Test | Normal |
+| **Cells** | 0 to 5 white cells per µL, no red cells |
+| **Glucose** | 50 to 80 mg/dL, about 60% of the blood glucose |
+| **Protein** | 15 to 45 mg/dL |
+
+# formulas | Formulas
+> Learn these by heart. The exam gives you a calculator, but not the formula.
+## Hematology
+| What | Formula |
+| **MCV** (fL) | Hct × 10 ÷ RBC |
+| **MCH** (pg) | Hgb × 10 ÷ RBC |
+| **MCHC** (g/dL) | Hgb × 100 ÷ Hct |
+| **Rule of three** | RBC × 3 = Hgb, and Hgb × 3 = Hct, within 3 |
+| **Corrected WBC** | WBC × 100 ÷ (100 + nucleated red cells) |
+| **Absolute count** | WBC × percent ÷ 100 |
+| **Corrected reticulocytes** | Retic % × Hct ÷ 45 |
+| **Production index (RPI)** | Corrected retic ÷ days of maturation: 1 at Hct 45, 1.5 at 35, 2 at 25, 2.5 at 15 |
+| **Hemocytometer** | Cells × dilution ÷ (squares in mm² × 0.1) |
+| **Platelet estimate** | Average per oil field × 20,000 |
+| **Mentzer index** | MCV ÷ RBC. Under 13: thalassemia. Over 13: iron deficiency |
+| **INR** | (patient PT ÷ mean normal PT) to the power of ISI |
+## Chemistry
+| What | Formula |
+| **Beer's law** | Unknown = A of unknown ÷ A of standard × standard |
+| **Anion gap** | Na - (Cl + HCO3). Normal 7 to 16 |
+| **Osmolality** | 2 × Na + glucose ÷ 18 + BUN ÷ 2.8 |
+| **Osmolal gap** | Measured - calculated. Normal under 10 |
+| **LDL (Friedewald)** | Total - HDL - triglycerides ÷ 5. Not over 400 |
+| **Corrected calcium** | Ca + 0.8 × (4 - albumin) |
+| **Transferrin saturation** | Iron ÷ TIBC × 100 |
+| **Indirect bilirubin** | Total - direct |
+| **Creatinine clearance** | U × V ÷ P, with V in mL per minute. × 1.73 ÷ body surface |
+| **Average glucose from A1c** | 28.7 × A1c - 46.7 |
+| **pH** | 6.1 + log (HCO3 ÷ (0.03 × pCO2)). Normal ratio 20 to 1 |
+## Quality and tests
+| What | Formula |
+| **CV** | SD ÷ mean × 100 |
+| **z score (SDI)** | (value - mean) ÷ SD |
+| **Sensitivity** | TP ÷ (TP + FN) |
+| **Specificity** | TN ÷ (TN + FP) |
+| **Positive predictive value** | TP ÷ (TP + FP) |
+| **Negative predictive value** | TN ÷ (TN + FN) |
+## Solutions
+| What | Formula |
+| **Dilution** | Sample ÷ total volume |
+| **Series** | Multiply all the dilutions |
+| **Change of strength** | C1 × V1 = C2 × V2 |
+| **Molarity** | Grams ÷ (molecular weight × liters) |
+| **Normality** | Molarity × valence |
+| **Percent (w/v)** | Grams in 100 mL |
+| **°F and °C** | °F = °C × 1.8 + 32 |
+| **RCF** (g) | 1.118 × 10⁻⁵ × radius in cm × rpm² |
+## Blood bank and micro
+| What | Formula |
+| **RhIG vials** | Fetal cells % × 50 ÷ 30, round to the nearest, + 1 |
+| **Units to screen** | Units needed ÷ share of donors without the antigen |
+| **Colony count** | Colonies × 1,000 for a 0.001 mL loop, × 100 for 0.01 mL |
+| **Parasitemia** | Infected cells ÷ cells counted × 100 |
+
+# tubes | Tubes and order of draw
+> "Stop Light Red, Stay Put, Green Light Go": sterile, light blue, red, SST, PST, green, lavender, gray.
+## In this order
+| Tube | Additive | Used for | Mix |
+| **Blood culture** | Broth with SPS | Culture. Aerobic bottle first with a butterfly | 8 to 10 times |
+| **Light blue** | Sodium citrate 3.2%, 1 to 9 | PT, aPTT, D-dimer, fibrinogen, factors | 3 to 4 |
+| **Red** | None in glass, clot activator in plastic | Drug levels, serology | 0 in glass, 5 in plastic |
+| **Gold or tiger** | Clot activator and gel | Most chemistry | 5 |
+| **Green** | Heparin, with or without gel | Urgent chemistry, ammonia | 8 to 10 |
+| **Lavender or pink** | EDTA | CBC, A1c, ESR. Pink for the blood bank | 8 to 10 |
+| **Gray** | Fluoride and oxalate | Glucose, lactate, alcohol | 8 to 10 |
+Royal blue is for trace metals, and yellow with ACD is for HLA and DNA.
+## What goes wrong
+| Problem | What it does |
+| **Hemolysis** | Up: potassium, LD, AST, magnesium, phosphorus, iron. Down: haptoglobin |
+| **Lipemia** | Up: hemoglobin, MCHC. Down: sodium on indirect electrodes |
+| **EDTA in the wrong tube** | Up: potassium. Down: calcium, ALP, iron |
+| **Tourniquet too long** | Up: protein, calcium, cells, cholesterol, potassium |
+| **Drip in the same arm** | Up: what is in the fluid. Down: all the rest |
+| **No spin for hours** | Up: potassium, phosphorus, LD, ammonia. Down: glucose, bicarbonate |
+| **Short light blue tube** | Long PT and aPTT |
+| **Air in a gas syringe** | Up: pO2, pH. Down: pCO2 |
+## Special handling
+| How | Which |
+| **On ice** | Ammonia, lactate, blood gas that must wait, ACTH |
+| **Warm, 37 °C** | Cold agglutinins, cryoglobulins, cryofibrinogen |
+| **Away from light** | Bilirubin, vitamin A, B6, carotene, porphyrins |
+| **Chain of custody** | Legal alcohol and drug tests |
+
+# westgard | Quality control
+> A control answers one question: can I trust the patient results of this run?
+## Westgard rules
+| Rule | What happened | Error |
+| **1-2s** | One control past 2 SD | Warning. Look at the others |
+| **1-3s** | One control past 3 SD | Random |
+| **2-2s** | Two in a row past 2 SD, same side | Systematic |
+| **R-4s** | One past +2 SD and one past -2 SD in one run | Random |
+| **4-1s** | Four in a row past 1 SD, same side | Systematic |
+| **10-x** | Ten in a row on one side of the mean | Systematic |
+## Random or systematic?
+| | Random | Systematic |
+| **Looks like** | Scatter in both directions | A shift or a trend |
+| **Shows as** | A larger SD | A moved mean |
+| **Causes** | Bubbles, bad pipetting, voltage, mixing | New lot, bad calibration, old lamp or reagent, temperature |
+## What to do when a control fails
+1. **Stop.** Hold the patient results.
+2. Look: lot, date, level, bubbles, volume, flags.
+3. Run the control again. Then a fresh vial.
+4. New reagent, then calibrate, then maintenance.
+5. When it is in range, run the patients again.
+6. Write down what you did.
+## Checks that do not need a control
+- **Delta check**: against the last result of the patient.
+- **Limits**: a potassium of 14 cannot be alive.
+- **Do the numbers fit together?** Rule of three, anion gap, total and direct bilirubin.
+- **Proficiency testing**: unknown samples, three times a year. Treat them like patients, and never talk to another lab about them.
+
+# morph | Cells on a smear
+> The shape often gives the diagnosis before any other test does.
+## Red cells
+| Cell | Think of |
+| **Spherocyte** | Hereditary spherocytosis (DAT negative), immune hemolysis (DAT positive), burns |
+| **Schistocyte** | DIC, TTP, HUS, artificial valve |
+| **Target cell** | Thalassemia, HbC, liver disease, no spleen |
+| **Sickle cell** | SS, SC, S with thalassemia |
+| **Teardrop** | Myelofibrosis, marrow invasion |
+| **Elliptocyte** | Hereditary elliptocytosis, iron deficiency (pencil cells) |
+| **Burr cell (echinocyte)** | Uremia, or a smear made too late |
+| **Acanthocyte** | Liver disease, abetalipoproteinemia |
+| **Stomatocyte** | Alcohol, Rh null, artifact |
+| **Bite cell** | G6PD deficiency |
+| **Macro-ovalocyte** | B12 or folate deficiency |
+| **Rouleaux** | Myeloma, inflammation. Goes away with saline |
+| **Clumps** | Cold agglutinins. Go away with warmth |
+## In red cells
+| Inclusion | Made of | Think of |
+| **Howell-Jolly body** | DNA | No spleen |
+| **Basophilic stippling** | RNA | Lead, thalassemia |
+| **Pappenheimer bodies** | Iron | Sideroblastic anemia. Prove it with Prussian blue |
+| **Heinz body** | Broken hemoglobin | G6PD. Only with a stain on living cells |
+| **Cabot ring** | Rest of the spindle | Megaloblastic anemia |
+| **HbC crystal** | Hemoglobin C | HbC disease. A bar of gold |
+| **Rings** | Parasite | Malaria, *Babesia* |
+## White cells
+| Finding | Think of |
+| **Left shift, toxic granules, Döhle bodies** | Bacterial infection |
+| **Hypersegmented** | B12 or folate deficiency |
+| **Two lobes** | Pelger-Huët, or myelodysplasia if new |
+| **Giant granules** | Chédiak-Higashi |
+| **Large blue patches and giant platelets** | May-Hegglin |
+| **Reactive lymphocytes** | EBV, CMV, other viruses |
+| **Smudge cells** | CLL |
+| **Auer rods** | AML. Many of them: promyelocytic |
+| **Hairy edges** | Hairy cell leukemia, TRAP positive |
+| **Folded, "brain-like" nucleus** | Sézary syndrome |
+## Special stains
+| Stain | Positive in |
+| **Myeloperoxidase, Sudan black B** | Myeloid blasts |
+| **Nonspecific esterase** | Monocytes |
+| **PAS** | Lymphoblasts (blocks), erythroleukemia |
+| **TRAP** | Hairy cells |
+| **LAP** | High in infection, low in CML |
+| **Prussian blue** | Iron |
+
+# anemia | Anemias side by side
+> Two questions first: what is the MCV, and does the marrow answer?
+## Small cells
+| | Ferritin | Iron | TIBC | RDW | Clue |
+| **Iron deficiency** | Low | Low | High | High | Pencil cells, high platelets |
+| **Chronic disease** | High or normal | Low | Low | Normal | Known inflammation |
+| **Thalassemia trait** | Normal | Normal | Normal | Normal | High RBC, target cells |
+| **Sideroblastic** | High | High | Low or normal | High | Ringed sideroblasts, two sizes of cells |
+## Large cells
+| | Methylmalonic acid | Homocysteine | Clue |
+| **B12 deficiency** | High | High | Nerve damage, hypersegmented cells |
+| **Folate deficiency** | Normal | High | Poor diet, alcohol, pregnancy |
+| **Liver, alcohol** | Normal | Normal or high | Round macrocytes, target cells |
+## Hemolysis
+| | Clue |
+| **Signs of all of them** | High retics, LD and indirect bilirubin, low haptoglobin |
+| **Hereditary spherocytosis** | Spherocytes, MCHC over 36, DAT negative |
+| **Warm autoimmune** | Spherocytes, DAT with IgG |
+| **Cold agglutinin disease** | Clumps, DAT with C3 |
+| **G6PD deficiency** | Bite cells, Heinz bodies, after a drug or beans |
+| **Sickle cell disease** | Sickle cells, HbS over 80%, no HbA |
+| **PNH** | CD55 and CD59 missing, dark morning urine, clots |
+| **Fragmentation** | Schistocytes, low platelets |
+## Hemoglobin bands
+| pH | From the start toward the anode |
+| **Alkaline (8.6)** | First C, E, O and A2 together, next S, D and G, next F, last A |
+| **Acid (6.2)** | C and S stand alone. A, D, E, G, O run together |
+
+| Type | Bands |
+| **AS** | A about 60%, S about 40% |
+| **SS** | S over 80%, some F, no A |
+| **SC** | S and C half and half |
+| **Beta thalassemia minor** | A2 over 3.5% |
+| **Beta thalassemia major** | Mostly F |
+
+# clot | Clotting tests side by side
+> PT is outside, aPTT is inside, and both meet at factor X.
+## Which factors
+| Test | Factors |
+| **PT** | VII, X, V, II, I |
+| **aPTT** | XII, XI, IX, VIII, X, V, II, I |
+| **Thrombin time** | I |
+| **None of them** | XIII, platelets, von Willebrand factor (unless VIII is low as well) |
+## Read the pattern
+| | PT | aPTT | Platelets | Fibrinogen |
+| **Hemophilia A or B** | Normal | Long | Normal | Normal |
+| **von Willebrand disease** | Normal | Normal or long | Normal | Normal |
+| **Warfarin, vitamin K lack** | Long | Normal, later long | Normal | Normal |
+| **Liver disease** | Long | Long | Low or normal | Low late |
+| **DIC** | Long | Long | Low | Low, D-dimer very high |
+| **Heparin** | Normal | Long | Normal | Normal, long thrombin time |
+| **Lupus anticoagulant** | Normal | Long, no correction | Normal | Normal |
+| **TTP, HUS** | Normal | Normal | Low | Normal |
+| **Factor XIII** | Normal | Normal | Normal | Normal |
+## Platelet aggregation
+| | ADP, collagen, epinephrine | Ristocetin |
+| **Normal** | Yes | Yes |
+| **Glanzmann** (IIb/IIIa) | No | Yes |
+| **Bernard-Soulier** (Ib) | Yes | No, and normal plasma does not help |
+| **von Willebrand** | Yes | No, and normal plasma helps |
+| **Aspirin** | Weak, none with arachidonic acid | Yes |
+## Drugs
+| Drug | Test | Antidote |
+| **Warfarin** | INR | Vitamin K, prothrombin complex |
+| **Heparin** | aPTT, anti-Xa | Protamine |
+| **Low molecular weight heparin** | Anti-Xa if needed | Protamine, in part |
+| **Dabigatran** | Thrombin time shows it | Idarucizumab |
+| **Apixaban, rivaroxaban** | Special anti-Xa | Andexanet alfa or prothrombin complex |
+
+# bbank | Blood bank
+> Types, antibodies and which unit goes to whom.
+## ABO
+| Type | On the cells | In the plasma | Red cells from | Plasma from |
+| **O** | H only | Anti-A, anti-B, anti-A,B | O | O, A, B, AB |
+| **A** | A | Anti-B | A, O | A, AB |
+| **B** | B | Anti-A | B, O | B, AB |
+| **AB** | A and B | None | All | AB |
+## Rh names
+| Fisher-Race | Wiener | | Fisher-Race | Wiener |
+| **DCe** | R1 | | **dCe** | r' |
+| **DcE** | R2 | | **dcE** | r'' |
+| **Dce** | R0 | | **dce** | r |
+| **DCE** | Rz | | **dCE** | ry |
+## The antibodies that count
+| System | Class | Best at | Ficin | Remember |
+| **Rh** (D, C, E, c, e) | IgG | AHG, 37 °C | Stronger | E and c travel together |
+| **Kell** (K) | IgG | AHG | Same | Stops the baby's marrow. DTT destroys it |
+| **Duffy** (Fya, Fyb) | IgG | AHG | Destroyed | Door for *P. vivax* |
+| **Kidd** (Jka, Jkb) | IgG | AHG | Stronger | Hides and comes back |
+| **MNS** (M, N) | IgM | Cold | Destroyed | M is usually harmless |
+| **MNS** (S, s) | IgG | AHG | S variable | Can harm |
+| **Lewis** | IgM | Cold | Stronger | Taken up from plasma. Often in pregnancy |
+| **P1** | IgM | Cold | Stronger | Neutralized by pigeon eggs |
+| **I** | IgM | Cold | Stronger | *Mycoplasma* |
+| **i** | IgM | Cold | Stronger | Mononucleosis. Cord cells |
+## Who lacks the antigen?
+| Antigen | Negative donors |
+| **D** | 15% |
+| **C** | 32% |
+| **E** | 71% |
+| **c** | 20% |
+| **e** | 2% |
+| **K** | 91% |
+| **Fya** | 34% |
+| **Jka** | 23% |
+| **S** | 45% |
+These are for donors of European descent. The Duffy numbers are very different in Black donors: about 90% lack Fya.
+## Which phase, which kind
+| Reaction | Think of |
+| **Immediate spin only** | Cold IgM: M, N, Lewis, P1, I |
+| **37 °C and AHG** | Rh and other IgG |
+| **AHG only** | Kell, Kidd, Duffy, S, s |
+| **All cells, autocontrol negative** | Antibody to a very common antigen, or several antibodies |
+| **All cells, autocontrol positive** | Autoantibody |
+| **Shiny, "stacked"** | Rouleaux. Saline replacement |
+
+# comps | Components, donors and reactions
+> Temperature, time and what each product is for.
+## Products
+| Product | Keep at | For how long | Raises |
+| **Red cells, AS-1, 3, 5, 7** | 1 to 6 °C | 42 days | Hgb by 1 g/dL, Hct by 3% |
+| **Red cells, CPDA-1** | 1 to 6 °C | 35 days | The same |
+| **Washed red cells** | 1 to 6 °C | 24 hours | The same, a bit less |
+| **Frozen red cells** | -65 °C or colder | 10 years, 24 hours once thawed | The same |
+| **Irradiated red cells** | 1 to 6 °C | 28 days or the old date, whichever comes first | The same |
+| **Platelets** | 20 to 24 °C, moving | 5 days, or 7 with testing | Count by 30 to 60 ×10³ |
+| **Fresh frozen plasma** | -18 °C or colder | 1 year, 24 hours once thawed | All factors |
+| **Cryoprecipitate** | -18 °C or colder | 1 year. Thawed: 6 hours, 4 if pooled in an open system | Fibrinogen, VIII, XIII, vWF |
+## Whole blood donors
+| | |
+| **Age** | 16 or by state law |
+| **Weight** | 110 lb (50 kg) or more |
+| **Hemoglobin** | 12.5 g/dL women, 13.0 g/dL men |
+| **Temperature** | 99.5 °F (37.5 °C) or lower |
+| **Pulse** | 50 to 100, regular |
+| **Blood pressure** | 90 to 180 over 50 to 100 |
+| **Wait** | 8 weeks after whole blood, 16 weeks after double red cells |
+| **Every unit is tested for** | ABO, Rh, antibodies, HBV, HCV, HIV, HTLV, syphilis, West Nile virus, *Babesia* in some states, *T. cruzi* once |
+## Reactions
+| Reaction | When | Signs | Cause |
+| **Acute hemolytic** | Minutes | Fever, back pain, red urine, shock | ABO mistake |
+| **Febrile** | During or within 4 hours | 1 °C up, chills | Cytokines, white cells |
+| **Allergic** | Minutes to hours | Hives | Plasma proteins |
+| **Anaphylactic** | At once | Shock, no fever | IgA deficiency, haptoglobin deficiency |
+| **TRALI** | Within 6 hours | No air, low pressure, fever | Donor antibodies to HLA or white cells |
+| **TACO** | Within 12 hours | No air, high pressure, high BNP | Too much volume |
+| **Septic** | Minutes | High fever, shock | Bacteria, mostly in platelets |
+| **Delayed hemolytic** | 1 to 28 days | Hgb falls, DAT positive | Kidd, Rh, Kell |
+| **Graft-versus-host** | 2 days to 6 weeks | Rash, diarrhea, no blood cells | Living donor lymphocytes |
+| **Purpura** | 5 to 12 days | Platelets very low | Anti-HPA-1a |
+## First steps in every reaction
+Stop. Keep the vein open with saline. Check the names. Call the doctor and the blood bank. Send the bag, the tubing and a new sample. The laboratory repeats the clerical check, looks for hemolysis and does a DAT.
+
+# chem | Chemistry patterns
+> One value is a hint, and a pattern is an answer.
+## Liver
+| | ALT, AST | ALP, GGT | Bilirubin | Clue |
+| **Acute hepatitis** | Very high | A little | Both | ALT over AST |
+| **Alcohol** | A little, AST twice ALT | GGT high | Any | MCV high |
+| **Blocked duct** | A little | Very high | Direct | Pale stool, dark urine |
+| **Cirrhosis** | Normal or a little | Normal or a little | High late | Albumin low, PT long |
+| **Hemolysis** | AST, LD | Normal | Indirect | Haptoglobin low |
+## Acid and base
+| | pH | pCO2 | HCO3 | Example |
+| **Respiratory acidosis** | Low | **High** | High if compensated | COPD, opioids |
+| **Respiratory alkalosis** | High | **Low** | Low if compensated | Panic, altitude |
+| **Metabolic acidosis** | Low | Low if compensated | **Low** | Ketoacidosis, diarrhea |
+| **Metabolic alkalosis** | High | High if compensated | **High** | Vomiting |
+ROME: respiratory opposite, metabolic equal. **High gap**: methanol, uremia, ketoacidosis, propylene glycol, isoniazid, lactate, ethylene glycol, salicylate.
+## Hormones
+| | First test | Second test |
+| **Primary hypothyroidism** | TSH high | Free T4 low |
+| **Primary hyperthyroidism** | TSH low | Free T4 high |
+| **Pituitary hypothyroidism** | TSH low or normal | Free T4 low |
+| **Cushing disease** | Cortisol high | ACTH high |
+| **Adrenal tumor** | Cortisol high | ACTH low |
+| **Addison disease** | Cortisol low | ACTH high, Na low, K high |
+| **Conn syndrome** | Aldosterone high | Renin low, K low |
+| **Primary hyperparathyroidism** | Calcium high | PTH high, phosphorus low |
+| **Diabetes insipidus** | Urine very thin | Sodium high |
+| **SIADH** | Urine concentrated | Sodium low |
+## Heart
+| Marker | Rises | Peak | Normal after |
+| **Myoglobin** | 1 to 4 h | 6 to 12 h | 1 day |
+| **CK-MB** | 4 to 6 h | 12 to 24 h | 2 to 3 days |
+| **Troponin** | 3 to 6 h, or 1 to 3 h with high sensitivity | 12 to 24 h | 7 to 14 days |
+## Diabetes
+| | Normal | Prediabetes | Diabetes |
+| **Fasting glucose** | under 100 | 100 to 125 | 126 or more |
+| **2 hours after 75 g** | under 140 | 140 to 199 | 200 or more |
+| **HbA1c** | under 5.7% | 5.7 to 6.4% | 6.5% or more |
+## Tumor markers
+| Marker | Cancer |
+| **PSA** | Prostate |
+| **CEA** | Colon |
+| **AFP** | Liver, testis |
+| **CA 125** | Ovary |
+| **CA 19-9** | Pancreas |
+| **CA 15-3, CA 27.29** | Breast |
+| **hCG** | Testis, molar pregnancy |
+| **Calcitonin** | Medullary thyroid |
+| **Beta-2 microglobulin** | Myeloma, lymphoma |
+
+# immuno | Immunology and serology
+> Who made the antibody, and when?
+## The five classes
+| Class | Shape | Remember |
+| **IgG** | One unit | Most common, crosses the placenta, second response |
+| **IgM** | Five units | First response, best at clumping and complement |
+| **IgA** | Two units in secretions | Tears, saliva, milk, gut |
+| **IgE** | One unit | Allergy, worms |
+| **IgD** | One unit | On B cells |
+## Hepatitis B
+| | HBsAg | Anti-HBs | Anti-HBc IgM | Anti-HBc total |
+| **Never had it** | - | - | - | - |
+| **Vaccine** | - | + | - | - |
+| **Acute** | + | - | + | + |
+| **Window** | - | - | + | + |
+| **Recovered** | - | + | - | + |
+| **Chronic** | + | - | - | + |
+## Syphilis
+| | RPR, VDRL | FTA-ABS, TP-PA |
+| **Never had it** | - | - |
+| **False positive** | + | - |
+| **Active** | + | + |
+| **Treated or very old** | - or low | + |
+## Epstein-Barr virus
+| | VCA IgM | VCA IgG | EBNA |
+| **New** | + | + | - |
+| **Old** | - | + | + |
+## ANA patterns
+| Pattern | Antibody | Disease |
+| **Homogeneous** | dsDNA, histone | Lupus, drug-induced lupus |
+| **Speckled** | Sm, RNP, SS-A, SS-B | Lupus, mixed disease, Sjögren |
+| **Centromere** | CENP | Limited scleroderma |
+| **Nucleolar** | Scl-70 at times, RNA polymerase | Scleroderma |
+| **Rim** | dsDNA | Lupus |
+## Other autoantibodies
+| Antibody | Disease |
+| **Anti-CCP** | Rheumatoid arthritis |
+| **Anti-TPO** | Hashimoto thyroiditis |
+| **TSH receptor antibody** | Graves disease |
+| **Mitochondrial** | Primary biliary cholangitis |
+| **Smooth muscle** | Autoimmune hepatitis |
+| **Tissue transglutaminase IgA** | Celiac disease |
+| **c-ANCA (PR3)** | Granulomatosis with polyangiitis |
+| **p-ANCA (MPO)** | Microscopic polyangiitis |
+| **Intrinsic factor** | Pernicious anemia |
+| **Acetylcholine receptor** | Myasthenia gravis |
+| **Glomerular basement membrane** | Goodpasture syndrome |
+## Hypersensitivity
+| Type | What | Example |
+| **I** | IgE, minutes | Hay fever, anaphylaxis |
+| **II** | Antibody against a cell | Transfusion reaction, HDFN |
+| **III** | Immune complexes | Lupus, serum sickness |
+| **IV** | T cells, 2 to 3 days | TB skin test, poison ivy |
+
+# urine | Urine and body fluids
+> Look at it, dip it, spin it.
+## The strip
+| Pad | Principle | False low | False high |
+| **Glucose** | Glucose oxidase | Vitamin C, cold urine | Bleach |
+| **Bilirubin** | Diazo | Light, vitamin C | Some drugs |
+| **Ketones** | Nitroprusside | Old urine | Red urine, some drugs |
+| **Specific gravity** | Ions change a dye | Alkaline urine | High protein |
+| **Blood** | Peroxidase | Vitamin C, no mixing | Bleach, menstruation |
+| **pH** | Two indicators | Acid runs over from the protein pad | Old urine |
+| **Protein** | Error of indicators | Proteins other than albumin | Very alkaline urine |
+| **Urobilinogen** | Ehrlich or diazo | Old urine, formalin | Porphobilinogen |
+| **Nitrite** | Griess | Vitamin C, short time in the bladder, no nitrate | Old urine |
+| **Leukocyte esterase** | Esterase | Vitamin C, high glucose or protein | Vaginal discharge |
+## Backup tests
+| Test | For |
+| **Sulfosalicylic acid** | All proteins |
+| **Copper reduction** | All reducing sugars, such as galactose |
+| **Ictotest** | Bilirubin |
+| **Acetest** | Ketones |
+## Crystals
+| Acid urine | Alkaline urine | Always abnormal (acid) |
+| Uric acid, diamonds | Triple phosphate, coffin lids | Cystine, hexagons |
+| Calcium oxalate, envelopes | Calcium carbonate, dumbbells | Tyrosine, needles |
+| Amorphous urates, pink | Amorphous phosphates, white | Leucine, rings |
+| | Ammonium biurate, thorn apples | Cholesterol, notched plates |
+| | Calcium phosphate, prisms | Bilirubin, yellow needles |
+## Casts
+| Cast | Think of |
+| **Hyaline** | Normal, exercise |
+| **Red cell** | Glomerulonephritis |
+| **White cell** | Pyelonephritis |
+| **Tubular cell** | Damaged tubules |
+| **Granular** | Many kidney diseases, exercise |
+| **Fatty** | Nephrotic syndrome |
+| **Waxy, broad** | Kidney failure |
+## Spinal fluid
+| | Cells | Glucose | Protein |
+| **Bacterial** | Thousands, neutrophils | Very low | High |
+| **Viral** | Hundreds, lymphocytes | Normal | A little high |
+| **TB, fungus** | Hundreds, lymphocytes and monocytes | Low | High |
+| **Multiple sclerosis** | Few | Normal | Bands of IgG |
+## Joint fluid
+| | White cells | Crystals |
+| **Normal** | under 200 | None |
+| **Worn joint** | under 2,000 | None |
+| **Gout** | 2,000 to 50,000 | Needles, **yellow** when parallel |
+| **Pseudogout** | 2,000 to 50,000 | Rhomboids, **blue** when parallel |
+| **Septic** | over 50,000 | None |
+## Exudate or transudate
+Exudate if one is true: fluid protein ÷ serum protein over 0.5, fluid LD ÷ serum LD over 0.6, or fluid LD over two thirds of the upper serum limit.
+
+# micro | Microbiology keys
+> Gram stain, then one test at a time.
+## Gram-positive cocci
+| Step | Result | Name |
+| **Catalase +, coagulase +** | | *S. aureus* |
+| **Catalase +, coagulase -** | Novobiocin S | *S. epidermidis* group |
+| | Novobiocin R | *S. saprophyticus* |
+| **Catalase -, beta** | Bacitracin S, PYR + | *S. pyogenes* (A) |
+| | CAMP +, hippurate + | *S. agalactiae* (B) |
+| **Catalase -, alpha** | Optochin S, bile soluble | *S. pneumoniae* |
+| | Optochin R | Viridans group |
+| **Catalase -, bile esculin +** | 6.5% salt +, PYR + | *Enterococcus* |
+| | 6.5% salt - | *S. gallolyticus* (*bovis*) |
+## Gram-negative rods, oxidase negative
+| | Lactose | Indole | MR | VP | Citrate | Urease | H2S | Moves |
+| *E. coli* | + | + | + | - | - | - | - | + |
+| *Klebsiella pneumoniae* | + | - | - | + | + | slow + | - | - |
+| *Enterobacter cloacae* | + | - | - | + | + | varies | - | + |
+| *Citrobacter freundii* | + or slow | - | + | - | + | varies | + | + |
+| *Proteus mirabilis* | - | - | + | varies | varies | fast + | + | swarms |
+| *Proteus vulgaris* | - | + | + | - | varies | fast + | + | swarms |
+| *Serratia marcescens* | - or slow | - | varies | + | + | varies | - | + |
+| *Salmonella* | - | - | + | - | + | - | + | + |
+| *Shigella* | - | varies | + | - | - | - | - | - |
+| *Yersinia enterocolitica* | - | varies | + | - | - | + | - | at 25 °C |
+## TSI
+| Slant/butt | Means | Example |
+| **A/A, gas** | Glucose and lactose or sucrose | *E. coli*, *Klebsiella* |
+| **K/A** | Glucose only | *Shigella* |
+| **K/A, black** | Glucose only, H2S | *Salmonella*, *Proteus mirabilis* |
+| **K/K** | No sugar | *Pseudomonas* |
+## Oxidase positive and others
+| Organism | Clue |
+| *Pseudomonas aeruginosa* | Green, grape smell, 42 °C |
+| *Vibrio cholerae* | Yellow on TCBS, "string" test |
+| *Campylobacter jejuni* | 42 °C, little oxygen, hippurate + |
+| *Helicobacter pylori* | Very fast urease |
+| *Neisseria gonorrhoeae* | Glucose |
+| *Neisseria meningitidis* | Glucose and maltose |
+| *Moraxella catarrhalis* | No sugar, DNase + |
+| *Haemophilus influenzae* | X and V |
+| *Pasteurella multocida* | Animal bite, no growth on MacConkey |
+| *Acinetobacter* | Oxidase **negative**, no sugar on TSI |
+| *Stenotrophomonas* | Oxidase **negative**, resistant to carbapenems |
+## Gram-positive rods
+| Organism | Clue |
+| *Bacillus anthracis* | No hemolysis, does not move |
+| *Bacillus cereus* | Hemolysis, moves, fried rice |
+| *Listeria monocytogenes* | Tumbles at 25 °C, umbrella in soft agar, cold |
+| *Corynebacterium diphtheriae* | Black on tellurite, Elek test for the toxin |
+| *Erysipelothrix* | H2S in the butt, fish handlers |
+| *Nocardia* | Branches, partly acid-fast, grows in air |
+| *Actinomyces* | Branches, not acid-fast, no air |
+| *Clostridium perfringens* | Double zone, boxcars |
+| *C. tetani* | Tennis racket |
+| *C. difficile* | Toxin A and B, horse smell |
+
+# media | Media, stains and susceptibility
+> Selective keeps some out. Differential makes them look different.
+## Media
+| Medium | Kind | For |
+| **Blood agar** | Differential | Hemolysis |
+| **Chocolate** | Enriched | *Haemophilus*, *Neisseria* |
+| **MacConkey** | Both | Gram negatives. Lactose turns pink |
+| **EMB** | Both | *E. coli* has a green sheen |
+| **CNA or PEA** | Selective | Gram positives |
+| **Thayer-Martin** | Selective | Pathogenic *Neisseria* |
+| **Hektoen, XLD** | Both | *Salmonella* is black in the middle |
+| **SMAC** | Both | *E. coli* O157 stays colorless |
+| **TCBS** | Both | *Vibrio cholerae* is yellow |
+| **CIN** | Both | *Yersinia*: a bull's eye |
+| **Campy agar** | Selective | *Campylobacter* at 42 °C |
+| **Mannitol salt** | Both | *S. aureus* turns yellow |
+| **BCYE** | Enriched | *Legionella*, *Francisella* |
+| **Regan-Lowe** | Selective | *Bordetella pertussis* |
+| **Tinsdale** | Both | *C. diphtheriae*: black with a brown halo |
+| **Löwenstein-Jensen, 7H10** | Enriched | Mycobacteria |
+| **Sabouraud** | Selective | Fungi |
+| **CCFA** | Both | *C. difficile* |
+| **LIM broth** | Selective | Group B strep in pregnancy |
+| **Mueller-Hinton** | Neither | Susceptibility |
+## Stains
+| Stain | For |
+| **Gram** | Violet, iodine, alcohol, safranin |
+| **Ziehl-Neelsen, Kinyoun** | Acid-fast: red on blue. Kinyoun needs no heat |
+| **Auramine** | Acid-fast: glows |
+| **Modified acid-fast** | *Nocardia*, *Cryptosporidium*, *Cyclospora* |
+| **India ink** | Capsule of *Cryptococcus* |
+| **KOH, calcofluor white** | Fungi in skin, hair, nails |
+| **Lactophenol cotton blue** | Molds from culture |
+| **Giemsa** | Malaria, *Histoplasma* |
+| **Trichrome** | Stool protozoa |
+| **Methenamine silver** | *Pneumocystis*, fungi in tissue |
+## Disk diffusion
+| | Right | If it is wrong |
+| **Inoculum** | 0.5 McFarland | Heavy: small zones. Light: large zones |
+| **Agar** | Mueller-Hinton, 4 mm | Deep: small. Thin: large |
+| **pH** | 7.2 to 7.4 | Changes many drugs, aminoglycosides most |
+| **Time** | 16 to 18 hours, 24 for vancomycin and cefoxitin with staph | |
+| **Temperature** | 35 °C, never over 35 for MRSA | |
+| **Air** | No added CO2 | CO2 lowers the pH |
+## Resistance to know
+| Name | Test |
+| **MRSA** | Cefoxitin, *mecA*, PBP2a |
+| **Inducible clindamycin resistance** | D-zone |
+| **VRE** | *vanA*, *vanB* |
+| **ESBL** | Larger zone with clavulanate |
+| **Carbapenemase** | Modified carbapenem inactivation (mCIM), PCR |
+| **Beta-lactamase** | Nitrocefin disk turns red |
+## Call for help
+*Bacillus anthracis*, *Brucella*, *Francisella tularensis*, *Yersinia pestis*, *Burkholderia mallei* and *pseudomallei*. Stop, tape the plate, use the cabinet, call the state laboratory.
+
+# paras | Fungi and parasites
+> Match the shape, the source and the story.
+## Yeasts and molds
+| Fungus | Clue |
+| *Candida albicans* | Germ tube +, chlamydospores |
+| *Cryptococcus neoformans* | Capsule, urease +, brown on birdseed agar, pigeons |
+| *Aspergillus fumigatus* | Septa, 45 degrees |
+| *Rhizopus*, *Mucor* | No septa, 90 degrees, diabetes |
+| *Pneumocystis jirovecii* | Lungs in AIDS, silver stain, does not grow |
+| *Malassezia furfur* | "Spaghetti and meatballs", needs oil |
+| *Microsporum canis* | Spindle macroconidia with thick walls |
+| *Trichophyton* | Many microconidia, few macroconidia |
+| *Epidermophyton* | Club-shaped macroconidia, no microconidia |
+## Two shapes: mold at 25 °C, yeast at 37 °C
+| Fungus | In tissue | Place |
+| *Histoplasma* | Tiny yeast in macrophages | Ohio and Mississippi valleys, bats and birds |
+| *Blastomyces* | Large yeast, broad bud | The same valleys, Great Lakes |
+| *Coccidioides* | Spherules with endospores | Deserts of the Southwest |
+| *Sporothrix* | Cigar-shaped yeast | Rose thorns |
+## Blood parasites
+| Parasite | Clue |
+| *Plasmodium falciparum* | Many fine rings, bananas |
+| *P. vivax*, *P. ovale* | Large cells, Schüffner dots |
+| *P. malariae* | Bands, rosettes, small old cells |
+| *Babesia* | Maltese cross, tick |
+| *Trypanosoma cruzi* | C-shape, kissing bug |
+| *Trypanosoma brucei* | Tsetse fly, sleep |
+| *Wuchereria bancrofti* | Sheath, no nuclei in the tail, night blood |
+| *Loa loa* | Sheath, nuclei to the tip, eye |
+## Stool
+| Parasite | Clue |
+| *Entamoeba histolytica* | Eats red cells, 4 nuclei in the cyst, dot in the center |
+| *Entamoeba coli* | 5 to 8 nuclei, harmless |
+| *Giardia lamblia* | Two eyes, falling leaf |
+| *Cryptosporidium* | 4 to 6 µm, acid-fast |
+| *Cyclospora* | 8 to 10 µm, acid-fast, berries |
+| *Ascaris* | Bumpy, thick shell |
+| *Trichuris* | Barrel with two plugs |
+| Hookworm | Thin shell, cells inside, anemia |
+| *Enterobius* | One flat side, tape test |
+| *Strongyloides* | Larvae, not eggs |
+| *Taenia* | Round, striped shell. Saginata: beef, over 13 branches. Solium: pork, under 13 |
+| *Diphyllobothrium* | Lid, fish, B12 |
+| *Hymenolepis nana* | Threads inside |
+| *Schistosoma mansoni* | Spine on the side |
+| *S. haematobium* | Spine at the end, urine |
+| *S. japonicum* | Tiny spine |
+
+# mnemonics | Memory aids
+> Use them until you do not need them any more.
+[cards]
+Stop Light Red, Stay Put, Green Light Go :: Order of draw: **s**terile, **l**ight blue, **r**ed, **S**ST, **P**ST, **g**reen, **l**avender, **g**ray.
+Never Let Monkeys Eat Bananas :: White cells from most to least: **n**eutrophil, **l**ymphocyte, **m**onocyte, **e**osinophil, **b**asophil.
+TAILS :: Small-cell anemias: **t**halassemia, **a**nemia of chronic disease, **i**ron deficiency, **l**ead, **s**ideroblastic.
+A Fat Santa Claus :: Alkaline gel, fastest first: **A**, **F**, **S**, **C**.
+NAACP :: High eosinophils: **n**eoplasm, **a**llergy, **A**ddison, **c**onnective tissue, **p**arasites.
+1972 :: The vitamin K factors: X (**10**), IX (**9**), VII (**7**), II (**2**).
+WEPT and PTT :: **W**arfarin, **e**xtrinsic, **PT**. Heparin goes with the P**TT**.
+CRAB :: Myeloma: **c**alcium, **r**enal, **a**nemia, **b**one.
+MUDPILES :: High gap: **m**ethanol, **u**remia, **d**iabetic ketoacidosis, **p**ropylene glycol, **i**soniazid, **l**actate, **e**thylene glycol, **s**alicylate.
+ROME :: Acid-base: **r**espiratory **o**pposite, **m**etabolic **e**qual.
+Kidd kids, then hits :: Kidd antibodies hide and come back.
+Duffy dies in ficin :: Enzymes destroy Duffy, and MNS too.
+G crosses, M is mighty :: Ig**G** crosses the placenta. Ig**M** is the large one.
+ACID :: Hypersensitivity I to IV: **a**naphylactic, **c**ytotoxic, **i**mmune **c**omplex, **d**elayed.
+ABC :: **A**ligned **b**lue: **c**alcium pyrophosphate (pseudogout).
+Chemistry, Micro, Cells: 1, 2, 3 :: Spinal fluid tubes: 1 to **chemistry**, 2 to **micro**, 3 for the **cell** count.
+B-BRAS :: **B**acitracin: group **B** is **r**esistant, group **A** is **s**ensitive.
+NO StRESs :: **No**vobiocin: **S**aprophyticus **r**esistant, **E**pidermidis **s**ensitive.
+OVRPS :: **O**ptochin: **V**iridans **r**esistant, **P**neumoniae **s**ensitive.
+MeninGococci, Gonococci :: Meningitidis uses **m**altose and **g**lucose. Gonorrhoeae uses **g**lucose alone.
+RACE and PASS :: **R**escue, **a**larm, **c**ontain, **e**xtinguish. **P**ull, **a**im, **s**queeze, **s**weep.
+SnNout and SpPin :: **S**e**n**sitive, **n**egative: rules **out**. **Sp**ecific, **p**ositive: rules **in**.
+
+# plan-tips | How to study for it
+> Little and often beats one long weekend.
+## A week that works
+- **Five short days.** One lesson, its quiz, and the cards that are due.
+- **One bench day.** The lab: smears, panels, plates and sediment. The exam loves pictures.
+- **One mixed day.** 40 questions from everything, and then the ones you missed.
+## The order
+1. Take the [first check-up](#/) to see where you stand.
+2. Start with the large areas: chemistry, hematology and blood bank make up about two thirds.
+3. Then microbiology. It needs the most repetition, so begin early and do a little each day.
+4. Leave immunology, urine and operations for in between. They are small and give quick points.
+5. From four weeks before: one practice exam each week.
+## On the day
+- Bring the ID that ASCP and the test center ask for. The names must match.
+- Write nothing down until the clock runs. Then put your formulas on the board they give you.
+- 90 seconds for each question. After two minutes, choose, flag and go on.
+- Look for the word that turns the question: **first**, **best**, **most likely**, **except**.
+## When two answers look right
+- Take the one that keeps the patient safe: check the sample, do not report, call.
+- Take the one that comes **first** in time.
+- Take the one that explains **all** the numbers.
+
+# resources | Sources and where to learn more
+> This site was written for study. When it disagrees with your textbook or your laboratory's procedure, follow them.
+## Official
+[links]
+ASCP Board of Certification :: https://www.ascp.org/boc :: Eligibility, application and the MLT content guideline
+NAACLS :: https://naacls.org :: Accredited MLT programs
+CLIA at CMS :: https://www.cms.gov/medicare/quality/clinical-laboratory-improvement-amendments :: The law for US laboratories
+CDC, laboratory quality :: https://www.cdc.gov/labs :: Safety, training and free courses
+## Free and good
+[links]
+CDC DPDx :: https://www.cdc.gov/dpdx :: Pictures of every parasite
+American Society of Hematology Image Bank :: https://imagebank.hematology.org :: Smears and marrow
+MedlinePlus, medical tests :: https://medlineplus.gov/lab-tests :: What each test is for, in plain words
+CLSI :: https://clsi.org :: Standards for collection and susceptibility
+AABB :: https://www.aabb.org :: Blood bank standards and news
+Testing.com :: https://www.testing.com :: Explanations of tests
+## Books that many programs use
+- **BOC Study Guide** (ASCP): questions in the style of the exam
+- **Rodak's Hematology**
+- **Clinical Chemistry** (Bishop)
+- **Modern Blood Banking and Transfusion Practices** (Harmening)
+- **Bailey & Scott's Diagnostic Microbiology**
+- **Urinalysis and Body Fluids** (Strasinger)
+- **Clinical Immunology and Serology** (Miller, Stevens)
+- **Quick Review Cards for Medical Laboratory Science** (Polansky)
+## About this site
+First Draw is free and has no ads. It is not made or approved by ASCP. MLT(ASCP) is a mark of the American Society for Clinical Pathology. It teaches you for an exam. It is not for the care of real patients.

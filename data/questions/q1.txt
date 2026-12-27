@@ -1,0 +1,321 @@
+@draw
+
+lo1 A technician must draw a light blue tube and a lavender tube. Which is drawn first?
+= The light blue tube
+- The lavender tube
+- It makes no difference
+- Both at once with a syringe
+: The order of draw is blood cultures, light blue, red or gold, green, lavender, gray. EDTA carried into a citrate tube would bind calcium and ruin the clotting tests.
+
+lo1 Which tube is drawn for a prothrombin time?
+= Light blue, with sodium citrate
+- Lavender, with EDTA
+- Green, with heparin
+- Gray, with fluoride
+: Citrate binds calcium and the laboratory adds it back. The ratio of nine parts blood to one part citrate must be exact.
+
+lo2 A light blue tube arrives filled only two thirds of the way. What do you do?
+= Reject it and ask for a new draw
+- Run it and add a comment
+- Spin it twice as long
+- Pour part of it into a second tube
+: Too much citrate for the blood makes the PT and aPTT falsely long. A citrate tube must be filled to the line.
+
+lo1 Which tube is used for a blood bank type and screen?
+= Pink or lavender, with EDTA
+- Red, with no additive
+- Light blue, with citrate
+- Royal blue, for trace metals
+: EDTA stops complement from binding in the tube, which would confuse an antiglobulin test. The tube must carry the patient's full identification and the date.
+
+lo2 A patient has an intravenous line running normal saline in the left arm. Where do you draw?
+= The right arm
+- Above the line in the left arm
+- Through the line itself
+- The back of the left hand
+: Draw from the other arm. If there is no choice, the line is stopped for two minutes and the draw is taken below it, with the first 5 mL discarded.
+
+lo2 The tourniquet has been on for three minutes while the technician looks for a vein. Which result will be affected?
+= Protein and calcium, falsely high
+- Sodium and chloride, falsely low
+- Glucose and lactate, falsely low
+- The white cell count, falsely low
+: Water leaves the vessel under pressure, so everything bound to protein concentrates. Release the tourniquet within one minute.
+
+lo1 A patient says they feel a shooting pain down the arm as the needle goes in. What do you do?
+= Remove the needle at once
+- Pull back slightly and continue
+- Finish the draw quickly
+- Ask them to make a fist
+: A nerve has been touched. Remove the needle, apply pressure, and report it.
+
+lo2 Which vein is the first choice in an adult, and why?
+= The median cubital, because it is large and well anchored
+- The basilic, because no artery or nerve lies near it
+- The cephalic, because it lies next to an artery
+- A hand vein, because it has the thickest wall
+: The basilic is the last choice: the brachial artery and the median nerve lie under it.
+
+lo1 Where is a heel stick taken on a newborn?
+= On the side of the heel's lower surface
+- In the center of the heel's lower surface
+- On the curve at the back of the heel
+- On the tip of the largest toe
+: The bone is close to the surface in the middle and at the back. Never go deeper than 2 mm.
+
+lo2 Put the order of draw in order, starting with the first tube.
++ Blood culture bottles
++ Light blue, sodium citrate
++ Gold, serum separator
++ Green, heparin
++ Lavender, EDTA
++ Gray, fluoride and oxalate
+: Cultures first so nothing contaminates them, then the additives in the order that does least harm if carried over.
+
+lo2 Sort each test into the tube that it needs.
+[Lavender, EDTA] CBC|Hemoglobin A1c|ESR
+[Light blue, citrate] PT and INR|aPTT|Fibrinogen
+[Gray, fluoride] Glucose on a delayed sample|Lactate|Blood alcohol
+[Gold, serum separator] Comprehensive metabolic panel|Thyroid studies|Troponin
+: The additive decides. Fluoride stops the cells from using glucose, so a gray tube keeps a glucose honest for hours.
+
+@qc
+
+lo2 A control has a mean of 100 mg/dL and a standard deviation of 4. Today it reads 113. Which Westgard rule has been broken?
+= 1-3s
+- 1-2s
+- 2-2s
+- 10-x
+: (113 - 100) ÷ 4 = 3.25 SD. One value past 3 SD means random error, and the run is rejected.
+
+lo2 Both levels of control in one run fall 2.3 SD above the mean. What does this mean?
+= Systematic error: the 2-2s rule
+- Random error: the R-4s rule
+- Nothing: two warnings are allowed
+- The instrument needs no action
+: Both on the same side of the mean points to calibration, a reagent lot or a lamp. Random error scatters in both directions.
+
+lo2 Ten control values in a row fall above the mean, all within 2 SD. What is this called, and what does it mean?
+= A 10-x violation: a shift has happened
+- A 4-1s violation: a drift
+- An R-4s violation: random error
+- Normal: everything is within 2 SD
+: A shift usually follows something that changed, such as a new reagent lot or a calibration. A drift creeps gradually, often as a lamp ages.
+
+lo2 Which statement about a calibrator and a control is true?
+= A calibrator sets the curve, and a control checks it
+- They are the same material under two names
+- A control may set the curve in an emergency
+- A calibrator is run with every patient sample
+: Using a control to calibrate hides error, because the control can then never fail.
+
+lo1 What does the coefficient of variation describe?
+= Precision, as a percentage of the mean
+- Accuracy against the true value
+- How far a single result is from the mean
+- The width of the reference range
+: CV = SD ÷ mean × 100. It lets you compare the precision of two methods that work at different levels.
+
+lo2 A result for a patient is three times the one from yesterday, and the controls are in range. What is the first thing to think of?
+= One of the samples came from another person
+- The reagent lot was changed this morning
+- The calibration has drifted since yesterday
+- Large swings like this are normal in everyone
+: Controls in range point away from the instrument and toward the sample.
+
+lo2 How often must controls be run on a chemistry analyzer under CLIA?
+= Two levels in each 24 hours of patient testing
+- One level once a week, on a fixed weekday
+- Two levels, but only after a repair
+- One level whenever a result looks odd
+: And also after calibration, a reagent lot change or a repair.
+
+lo1 What does a proficiency testing survey check?
+= How the results compare with other laboratories
+- How precise one instrument is over a month
+- How well new staff members have been trained
+- How quickly samples reach the laboratory
+: CLIA requires it three times a year for regulated analytes. Never discuss a survey sample with another laboratory.
+
+@math
+
+lo2 A serum is too high to read, so it is diluted 1:5 and gives 240 mg/dL. What is reported?
+= 1,200 mg/dL
+- 48 mg/dL
+- 245 mg/dL
+- 240 mg/dL
+: Multiply by the dilution factor. 240 × 5 = 1,200.
+
+lo2 How do you make 10 mL of a 1:20 dilution of serum?
+= 0.5 mL of serum and 9.5 mL of diluent
+- 0.5 mL of serum and 10 mL of diluent
+- 1 mL of serum and 20 mL of diluent
+- 2 mL of serum and 8 mL of diluent
+: 1:20 means one part in twenty parts total. 10 ÷ 20 = 0.5 mL of serum and 9.5 mL of diluent.
+
+lo3 Three serial 1:10 dilutions are made, one from the next. What is the final dilution?
+= 1:1,000
+- 1:30
+- 1:100
+- 1:10,000
+: Serial dilutions multiply: 10 × 10 × 10.
+
+lo2 A standard of 200 mg/dL reads an absorbance of 0.400. An unknown reads 0.260. What is its concentration?
+= 130 mg/dL
+- 308 mg/dL
+- 52 mg/dL
+- 0.52 mg/dL
+: (0.260 ÷ 0.400) × 200. Beer's law says absorbance rises with concentration in a straight line.
+
+lo2 How many grams of sodium chloride are in 500 mL of a 0.9% solution?
+= 4.5 g
+- 0.9 g
+- 45 g
+- 9 g
+: Percent weight in volume is grams per 100 mL. 0.9 × 5 = 4.5 g.
+
+lo3 A hemocytometer count gives 160 cells in four large squares with a 1:20 dilution. How many cells are there per microliter?
+= 8,000
+- 800
+- 3,200
+- 32,000
+: Cells × dilution ÷ (squares × 0.1 mm depth) = 160 × 20 ÷ 0.4.
+
+lo2 A glucose reads 90 mg/dL. What is that in SI units?
+= 5.0 mmol/L
+- 1.6 mmol/L
+- 16 mmol/L
+- 90 mmol/L
+: Divide milligrams per deciliter by 18.
+
+@stats
+
+lo2 A test finds 95 of 100 people who have a disease, and calls 10 of 100 healthy people positive. What is its specificity?
+= 90%
+- 95%
+- 10%
+- 5%
+: Specificity is the true negatives out of all the healthy: 90 ÷ 100. Sensitivity is 95%.
+
+lo2 A very sensitive test comes back negative. What does that tell you?
+= The disease is unlikely
+- The disease is almost certain
+- The result must be a false negative
+- The specificity must be low as well
+: SnNout. A specific test with a positive result rules in.
+
+lo2 Why does the positive predictive value of a test fall when it is used to screen a healthy population?
+= The disease is rarer, so more positives are false
+- The sensitivity falls in people who feel well
+- The specificity falls in people who feel well
+- The instrument drifts when it runs many samples
+: Sensitivity and specificity belong to the test. Predictive value depends on how common the disease is.
+
+lo1 A tube is labeled with the wrong patient's name at the bedside. In which phase is this error?
+= Preanalytical
+- Analytical
+- Postanalytical
+- None: it is a clerical matter, not a laboratory error
+: Most laboratory errors happen before the sample reaches the instrument.
+
+lo2 A critical potassium of 6.8 mmol/L is found at 2 in the morning. What do you do?
+= Phone it to someone who can act, with read-back
+- Put it into the computer and go on working
+- Leave a note for the staff of the day shift
+- Repeat it three times before you tell anybody
+: A critical value is useless unless somebody hears it. Read-back is required.
+
+lo2 How long must laboratory records be kept under CLIA?
+= Two years for most, ten for blood bank
+- Six months for most, one for blood bank
+- One year for everything, without exception
+- Ten years for most, two for blood bank
+: Blood bank records must be kept long enough to trace a unit back to its donor.
+
+@instr
+
+lo2 Which principle does a cell counter use to count and size cells?
+= Impedance
+- Fluorometry
+- Nephelometry
+- Potentiometry
+: Light scatter is used alongside impedance to sort the white cells.
+
+lo1 Which principle measures sodium and potassium?
+= An ion-selective electrode
+- Absorbance at 340 nm
+- Light scatter at 90 degrees
+- Mass spectrometry
+: A membrane lets one ion through, and the voltage across it follows the concentration.
+
+lo2 Which technique measures a specific protein such as IgG by the light that particles scatter?
+= Nephelometry
+- Chemiluminescence
+- Osmometry
+- Potentiometry
+: Immune complexes form and scatter light, which is read at an angle to the beam.
+
+lo2 Why does freezing point osmometry see alcohols that a calculated osmolality misses?
+= It counts every dissolved particle
+- It is a more precise calculation
+- It uses a different wavelength
+- It corrects the result for protein
+: That difference is the osmolal gap, and a gap over 10 points to methanol, ethylene glycol or isopropanol.
+
+lo2 Match each instrument principle to what it measures.
+<Spectrophotometry> Light absorbed at one wavelength|Most routine chemistry
+<Chemiluminescence> Light made by the reaction itself|Most immunoassays
+<Impedance> A cell blocking a current|Cell counts
+<Mass spectrometry> Molecules sorted by mass and charge|Confirming a drug screen
+: Knowing the principle tells you what will interfere. Lipemia and hemolysis matter most where light passes through the sample.
+
+@safety
+
+lo1 What is the right dilution of household bleach for a blood spill, and how is it used?
+= One part to nine of water, fresh, for ten minutes
+- One part to ninety-nine of water, for one minute
+- Undiluted from the bottle, and wiped off at once
+- One part to nine of alcohol, for ten minutes
+: Cover the spill, pour from the outside in, wait, then wipe up with absorbent material.
+
+lo1 A chemical splashes into a technician's eye. How long do they rinse?
+= At least 15 minutes
+- At least 30 seconds
+- At least 2 minutes
+- Until it stops hurting
+: Then report it and see occupational health.
+
+lo1 What does PASS stand for in fire safety?
+= Pull, aim, squeeze, sweep
+- Prepare, alert, secure, stop
+- Protect, assess, signal, save
+- Pull, alert, shield, spray
+: RACE is the other one: rescue, alarm, contain, extinguish.
+
+lo2 How is a concentrated acid mixed with water?
+= Add the acid to the water, slowly
+- Add the water to the acid
+- Mix them at the same time
+- Warm the water first
+: Water added to acid can boil and spit. "Do as you oughta, add acid to water."
+
+lo1 Which biosafety level covers most clinical laboratory work?
+= BSL-2
+- BSL-1
+- BSL-3
+- BSL-4
+: BSL-3 practices are used for *M. tuberculosis*, *Brucella*, *Francisella* and *Coccidioides*.
+
+lo2 A sample is shipped to a reference laboratory. How is it packed?
+= Tube, watertight container with absorbent, strong box
+- Tube, padded envelope with a biohazard sticker
+- Tube, plastic bag with ice, and nothing around it
+- Two tubes taped together in a strong paper bag
+: Category B shipping. The label and the paperwork are part of the requirement.
+
+lo2 Where does a technician find the hazards of a chemical in the laboratory?
+= The safety data sheet
+- The procedure manual
+- The instrument manual
+- The package insert for the test
+: Sheets must be available to every employee at all times.

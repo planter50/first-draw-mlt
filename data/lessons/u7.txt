@@ -1,0 +1,298 @@
+# hdfn | HDFN and RhIG
+> A mother's antibody crosses the placenta and attacks her baby's cells. One injection prevents the worst kind.
+## How it happens
+Only **IgG** crosses the placenta. The baby must have an antigen, from the **father**, that the mother lacks.
+| | ABO HDFN | Rh HDFN |
+| **Mother and baby** | Mother **O**, baby A or B | Mother D negative, baby D **positive** |
+| **First child?** | **Yes, it can be** | Usually not |
+| **How bad?** | Mild | **Can be deadly** |
+| **DAT** | Weak or negative | **Strong** |
+| **Smear** | **Spherocytes** | Many nucleated red cells |
+| **How often?** | **Most common** | Rare, thanks to RhIG |
+**Before birth** the danger is **anemia** and heart failure (hydrops). **After birth** it is **bilirubin**, which can harm the brain (**kernicterus**), because the mother's liver no longer helps.
+**Anti-K** is special: it also stops the making of red cells, and the titer does not show how bad it is.
+## Watching the pregnancy
+Type and screen at the first visit. If there is a dangerous antibody: a **titer**. A titer of **16** or more, or a rise of two tubes, means closer care. **Doppler** ultrasound of a brain artery shows anemia.
+## Blood for the baby
+**Type O, D negative** (or like the baby), **without the antigen**, fresh, **CMV-safe, irradiated, HbS negative**. Crossmatch with the **mother's** plasma.
+**Exchange transfusion** removes bilirubin, antibody and coated cells, and brings good cells.
+## Rh immune globulin
+**RhIG** is anti-D. It clears the baby's D-positive cells before the mother's immune system notices.
+[order] Who gets RhIG?
+The mother is D negative
+She has no anti-D of her own
+A dose at 28 weeks
+The baby is born and is D positive
+A dose within 72 hours after birth
+: Also after miscarriage, bleeding, amniocentesis or injury.
+!! After RhIG, the screen shows a **weak anti-D**. Do not take this for her own antibody.
+**One 300 µg vial covers 30 mL of whole blood**, or **15 mL of red cells**.
+[widget:rhig]
+| Test | Shows |
+| **Rosette test** | **Screen.** Is there a large bleed? |
+| **Kleihauer-Betke** | **Counts.** Acid washes out adult hemoglobin. Fetal cells stay **pink** |
+| **Flow cytometry** | Counts more exactly |
+**Vials = % fetal cells × 50 ÷ 30.** Round to the nearest whole number, then **add one**. (0.5 and above rounds up.)
+! 1.8% fetal cells: 1.8 × 50 = 90 mL. 90 ÷ 30 = 3.0, plus 1 is **4 vials**.
+[sort] RhIG after birth, yes or no?
+Yes: Mother D negative, baby D positive | Mother D negative, baby weak D
+No: Mother D positive | Mother D negative, baby D negative | Mother already has her own anti-D
+: It prevents. It cannot cure.
+~ Cord blood: wash the cells well. Wharton's jelly looks like clumping.
+?q A Kleihauer-Betke test shows 0.9% fetal cells. How many 300 µg vials does she need?
+= 3
+* 1
+* 2
+* 5
+: 0.9 × 50 = 45 mL. 45 ÷ 30 = 1.5, which rounds up to 2. Add 1, so 3 vials.
+
+# comp | Donors and components
+> One donation can help three people, if each part is kept at its own temperature.
+## Who may give?
+| Rule for whole blood | |
+| **Age** | 16 or 17 and older, by state |
+| **Weight** | 110 lb (50 kg) |
+| **Hemoglobin** | **12.5 g/dL** for women, **13.0** for men |
+| **Temperature** | Up to 99.5 °F (37.5 °C) |
+| **Time between** | **56 days** (8 weeks). Double red cells: 112 days |
+| **Volume** | Up to 10.5 mL per kg |
+[widget:donorpick]
+**Tests on every unit:** ABO, Rh with weak D, antibody screen, hepatitis B and C, HIV, HTLV, syphilis, West Nile and others. Platelets are also checked for **bacteria**.
+**Reactions of the donor:** most often a faint. Lay him down, raise the legs, and stop. A tingle around the mouth during apheresis is **citrate**: give calcium.
+## The components
+| Component | Stored at | Keeps | One unit gives |
+| **Red cells** | **1 to 6 °C** | **42 days** with additive, 35 with CPDA-1 | Hgb **+1 g/dL**, Hct +3% |
+| **Platelets** | **20 to 24 °C, moving** | **5 days** (up to 7) | One apheresis unit: **+30,000 to 60,000** |
+| **Fresh frozen plasma** | **-18 °C or colder** | 1 year. 24 h after thawing | All factors |
+| **Cryoprecipitate** | **-18 °C** | 1 year. **4 to 6 h** after thawing | **Fibrinogen, VIII, vWF, XIII** |
+| **Frozen red cells** | -65 °C in glycerol | 10 years. 24 h after washing | Rare types |
+| **Granulocytes** | 20 to 24 °C, **still** | 24 hours | Irradiate |
+| **Washed red cells** | 1 to 6 °C | 24 hours | No plasma |
+[widget:storage]
+! Red cells may be out of the refrigerator for **30 minutes** and still go back. After that they cannot be returned. Transfuse within **4 hours**.
+**Stored red cells:** potassium goes **up**. pH, ATP and 2,3-DPG go **down**.
+**Quality:** cryo has at least **80 IU of factor VIII** and **150 mg of fibrinogen**. Leukoreduced red cells hold fewer than **5 × 10⁶** white cells. An apheresis platelet has at least **3 × 10¹¹**.
+## Changed on purpose
+| Change | Prevents |
+| **Leukoreduced** | Fever reactions, CMV, HLA antibodies |
+| **Irradiated** | **Graft-versus-host disease**. Not CMV. Red cells then keep 28 days at most |
+| **Washed** | Severe allergy, **IgA deficiency** |
+[widget:comppick]
+[sort] Which product?
+Red cells: Anemia with symptoms
+Platelets: Bleeding with a count of 9
+Plasma: Bleeding on warfarin with no concentrate at hand | Many factors missing
+Cryoprecipitate: Fibrinogen of 60 in DIC
+: Hemophilia A gets **factor concentrate**, not cryo, whenever there is some.
+~ Never put platelets in the refrigerator. Cold changes their shape, and the spleen removes them.
+?q A patient bleeds, and the fibrinogen is 55 mg/dL. Which product helps most?
+= Cryoprecipitate
+* Red cells
+* Platelets
+* Albumin
+: It has the most fibrinogen in the smallest volume.
+
+# rxn | Transfusion reactions
+> The first steps are always the same. Learn them, and then learn to name the reaction.
+## Always first
+[order] A patient shivers 20 minutes into a unit
+Stop the transfusion
+Keep the line open with saline
+Check the name and the bag
+Call the doctor and the blood bank
+Send a new blood sample, the bag and urine
+: In the lab: a **clerical check**, a look at the **plasma color** (hemolysis), and a **DAT**. Repeat the ABO type.
+## Name it
+| Reaction | Signs | Cause |
+| **Acute hemolytic** | Fever, **back pain**, dark urine, shock, DIC | **Wrong ABO**, a clerical error |
+| **Febrile** | Fever of **1 °C** or more, chills, nothing else | Cytokines, antibodies to white cells |
+| **Allergic** | **Hives**, itching | Plasma proteins |
+| **Anaphylactic** | Shock within **minutes**, **no fever** | **IgA deficiency** with anti-IgA |
+| **TRALI** | Short of breath within **6 hours**, **low** blood pressure, fever | **Donor antibodies** to white cells |
+| **TACO** | Short of breath, **high** blood pressure, high BNP | Too much, too fast |
+| **Septic** | High fever, shock | **Bacteria**, mostly in **platelets** |
+| **Delayed hemolytic** | **3 to 14 days** later. Hgb falls, yellow skin | **Kidd**, Duffy or Kell antibodies come back |
+| **Graft-versus-host** | Days to weeks. Rash, diarrhea, no blood cells | Donor **T cells**. Irradiate |
+| **Purpura** | About a week later, platelets very low | Anti-**HPA-1a** |
+| **Iron overload** | After years | 200 to 250 mg of iron in each unit |
+[widget:rxnpick]
+! **TRALI or TACO?** Both fill the lungs. TRALI: **low** pressure, **fever**, normal BNP. TACO: **high** pressure, **high** BNP.
+## What the lab finds in an ABO reaction
+Plasma **pink or red**, DAT **positive** (often mixed field), haptoglobin low, bilirubin up after hours, hemoglobin in the urine.
+[widget:rxnlab]
+Red urine with red cells is bleeding. Red urine that stays red after spinning is **hemoglobin** or myoglobin.
+## Germs
+The risk today for HIV and hepatitis C is about 1 in 2 million units. **Bacteria** in platelets are far more common. Cold-loving bacteria in red cells: ***Yersinia enterocolitica***. Also malaria, *Babesia* and West Nile virus.
+!! A death must be reported to the **FDA**: as soon as possible, and in writing within **7 days**.
+[sort] When does it begin?
+During or within hours: ABO reaction | TRALI | Hives
+Days later: Anti-Jk(a) reaction | Graft-versus-host disease
+: A memory antibody needs days to come back.
+~ A fever is only "febrile" after you have shown that it is not hemolytic or septic.
+?q Ten days after a transfusion the hemoglobin falls. The DAT is positive, and the eluate shows anti-Jk(a). What is this?
+= A delayed hemolytic reaction
+* An acute hemolytic reaction
+* TRALI
+* A febrile reaction
+: Kidd antibodies fade, and come back after a new contact.
+
+# imm | How immunity works
+> A fast team that knows nothing, and a slow team that never forgets.
+## Two teams
+| | Innate | Adaptive |
+| **Speed** | Minutes to hours | Days, the first time |
+| **Memory** | No | **Yes** |
+| **Cells** | Neutrophils, macrophages, NK cells | **B and T cells** |
+| **Weapons** | Skin, complement, CRP | Antibodies, killer T cells |
+| Kind of immunity | Natural | Artificial |
+| **Active** (you make it) | Infection | **Vaccine** |
+| **Passive** (you get it) | Mother to baby | RhIG, antitoxin |
+## Antibodies
+Two heavy and two light chains (kappa **or** lambda). **Fab** grabs the antigen, and **Fc** talks to cells and complement.
+| Class | Share | Special |
+| **IgG** | **75 to 80%** | Crosses the **placenta**. Second response, long lasting |
+| **IgA** | 10 to 15% | **Tears, saliva, milk, bowel**. Two joined together |
+| **IgM** | 5 to 10% | **First** response. **Five** joined, best at clumping and complement |
+| **IgD** | Under 1% | On B cells |
+| **IgE** | Trace | **Allergy, parasites**. On mast cells |
+[widget:igpick]
+! **IgM** means a **new** infection. **IgG** alone means an old one or a vaccine. IgM in a newborn means that the **baby** is infected, because IgM does not cross.
+[widget:response]
+**Second response:** faster, stronger, longer, mostly IgG.
+## Complement
+| Path | Started by |
+| **Classical** | Antibody (**IgM**, IgG). C1, C4, C2 |
+| **Alternative** | The surface of germs. **C3**, factor B, properdin |
+| **Lectin** | Mannose on germs |
+All meet at **C3**. **C3b** marks germs to be eaten. **C3a and C5a** call cells and cause swelling. **C5b-9** makes a hole.
+**CH50** tests the whole classical path. **Low C3 and C4:** active lupus. Missing **C5 to C9:** *Neisseria* infections. Missing **C1 inhibitor:** hereditary angioedema.
+Complement is destroyed at **56 °C in 30 minutes**.
+## T cells and HLA
+- **HLA class I** (A, B, C): on **all cells with a nucleus**, shown to **CD8**.
+- **HLA class II** (DR, DQ, DP): on **B cells and macrophages**, shown to **CD4**.
+HLA sits on chromosome **6**. **HLA-B27:** ankylosing spondylitis. T cells grow up in the **thymus**, and B cells in the **bone marrow**.
+[sort] Which class?
+IgM: First to appear | Five units joined
+IgG: Crosses the placenta | Most in serum
+IgE: Hay fever
+IgA: Breast milk
+: **GAMDE** is the order from most to least in serum.
+~ Heating serum at 56 °C for 30 minutes before some older serology tests switches complement off.
+?q A newborn has IgM antibodies against rubella. What does this mean?
+= The baby was infected before birth
+* The mother was vaccinated
+* The antibodies came from the mother
+* The baby is immune for life
+: IgM does not cross the placenta.
+
+# sero | Serology methods
+> Antigen meets antibody. The art is making the meeting visible.
+## Too much, too little, just right
+| Zone | Result |
+| **Prozone** (too much **antibody**) | **Falsely negative**. Dilute the serum |
+| **Equivalence** | The best reaction |
+| **Postzone** (too much antigen) | Falsely negative. Repeat in a week |
+[widget:zone]
+**Affinity** is the strength of one bond. **Avidity** is the strength of all bonds together.
+## Methods
+| Method | You see | Example |
+| **Precipitation** | Soluble antigen makes a line or a cloud | Ouchterlony, nephelometry |
+| **Agglutination** | Particles clump | Blood typing |
+| **Latex** | Coated beads clump | CRP, rheumatoid factor |
+| **Hemagglutination inhibition** | **No** clump is positive | Rubella |
+| **Immunofluorescence** | A glow under UV light | ANA, DFA |
+| **ELISA** (EIA) | An enzyme makes color | HIV, hepatitis |
+| **Chemiluminescence** | Light | Most analyzers |
+| **Western blot** | Bands | Lyme |
+| **Lateral flow** | A line in minutes | Pregnancy, strep, COVID |
+In **radial immunodiffusion**, the size of the ring shows the amount.
+## ELISA in steps
+[order] Find an antibody with ELISA
+The well is coated with antigen
+Add the patient's serum
+Wash
+Add anti-human antibody with an enzyme
+Wash
+Add the substrate, and read the color
+: Poor washing gives **falsely positive** results.
+| Kind | Color and amount |
+| **Sandwich, indirect** | More color means **more** |
+| **Competitive** | More color means **less** |
+[widget:elisa]
+! In a **competitive** test the signal goes the **other way**. The same is true of most drug screens.
+## Titer
+The **last** (highest) dilution that still reacts. A titer of 1:64 is reported as 64. A **fourfold rise** (two tubes) between the first sample and one 2 to 4 weeks later proves a **new** infection. Test both samples **together**.
+[widget:titer]
+A change of one tube is within the error of the method.
+## Things that disturb
+- **Rheumatoid factor:** falsely positive IgM tests.
+- **Heterophile antibodies** (from contact with animals): falsely high sandwich tests.
+- **Hook effect:** too much antigen reads low.
+- **Biotin.**
+~ When a result does not fit the patient, dilute it. A true value falls in a straight line. A false one does not.
+?q A syphilis screen is negative, but the patient has a rash typical of the second stage. What could be wrong?
+= Prozone: dilute the serum and repeat
+* Postzone: add more antigen
+* The hook effect of biotin
+* The test is always negative in this stage
+: Very high antibody levels can hide the reaction.
+
+# auto | Immune diseases
+> When the army attacks its own town, overreacts, or does not show up.
+## Four kinds of hypersensitivity
+| Type | With | Speed | Example |
+| **I** | **IgE**, mast cells | Minutes | Hay fever, anaphylaxis |
+| **II** | **Antibody on cells** | Hours | Transfusion reaction, HDFN, Graves |
+| **III** | **Immune complexes** | Hours | Lupus, serum sickness |
+| **IV** | **T cells** | **2 to 3 days** | TB skin test, poison ivy, transplant |
+! **ACID:** **A**llergic, **C**ytotoxic, **I**mmune complex, **D**elayed.
+[widget:hyperpick]
+## ANA
+**Antinuclear antibodies**, by immunofluorescence on **HEp-2** cells. A **screen** for lupus: very sensitive, not specific.
+| Pattern | Antibody | Disease |
+| **Homogeneous** | DNA, **histone** | Lupus, **drug-induced lupus** |
+| **Rim (peripheral)** | **dsDNA** | **Lupus** |
+| **Speckled** | **Sm**, RNP, SSA, SSB | Lupus, mixed disease, **Sjögren** |
+| **Nucleolar** | RNA | **Scleroderma** |
+| **Centromere** | Centromere | **CREST** |
+[widget:anapat]
+**Specific for lupus:** **anti-dsDNA** and **anti-Sm**.
+## Who has which antibody?
+| Disease | Antibody |
+| **Rheumatoid arthritis** | **RF** (IgM against IgG), **anti-CCP** (more specific) |
+| **Graves** | Against the **TSH receptor** |
+| **Hashimoto** | **Anti-TPO**, thyroglobulin |
+| **Myasthenia gravis** | Acetylcholine receptor |
+| **Celiac disease** | **Tissue transglutaminase** (IgA) |
+| **Primary biliary cholangitis** | **Mitochondria** |
+| **Autoimmune hepatitis** | **Smooth muscle** |
+| **Goodpasture** | Basement membrane |
+| **Granulomatosis with polyangiitis** | **c-ANCA** (PR3) |
+| **Type 1 diabetes** | GAD65, islet cells |
+[widget:autopick]
+## Too much of one antibody
+| | Myeloma | Waldenström |
+| **Class** | IgG, IgA | **IgM** |
+| **Bones** | **Holes** | No |
+| **Blood** | Rouleaux | **Thick** (hyperviscosity) |
+| **Urine** | **Bence Jones** (light chains) | Sometimes |
+Bence Jones protein falls out at **60 °C** and dissolves again at 100 °C. The **urine strip misses it**.
+**Cryoglobulins** fall out in the cold. Keep the sample at **37 °C** until the serum is separated.
+## Too little
+| Disease | Missing |
+| **Bruton** | **B cells**, no antibodies. Boys |
+| **DiGeorge** | **T cells**, thymus. Low calcium |
+| **SCID** | **Both** |
+| **Wiskott-Aldrich** | Eczema, small platelets, infections |
+| **IgA deficiency** | IgA. The most common one |
+| **Chronic granulomatous disease** | Killing by neutrophils |
+| **HIV** | **CD4** cells. AIDS is under **200** per µL |
+## Transplant
+**Graft-versus-host:** donor T cells attack the patient. **HLA typing** is done by DNA methods. **Hyperacute** rejection comes within minutes, from antibodies that are already there. An identical twin is a **syngeneic** donor.
+~ A positive ANA in a healthy 70-year-old is common. Report the titer and the pattern, and let the doctor look at the patient.
+?q ANA 1:1280, with a rim pattern. Which test comes next?
+= Anti-dsDNA
+* Rheumatoid factor
+* Anti-TPO
+* HLA-B27
+: The rim pattern points to dsDNA, and dsDNA points to lupus.

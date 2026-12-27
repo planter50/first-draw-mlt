@@ -1,0 +1,539 @@
+@carb
+
+ch1 Which hormone lowers blood glucose?
+= Insulin
+- Glucagon
+- Cortisol
+- Growth hormone
+: All the others raise it.
+
+ch1 Which organ makes insulin?
+= The pancreas
+- The liver
+- The adrenal gland
+- The pituitary
+: It comes from the beta cells of the islets. The alpha cells make glucagon.
+
+ch3 A patient has these results. What is the best explanation?
+` Glucose           640 mg/dL
+` Sodium            129 mmol/L
+` Total CO2         8 mmol/L
+` Anion gap         29
+` Beta-hydroxybutyrate  high
+= Diabetic ketoacidosis
+- Lactic acidosis after a seizure
+- Hyperosmolar state without ketones
+- Kidney failure with uremia
+: High glucose, ketones and a high gap acidosis. The low sodium is partly the water that glucose pulls out of the cells.
+
+ch3 An HbA1c is 5.1% in a patient whose fasting glucose is always near 190 mg/dL. Which finding would explain it?
+= A hemolytic anemia with many young red cells
+- An iron deficiency anemia with old red cells
+- A sample that was drawn without fasting
+- A sample that sat overnight in the refrigerator
+: Young cells have had little time to pick up glucose, so HbA1c is falsely low. Iron deficiency tends to push it up.
+
+@lipid
+
+ch1 Which lipoprotein is called the "bad" cholesterol?
+= LDL
+- HDL
+- Chylomicrons
+- Albumin
+: It carries cholesterol to the tissues and into artery walls.
+
+ch1 What makes a serum look milky?
+= Triglycerides
+- Cholesterol
+- Bilirubin
+- Glucose
+: Cholesterol, even when it is very high, leaves serum clear.
+
+ch3 A patient has a triglyceride of 2,300 mg/dL and severe belly pain. Which complication do you think of, and which test confirms it?
+= Pancreatitis, with lipase
+- Hepatitis, with ALT
+- A heart attack, with troponin
+- Kidney stones, with uric acid
+: The risk rises steeply above 1,000 mg/dL. Very lipemic serum can also hide a raised amylase.
+
+@prot
+
+ch1 Which protein is the largest part of serum protein?
+= Albumin
+- Fibrinogen
+- Transferrin
+- IgG
+: It is made in the liver, keeps water in the vessels and carries many small molecules.
+
+ch1 Which organ makes albumin?
+= The liver
+- The kidney
+- The spleen
+- The bone marrow
+: Low albumin means the liver makes too little, the kidney or gut loses it, or the patient is very ill.
+
+ch3 Plasma, not serum, was put on an electrophoresis gel by mistake. What will you see?
+= An extra band between beta and gamma
+- An extra band in front of albumin
+- No band at all in the gamma region
+- A missing alpha-1 band
+: The extra band is fibrinogen. It looks like a monoclonal protein, so check the tube before you raise the alarm.
+
+@enz
+
+ch1 Which two enzymes rise most in damage to liver cells?
+= ALT and AST
+- ALP and GGT
+- Amylase and lipase
+- CK and LD
+: ALP and GGT rise most when bile cannot flow.
+
+ch1 Which enzyme rises most in muscle injury?
+= CK
+- ALP
+- GGT
+- Lipase
+: It can go above 100,000 U/L in rhabdomyolysis, and myoglobin turns the urine brown.
+
+ch3 A healthy 14-year-old boy has an ALP of 320 U/L. All other liver tests, GGT included, are normal. What does this mean?
+= His bones are growing
+- He has a blocked bile duct
+- He has early hepatitis
+- His sample was in EDTA
+: Growing bone makes ALP. Late pregnancy raises it as well, from the placenta. EDTA would make it low.
+
+@card
+
+ch1 Which test is the best for heart muscle damage?
+= Troponin
+- LD
+- AST
+- Amylase
+: High-sensitivity assays can show a change within one to three hours.
+
+ch3 Two high-sensitivity troponin results in a dialysis patient, three hours apart, are 58 and 59 ng/L (upper limit 14). What fits best?
+= Long-standing damage, not a new heart attack
+- A new heart attack that started an hour ago
+- A mix-up between two samples in the rack
+- A false result from hemolysis in both
+: A heart attack gives a **rise or fall**. Kidney and heart failure keep troponin steadily high.
+
+ch1 For which cancer is PSA used?
+= Prostate cancer
+- Breast cancer
+- Liver cancer
+- Ovarian cancer
+: It is made by the healthy prostate too, so an enlarged or inflamed prostate also raises it.
+
+@nitro
+
+ch1 Which waste product comes from muscle and is removed by the kidney?
+= Creatinine
+- Urea
+- Ammonia
+- Bilirubin
+: Urea comes from protein, by way of ammonia, in the liver.
+
+ch1 Which test do you expect to be high in gout?
+= Uric acid
+- Ammonia
+- Creatinine
+- Lactate
+: Uric acid is the end product of purines.
+
+ch3 An ammonia sample sat at room temperature for an hour before it was spun. The result is 95 µmol/L. What do you do?
+= Reject it and ask for a new sample on ice
+- Report it, because ammonia is stable
+- Correct it with a factor of 0.5
+- Report it and add "slightly hemolyzed"
+: Cells go on making ammonia in the tube. Put the tube on ice, spin it within 15 minutes, and keep the patient from smoking before the draw.
+
+@bili
+
+ch1 What is bilirubin made from?
+= Heme from old red cells
+- Protein from the diet
+- Cholesterol from the liver
+- Iron from the marrow
+: Macrophages turn heme into biliverdin and then bilirubin. The iron is used again.
+
+ch1 Which enzyme makes bilirubin water soluble in the liver?
+= UDP-glucuronosyltransferase
+- Alkaline phosphatase
+- Alanine aminotransferase
+- Lactate dehydrogenase
+: It adds glucuronic acid. Direct bilirubin is the form that can leave in the urine.
+
+ch3 A patient has these results. Which condition fits best?
+` Total bilirubin    9.8 mg/dL
+` Direct bilirubin   7.9 mg/dL
+` ALP                610 U/L
+` ALT                88 U/L
+` Urine bilirubin    positive
+` Urobilinogen       absent
+= A stone in the common bile duct
+- Acute viral hepatitis
+- Hemolytic anemia
+- Gilbert syndrome
+: ALP rises far more than ALT, most bilirubin is direct, and none reaches the gut. In hepatitis, ALT would lead.
+
+@lytes
+
+ch1 Which ion is the main one outside the cells?
+= Sodium
+- Potassium
+- Magnesium
+- Phosphate
+: Potassium is the main one inside. That is why hemolysis raises potassium.
+
+ch1 Which organ controls the potassium level?
+= The kidney
+- The liver
+- The lung
+- The spleen
+: Aldosterone tells the kidney to keep sodium and let potassium go.
+
+ch3 Measured osmolality is 340 mOsm/kg. Sodium is 140 mmol/L, glucose 90 mg/dL and BUN 14 mg/dL. What is the osmolal gap?
+= 50, which suggests an alcohol
+- 5, which is normal
+- 50, which is normal
+- 200, which suggests an error
+: 2 × 140 + 90 ÷ 18 + 14 ÷ 2.8 = 290. 340 - 290 = 50. A normal gap is under about 10.
+
+ch3 A sweat chloride is 78 mmol/L in a child with repeated chest infections. What does it mean?
+= It supports cystic fibrosis
+- It is a normal result
+- It shows dehydration only
+- It rules out cystic fibrosis
+: 60 or more is positive. The sweat is brought out with pilocarpine.
+
+@gas
+
+ch1 What is the normal range for the pH of arterial blood?
+= 7.35 to 7.45
+- 7.25 to 7.35
+- 7.45 to 7.55
+- 6.95 to 7.15
+: Below is acidosis and above is alkalosis.
+
+ch1 Which organ controls the carbon dioxide in blood?
+= The lung
+- The kidney
+- The liver
+- The heart
+: The kidney controls bicarbonate, but it needs days. The lung needs minutes.
+
+ch3 What does this blood gas show?
+` pH      7.40
+` pCO2    60 mmHg
+` HCO3    36 mmol/L
+= A fully compensated or mixed disorder
+- A normal acid-base state
+- An acute respiratory acidosis
+- A sample with an air bubble
+: A normal pH does not mean a normal gas. Both of the others are far outside the range, so a respiratory acidosis is balanced by a high bicarbonate.
+
+@miner
+
+ch1 Which hormone raises calcium in the blood?
+= Parathyroid hormone
+- Calcitonin
+- Insulin
+- Thyroxine
+: It takes calcium from bone, saves it in the kidney and switches on vitamin D.
+
+ch1 Which protein carries iron in the blood?
+= Transferrin
+- Ferritin
+- Albumin
+- Haptoglobin
+: TIBC is a way to measure how much of it there is.
+
+ch3 An ionized calcium sample was left open for an hour. What happens to the result?
+= It falls, because the pH rises
+- It rises, because the pH rises
+- It falls, because calcium evaporates
+- It does not change
+: Carbon dioxide leaves, the pH rises, and more calcium sticks to albumin. Keep the sample closed and fill it completely.
+
+@endo
+
+ch1 Which gland makes TSH?
+= The pituitary
+- The thyroid
+- The adrenal gland
+- The hypothalamus
+: The hypothalamus makes TRH, which tells the pituitary to make TSH.
+
+ch1 Which hormone does the adrenal cortex make?
+= Cortisol
+- Insulin
+- Epinephrine
+- Prolactin
+: The medulla, the inner part, makes epinephrine.
+
+ch3 A patient has high blood pressure, a potassium of 2.7 mmol/L, high aldosterone and very low renin. What is this?
+= Conn syndrome
+- Addison disease
+- Cushing disease
+- Pheochromocytoma
+: The adrenal gland makes aldosterone by itself, so renin is switched off.
+
+ch3 A patient who takes large doses of biotin has a very low TSH and a high free T4, but feels well. The assay uses biotin and streptavidin. What do you suggest?
+= Repeat the tests after some days without biotin
+- Report hyperthyroidism as a critical value
+- Add more reagent and repeat the test at once
+- Dilute the sample with water and repeat
+: Biotin lowers sandwich assays such as TSH and raises competitive ones such as free T4. Together they look just like hyperthyroidism.
+
+@drug
+
+ch1 Which organ breaks down most drugs?
+= The liver
+- The spleen
+- The thyroid
+- The skin
+: The kidney then removes most of what is left.
+
+ch3 A patient swallowed many acetaminophen tablets four hours ago. How is the blood level used?
+= It is plotted against time on the Rumack-Matthew chart
+- It is compared with the level on the next day only
+- It is added to the salicylate level and halved
+- It is useless until liver enzymes rise
+: From four hours on, the chart shows who needs the antidote, *N*-acetylcysteine.
+
+ch3 A urine drug screen is positive for amphetamines, and the patient takes only a cold remedy. What is next?
+= Confirm with mass spectrometry
+- Repeat the same immunoassay twice
+- Report the positive result as proof
+- Test the hair of the patient
+: Immunoassays can cross-react with pseudoephedrine and other drugs. Mass spectrometry identifies the exact molecule.
+
+@abo
+
+bb1 Which ABO type is the most common in the United States?
+= O
+- A
+- B
+- AB
+: About 45% are O, 40% A, 11% B and 4% AB. The shares differ between ethnic groups.
+
+bb1 What does reverse typing look for?
+= Antibodies in the patient's plasma
+- Antigens on the patient's red cells
+- Antibodies on the patient's red cells
+- Antigens on the patient's white cells
+: It tests plasma against known A1 and B cells.
+
+bb1 Which class are most anti-A and anti-B antibodies in type A and B people?
+= IgM
+- IgG
+- IgA
+- IgE
+: They clump cells at room temperature and switch on complement. That is why an ABO error is so dangerous.
+
+bb3 A 71-year-old man with colon cancer types like this. He was type A two years ago. What is likely?
+` Anti-A 4+    Anti-B 1+ weak
+` A1 cells 0   B cells 4+
+= Acquired B antigen
+- A real change to type AB
+- A subgroup of B
+- A cold autoantibody
+: Enzymes of gut bacteria change the A antigen so that it looks like B. His plasma still has anti-B. He gets type A or O red cells.
+
+bb3 A type AB father and a type O mother have a child. Which types are possible?
+= A or B
+- AB or O
+- A, B or AB
+- O only
+: The father gives A or B, and the mother always gives O.
+
+@rh
+
+bb1 About how many people of European descent are D negative?
+= 15%
+- 50%
+- 2%
+- 85%
+: It is lower in Black people, near 8%, and under 1% in most of East Asia.
+
+bb1 A person who is "Rh positive" has which antigen?
+= D
+- C
+- E
+- K
+: The Rh system has more than 50 antigens, but only D gives this name.
+
+bb3 A patient types D+ C+ E- c- e+. What is the most likely genotype?
+= R1R1
+- R1r
+- R2R2
+- R0r
+: No c means that both chromosomes carry C. No E and D positive makes both of them DCe, or R1.
+
+bb3 A patient who is R1R1 made anti-E. Which other antibody should you look for?
+= Anti-c
+- Anti-C
+- Anti-e
+- Anti-D
+: The patient lacks both E and c, and an exposure to E came most likely from R2 cells, which carry c as well. Many labs give c negative blood here.
+
+@bgs
+
+bb1 Are most antibodies against Kell, Kidd and Duffy IgG or IgM?
+= IgG
+- IgM
+- IgA
+- IgD
+: They react at the antiglobulin phase, and people make them only after a transfusion or a pregnancy.
+
+bb1 Which antibodies can be found in people who were never transfused or pregnant?
+= Anti-M and anti-Le(a)
+- Anti-K and anti-D
+- Anti-Jk(a) and anti-Jk(b)
+- Anti-Fy(a) and anti-c
+: They are often cold IgM antibodies and usually harmless.
+
+bb3 An antibody reacts 2+ with untreated panel cells and not at all after ficin. Which antibody is possible?
+= Anti-Fy(a)
+- Anti-Jk(a)
+- Anti-K
+- Anti-E
+: Ficin destroys Duffy. It strengthens Kidd and Rh, and leaves Kell as it was.
+
+@absc
+
+bb1 What does the antibody screen look for?
+= Unexpected antibodies in the plasma
+- Expected anti-A and anti-B in the plasma
+- Antigens on the donor's red cells
+- Antibodies already on the red cells
+: The screen cells are type O, so that anti-A and anti-B cannot react.
+
+bb1 Why are screening cells always type O?
+= So that anti-A and anti-B do not react with them
+- Because type O cells last longer in storage
+- Because type O cells carry no antigens at all
+- So that they can be used for reverse typing
+: They still carry all the important antigens of the other systems.
+
+bb3 A pregnant woman got RhIG three weeks ago. Her antibody screen now shows a weak anti-D. What does this most likely mean?
+= The anti-D comes from the injection
+- She has made her own strong anti-D
+- Her baby has made an anti-D
+- She was typed wrongly as D negative
+: Passive anti-D is weak, rarely above a titer of 4, and fades over weeks. Ask for the history before you call it a new antibody.
+
+@xm
+
+bb1 In an emergency, before the type is known, which red cells does a woman of childbearing age get?
+= O, D negative
+- O, D positive
+- AB, D negative
+- A, D negative
+: Many hospitals give O positive to men and older women in order to save the rare units.
+
+bb1 What does a major crossmatch mix?
+= The patient's plasma and the donor's red cells
+- The patient's red cells and the donor's plasma
+- The patient's plasma and the patient's cells
+- The donor's plasma and the donor's cells
+: Think of the direction of the danger: the patient's antibodies attack the donor's cells.
+
+bb3 The current sample types as B positive. The record from last year says A positive. What do you do first?
+= Collect a new sample and issue only type O red cells
+- Trust the current sample and issue type B red cells
+- Trust the old record and issue type A red cells
+- Issue type AB red cells until it is solved
+: One of the two samples came from another person. This is a "wrong blood in tube" until you prove something else.
+
+@dat
+
+bb1 What does a positive DAT mean?
+= Antibody or complement is on the patient's red cells
+- Antibody is free in the patient's plasma
+- The patient's red cells lack the D antigen
+- The patient's blood type is unknown
+: "Direct" means that it already happened in the body.
+
+bb3 A patient with new anemia has a DAT that is positive with anti-C3d only. The antibody reacts at 4 °C up to 30 °C and clumps type O adult cells more than cord cells. What is this?
+= Cold agglutinin disease, with anti-I
+- Warm autoimmune hemolysis, with IgG
+- Paroxysmal cold hemoglobinuria, with anti-P
+- A delayed reaction, with anti-Jk(a)
+: Cord cells carry i, not I. In paroxysmal cold hemoglobinuria the antibody is an IgG found with the Donath-Landsteiner test.
+
+@hdfn
+
+bb1 Which antibody does RhIG contain?
+= Anti-D
+- Anti-A
+- Anti-K
+- Anti-c
+: It covers the baby's D positive cells before the mother's immune system can react.
+
+bb1 Which mothers get RhIG?
+= D negative mothers without their own anti-D
+- D positive mothers with a D negative baby
+- All mothers of type O with a type A baby
+- D negative mothers who already made anti-D
+: Once a mother has her own anti-D, the injection comes too late.
+
+bb3 Which laboratory test follows the anemia of an unborn baby without a needle?
+= None: Doppler ultrasound does this
+- The mother's DAT, once each week
+- The mother's haptoglobin, weekly
+- A Kleihauer-Betke test, weekly
+: The laboratory follows the titer of the mother's antibody. Once it reaches a critical level, usually 16 or 32, Doppler takes over.
+
+@comp
+
+bb1 Which component is given for a low platelet count with bleeding?
+= Platelets
+- Red cells
+- Cryoprecipitate
+- Plasma
+: One adult dose raises the count by about 30 to 60 ×10³/µL.
+
+bb1 At which temperature is fresh frozen plasma stored?
+= -18 °C or colder
+- 1 to 6 °C
+- 20 to 24 °C
+- 37 °C
+: It keeps for a year. Once thawed, it is good for 24 hours at 1 to 6 °C, or for five days when it is relabeled as thawed plasma.
+
+bb3 A patient has a fibrinogen of 60 mg/dL and heavy bleeding after a birth. Which product raises fibrinogen fastest in a small volume?
+= Cryoprecipitate
+- Fresh frozen plasma
+- Red cells
+- Albumin
+: A pool of ten units raises it by about 70 mg/dL in an adult. Some hospitals use fibrinogen concentrate.
+
+@rxn
+
+bb1 What is the first step in every suspected transfusion reaction?
+= Stop the transfusion
+- Slow the transfusion
+- Call the patient's family
+- Draw a new crossmatch sample
+: Then keep the vein open with saline.
+
+bb1 What is the most common cause of a fatal acute hemolytic reaction?
+= A mix-up in identification
+- A rare antibody
+- A blood unit that was too cold
+- An allergy to plasma
+: The wrong tube label or the wrong patient, not a difficult antibody.
+
+bb3 Results after a suspected reaction are shown. What is the best conclusion?
+` Clerical check        no error
+` Plasma, before        yellow
+` Plasma, after         yellow
+` DAT, before           negative
+` DAT, after            negative
+` Temperature           37.0 to 38.4 °C
+= No sign of hemolysis: a febrile reaction is likely
+- An acute hemolytic reaction from an ABO mistake
+- A delayed hemolytic reaction from an old antibody
+- A reaction that needs no further attention at all
+: Clear plasma and a negative DAT speak against hemolysis. Keep bacteria in mind if the fever is high or the patient looks ill.

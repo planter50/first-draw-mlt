@@ -1,0 +1,284 @@
+@bili
+
+ch2 Total bilirubin 5.2 mg/dL with a direct of 0.3, a high reticulocyte count and no bilirubin in the urine. What kind of jaundice is this?
+= Before the liver: hemolysis
+- In the liver: hepatitis
+- After the liver: a blocked duct
+- Gilbert syndrome
+: Indirect bilirubin is bound to albumin and cannot be filtered, so it never reaches the urine.
+
+ch2 Total bilirubin 11 mg/dL with a direct of 9.4, pale stools and no urobilinogen in the urine. What is this?
+= A blocked bile duct
+- Hemolysis
+- Hepatitis
+- A newborn physiological jaundice
+: With nothing reaching the gut there is no urobilinogen to be made and the stool loses its color.
+
+ch2 A well adult has a total bilirubin of 2.1 mg/dL, almost all indirect, after a day of fasting, with normal enzymes. What is this?
+= Gilbert syndrome
+- Hemolysis
+- Hepatitis
+- Crigler-Najjar syndrome
+: A mild, harmless shortage of the conjugating enzyme, which shows up when the patient fasts or is ill.
+
+ch2 Why must a bilirubin sample be protected from light?
+= Light breaks bilirubin down, and it reads low
+- Light makes more bilirubin, and it reads high
+- Light makes the serum clot a second time
+- Light turns indirect into direct bilirubin
+: Wrap the tube, or use an amber one. This matters most for newborn samples.
+
+ch2 Which bilirubin crosses into the brain in a newborn, and what is the danger called?
+= The unconjugated, indirect form, which can cause kernicterus
+- The conjugated, direct form, which can cause kernicterus
+- Both forms equally
+- Neither: bilirubin cannot cross
+: It is fat soluble and not yet bound. This is why newborn jaundice is treated with light before the level climbs.
+
+@lytes
+
+ch2 Sodium 140, chloride 100, bicarbonate 12 mmol/L. What is the anion gap, and what does it mean?
+= 28, which is high
+- 12, which is normal
+- 40, which is high
+- 28, which is normal
+: Na - (Cl + HCO3). Normal is about 7 to 16. MUDPILES covers methanol, uremia, ketoacidosis, propylene glycol, isoniazid, lactate, ethylene glycol and salicylate.
+
+ch2 A potassium comes back at 6.4 mmol/L in a well outpatient, and the serum is pink. What do you do?
+= Note the hemolysis and ask for a new sample
+- Phone it as a critical value
+- Report it with no comment
+- Repeat it on the same tube
+: Red cells are full of potassium. A hemolyzed potassium is not the patient's potassium.
+
+ch2 Which other cause raises a potassium falsely in a sample that looks clear?
+= A very high platelet count
+- A very high triglyceride
+- A very high bilirubin
+- A very high glucose
+: A plasma potassium from a heparin tube avoids it, because the sample never clots.
+
+ch2 Sodium 118 mmol/L with a concentrated urine and no edema, in a patient on carbamazepine. What is the likely cause?
+= Too much antidiuretic hormone
+- Dehydration
+- Diabetes insipidus
+- An artifact from lipemia
+: Water is held back, so the sodium is diluted. The urine stays inappropriately concentrated.
+
+ch3 Sodium 128 mmol/L with a glucose of 800 mg/dL. What is the corrected sodium, roughly?
+= About 138 mmol/L
+- About 118 mmol/L
+- About 128 mmol/L
+- About 148 mmol/L
+: Sodium falls about 1.6 mmol/L for every 100 mg/dL of glucose over normal, because water is pulled out of the cells.
+
+ch2 Which electrolyte pattern fits vomiting for several days?
+= A low chloride and a high bicarbonate, with a low potassium
+- A high chloride and a low bicarbonate
+- A high sodium and a high chloride
+- A low sodium and a high bicarbonate with a high chloride
+: Stomach acid is lost, so chloride and hydrogen go with it.
+
+@gas
+
+ch3 pH 7.26, pCO2 60 mmHg, bicarbonate 26 mmol/L. What is this?
+= Uncompensated respiratory acidosis
+- Metabolic acidosis
+- Respiratory alkalosis
+- Compensated metabolic acidosis
+: The pH is acid and the carbon dioxide explains it. ROME: respiratory opposite, metabolic equal.
+
+ch3 pH 7.48, pCO2 30 mmHg, bicarbonate 22 mmol/L, in an anxious patient breathing fast. What is this?
+= Respiratory alkalosis
+- Metabolic alkalosis
+- Respiratory acidosis
+- A normal gas
+: Blowing off carbon dioxide raises the pH. The bicarbonate is only slightly low so far.
+
+ch3 pH 7.22, pCO2 25 mmHg, bicarbonate 10 mmol/L. What is this?
+= Metabolic acidosis, partly compensated
+- Respiratory acidosis, partly compensated
+- Metabolic alkalosis, uncompensated
+- Respiratory alkalosis, uncompensated
+: The low bicarbonate explains the acid pH, and the low carbon dioxide shows the lungs trying to help.
+
+ch2 A blood gas sits at room temperature for 40 minutes before it is run. What happens?
+= pO2 and pH fall, and pCO2 rises
+- pO2 and pH rise, and pCO2 falls
+- pO2 rises, and nothing else moves
+- pH falls, and nothing else moves
+: Run it within 15 minutes, or keep it on ice. Air bubbles push the pO2 the other way, falsely high.
+
+ch2 Which sample error raises the pO2 and lowers the pCO2?
+= An air bubble left in the syringe
+- Too much heparin
+- A delay at room temperature
+- Hemolysis
+: Expel bubbles at once and cap the syringe.
+
+ch2 Why must a blood gas syringe not hold too much liquid heparin?
+= It dilutes the sample and lowers pCO2
+- It clots the sample and lowers the pO2
+- It frees potassium and raises the pH
+- It breaks red cells and raises pCO2
+: Dry, balanced heparin avoids both the dilution and the shift in electrolytes.
+
+@miner
+
+ch2 Total calcium 7.6 mg/dL with an albumin of 2.2 g/dL. What is the corrected calcium?
+= 9.0 mg/dL, which is normal
+- 6.2 mg/dL, which is low
+- 7.6 mg/dL, which is low
+- 10.6 mg/dL, which is high
+: Calcium + 0.8 × (4 - albumin) = 7.6 + 0.8 × 1.8. About half the calcium travels bound to albumin.
+
+ch2 Calcium high, phosphorus low, PTH high. What is this?
+= Primary hyperparathyroidism
+- Secondary hyperparathyroidism
+- Hypoparathyroidism
+- Vitamin D deficiency
+: PTH pulls calcium out of bone and makes the kidney dump phosphate.
+
+ch2 Calcium low, phosphorus high, PTH high, in a patient on dialysis. What is this?
+= Secondary hyperparathyroidism
+- Primary hyperparathyroidism
+- Hypoparathyroidism
+- An overdose of vitamin D
+: The failing kidney keeps phosphate and makes no active vitamin D, so the parathyroids work harder and harder.
+
+ch2 Calcium high with a **low** PTH in a patient with a lung tumor. What is going on?
+= The tumor makes a PTH-like peptide
+- The parathyroids work on their own
+- The patient lacks vitamin D
+- The tumor uses up calcium
+: The peptide acts like PTH but is not measured by the PTH assay, so the real PTH is suppressed.
+
+ch2 Which electrolyte must be checked when a low potassium will not correct?
+= Magnesium
+- Calcium
+- Phosphate
+- Chloride
+: Low magnesium makes the kidney waste potassium, so nothing works until it is replaced.
+
+@endo
+
+ch2 TSH 18 mIU/L with a low free T4. What is this?
+= Primary hypothyroidism
+- Secondary hypothyroidism
+- Primary hyperthyroidism
+- Subclinical hypothyroidism
+: The gland fails and the pituitary shouts. Subclinical means a raised TSH with a normal free T4.
+
+ch2 TSH 0.01 mIU/L with a high free T4 in a patient with a rapid pulse and weight loss. What is this?
+= Primary hyperthyroidism
+- Primary hypothyroidism
+- Secondary hyperthyroidism
+- A normal result
+: Graves disease is the usual cause, and a thyroid receptor antibody confirms it.
+
+ch2 TSH low and free T4 low, after pituitary surgery. What is this?
+= Secondary hypothyroidism
+- Primary hypothyroidism
+- Primary hyperthyroidism
+- A laboratory error
+: Both low means the boss has gone. In primary disease the two move in opposite directions.
+
+ch2 A pregnant woman has a high total T4 with a normal free T4 and a normal TSH. What is happening?
+= Estrogen raised the protein that carries T4
+- The thyroid makes too much active hormone
+- The pituitary has stopped making its TSH
+- The baby's thyroid adds its own hormone
+: This is why the free hormone is measured. Thyroid binding globulin also rises on the contraceptive pill.
+
+ch2 Cortisol is high and ACTH is high, and a high-dose dexamethasone test suppresses the cortisol. Where is the problem?
+= The pituitary: Cushing disease
+- The adrenal gland
+- A lung tumor making ACTH
+- Nowhere: this is normal
+: A pituitary tumor keeps some feedback, so a high dose suppresses it. An adrenal tumor has a low ACTH, and an ectopic source suppresses at no dose.
+
+ch2 Cortisol is low and ACTH is high, with a low sodium and a high potassium. What is this?
+= Addison disease
+- Cushing syndrome
+- Secondary adrenal failure
+- Conn syndrome
+: The adrenal cortex has failed, so aldosterone goes too, which explains the electrolytes.
+
+ch2 When is a cortisol drawn to be most useful, and why?
+= At 8 am, when it is highest
+- At midnight, when it is highest
+- At 8 am, when it is lowest
+- At noon, when it is steady
+: Cortisol follows a daily rhythm. A midnight cortisol is used the other way, to look for Cushing syndrome.
+
+@drug
+
+ch2 When is a trough drug level drawn?
+= Just before the next dose
+- Thirty minutes after the dose
+- At the peak
+- At any time
+: The trough shows whether the level stays high enough, and whether it is building up to a toxic level.
+
+ch2 How long until a drug reaches a steady state?
+= About five half-lives
+- About two half-lives
+- One dose
+- Twenty-four hours, whatever the drug
+: Levels drawn before then are not yet meaningful for dose adjustment.
+
+ch2 Which tube must **not** be used for a lithium level, and why?
+= A green tube with lithium heparin, which adds lithium
+- A lavender tube with EDTA, which takes lithium away
+- A plain red tube, because the clot takes up lithium
+- A green tube with sodium heparin, which hides lithium
+: Use a plain red tube, or a sodium heparin tube.
+
+ch2 Which sample does tacrolimus or cyclosporine need?
+= Whole blood in EDTA
+- Serum
+- Plasma from a green tube
+- Urine
+: Most of the drug is inside the red cells, so serum would miss it.
+
+ch2 A phenytoin total level is in range but the patient has side effects and a low albumin. What should be measured?
+= The free phenytoin
+- The total again
+- A urine level
+- Nothing: the total is enough
+: Only the free drug acts. When albumin is low, the free fraction rises while the total looks normal.
+
+ch2 A high osmolal gap, a high anion gap and blurred vision. Which poison is this?
+= Methanol
+- Ethylene glycol
+- Isopropanol
+- Salicylate
+: It turns into formic acid, which attacks the optic nerve. Ethylene glycol does the same to the kidney and gives oxalate crystals.
+
+ch2 A high osmolal gap with ketones and **no** acidosis. Which alcohol is this?
+= Isopropanol
+- Methanol
+- Ethylene glycol
+- Ethanol
+: It becomes acetone, which is a ketone but not an acid.
+
+ch2 A patient has a cherry-red skin color and a normal reading on the pulse oximeter. What is the poison, and which test finds it?
+= Carbon monoxide, found by co-oximetry
+- Cyanide, found by a blood gas
+- Methemoglobin, found by a pulse oximeter
+- Salicylate, found by a serum level
+: The pulse oximeter cannot tell carboxyhemoglobin from oxyhemoglobin. A co-oximeter measures each form separately.
+
+ch2 An early respiratory alkalosis followed by a metabolic acidosis, with ringing in the ears. Which poison is this?
+= Salicylate
+- Acetaminophen
+- Carbon monoxide
+- Methanol
+: It first drives breathing, then the acid builds up. Acetaminophen damages the liver quietly, with few early signs.
+
+ch2 Sort each poison with the clue that gives it away.
+[Methanol] Blindness|Formic acid|A high osmolal and anion gap
+[Ethylene glycol] Oxalate crystals in the urine|Kidney failure
+[Carbon monoxide] A cherry-red color|A normal pulse oximeter
+[Organophosphate] A low cholinesterase|Work on a farm
+: The osmolal gap sorts the alcohols, and then one clue names which.

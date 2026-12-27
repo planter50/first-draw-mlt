@@ -1,0 +1,160 @@
+draw | The order of draw | Culture, light blue, red or gold, green, lavender, gray
+draw | Which additive ruins calcium and potassium in a gold tube? | Potassium EDTA from a lavender tube
+draw | The longest time for a tourniquet | One minute
+draw | Depth of a heel stick | 2 mm at most, on the sides of the heel
+draw | Which samples go on ice? | Ammonia, lactate, ACTH, and gases that must wait
+qc | 1-3s | One control past 3 SD: random error, reject
+qc | 2-2s | Two in a row past 2 SD on the same side: systematic error
+qc | R-4s | One high and one low in the same run, 4 SD apart: random error
+qc | Shift or trend? | Shift: a sudden step. Trend: a slow walk
+qc | Accuracy or precision? | Accuracy: near the truth. Precision: near each other
+math | Two serial dilutions of 1:10 and 1:5 | 1:50. Multiply
+math | Percent weight in volume | Grams in 100 mL
+math | C1 × V1 = ? | C2 × V2
+stats | Sensitivity | TP ÷ (TP + FN). Finds the sick
+stats | Specificity | TN ÷ (TN + FP). Spares the healthy
+stats | What changes the predictive value? | How common the disease is
+instr | Nephelometry or turbidimetry? | Nephelometry: light scattered to the side. Turbidimetry: light lost straight ahead
+instr | What measures pH and pCO2? | Potentiometry. pO2 uses amperometry
+instr | Wavelength of NADH | 340 nm
+safety | RACE | Rescue, alarm, contain, extinguish
+safety | Colors of the NFPA diamond | Blue health, red fire, yellow instability, white special
+heme | Life of a red cell, a platelet, a neutrophil in blood | 120 days, 7 to 10 days, about 10 hours
+heme | Hormone for red cells, and where it is made | Erythropoietin, in the kidney
+heme | Haptoglobin in hemolysis | Low
+heme | Corrected reticulocyte count | Retic % × Hct ÷ 45
+cbc | MCV | Hct × 10 ÷ RBC
+cbc | MCHC over 37 | Cold agglutinins, lipemia or hemolysis. Fix the sample
+cbc | Rule of three | RBC × 3 = Hgb. Hgb × 3 = Hct
+cbc | Corrected WBC | WBC × 100 ÷ (100 + nRBC)
+rbcm | Howell-Jolly bodies | DNA. No working spleen
+rbcm | Schistocytes | DIC, TTP, HUS, heart valve
+rbcm | Teardrop cells | Myelofibrosis
+rbcm | Rouleaux or cold clumps? | Rouleaux go away with saline. Cold clumps go away with warmth
+micro | Iron deficiency: ferritin, TIBC, RDW | Low, high, high
+micro | Chronic disease: ferritin, TIBC | High or normal, low
+micro | Mentzer index under 13 | Thalassemia
+macro | B12 or folate? | Methylmalonic acid is high only in B12 deficiency
+macro | Bite cells and Heinz bodies | G6PD deficiency
+macro | CD55 and CD59 missing | Paroxysmal nocturnal hemoglobinuria
+hgb | HbA, F, A2 chains | α2β2, α2γ2, α2δ2
+hgb | Alkaline gel, fastest first | A, F, S, C
+hgb | A2 over 3.5% | Beta thalassemia minor
+wbc | White cells from most to least | Neutrophil, lymphocyte, monocyte, eosinophil, basophil
+wbc | Last granulocyte that can divide | Myelocyte
+wben | Reactive lymphocytes or blasts? | Reactive cells vary. Blasts are copies
+wben | High LAP or low LAP? | High: infection. Low: CML
+leuk | Auer rods | Acute **myeloid** leukemia
+leuk | t(9;22), t(15;17), t(8;14) | CML, promyelocytic, Burkitt
+leuk | TRAP positive with a dry tap | Hairy cell leukemia
+leuk | CRAB | Calcium, renal, anemia, bone: myeloma
+plts | Only ristocetin works | Glanzmann. GP IIb/IIIa
+plts | Everything works but ristocetin, giant platelets | Bernard-Soulier. GP Ib
+plts | Clumps in EDTA | Redraw in citrate, multiply by 1.1
+coag | PT tests which factors? | VII, X, V, II, I
+coag | aPTT tests which factors? | XII, XI, IX, VIII, X, V, II, I
+coag | Vitamin K factors | II, VII, IX, X. Also protein C and S
+coag | Mix corrects | A factor is missing
+bleed | DIC: PT, aPTT, fibrinogen, D-dimer, platelets | Long, long, low, high, low
+bleed | Hemophilia A and B | VIII and IX. aPTT long, PT normal
+bleed | Factor V low: liver or vitamin K? | Liver
+carb | Diabetes: fasting, 2 hours, A1c | 126, 200, 6.5%
+carb | Glucose loss in an unspun tube | 5 to 7% an hour
+carb | Fructosamine shows | The last 2 to 3 weeks
+lipid | LDL by formula | Total - HDL - TG ÷ 5, not over TG 400
+lipid | Cream on top after a night in the cold | Chylomicrons
+prot | Beta-gamma bridge | Cirrhosis
+prot | Extra band between beta and gamma | Fibrinogen: it is plasma
+enz | ALP and GGT high | Bile ducts. ALP alone: bone
+enz | AST twice ALT | Alcohol
+enz | Best enzyme for the pancreas | Lipase
+card | First to rise, best, best for a second attack | Myoglobin, troponin, CK-MB
+card | BNP | Heart failure
+nitro | BUN ÷ creatinine over 20 | Before the kidney: dehydration, gut bleeding
+nitro | Creatinine clearance | U × V ÷ P, V in mL per minute
+bili | Hemolysis, hepatitis, blocked duct | Indirect; both; direct with high ALP
+bili | Bilirubin in urine is always | Conjugated
+lytes | Anion gap | Na - (Cl + HCO3), 7 to 16
+lytes | Osmolality | 2 × Na + glucose ÷ 18 + BUN ÷ 2.8
+lytes | Potassium in hemolysis | Falsely high
+gas | ROME | Respiratory opposite, metabolic equal
+gas | Air bubble in a gas syringe | pO2 up, pCO2 down
+miner | Corrected calcium | Ca + 0.8 × (4 - albumin)
+miner | PTH does what to calcium and phosphorus? | Calcium up, phosphorus down
+endo | Primary hypothyroidism | TSH high, free T4 low
+endo | Cushing disease or adrenal tumor? | ACTH high, or ACTH low
+endo | Conn syndrome | Aldosterone high, renin low, potassium low
+drug | Trough and peak | Just before the dose, and after it
+drug | Steady state | About five half-lives
+drug | Osmolal gap with oxalate crystals | Ethylene glycol
+abo | Type O plasma holds | Anti-A, anti-B and anti-A,B
+abo | Missing reactions in the back type | Age, newborns, low antibodies
+abo | Anti-A1 lectin | *Dolichos biflorus*
+rh | R1, R2, R0, r | DCe, DcE, Dce, dce
+rh | Anti-E: which one do you also look for? | Anti-c
+bgs | Destroyed by ficin | Duffy, M, N
+bgs | Made stronger by ficin | Rh, Kidd, Lewis, I, P1
+bgs | Not changed by ficin | Kell
+bgs | Anti-I and anti-i | *Mycoplasma*, and mononucleosis
+absc | Rule out with which cells? | Cells that do **not** react, best homozygous
+absc | All cells and the autocontrol react | Autoantibody
+xm | Share of K negative donors | 91%
+xm | How old may the sample be after a recent transfusion? | Three days
+dat | DAT with IgG, DAT with C3 only | Warm, and cold autoimmune hemolysis
+dat | Check cells must | Clump. If not, the test does not count
+hdfn | RhIG vials | Fetal % × 50 ÷ 30, round, add 1
+hdfn | When is RhIG given? | At 28 weeks, and within 72 hours of birth
+hdfn | Anti-K does what to the baby? | It also stops the marrow
+comp | Red cells, platelets, plasma: temperature | 1 to 6 °C, 20 to 24 °C, -18 °C or colder
+comp | Irradiated | Prevents graft-versus-host disease
+comp | One red cell unit | Hgb up by 1, Hct by 3
+rxn | First step in every reaction | Stop the transfusion
+rxn | TRALI or TACO? | Low pressure, or high pressure with high BNP
+rxn | Fever, back pain, red urine | Acute hemolytic: ABO mistake
+imm | Which antibody crosses the placenta? | IgG
+imm | Where do the complement pathways meet? | C3
+imm | First and second response | IgM, slow. IgG, fast
+sero | Prozone | Too much antibody. Dilute
+sero | A titer rises from 8 to 32 | Fourfold: a recent infection
+sero | RPR and FTA-ABS after treatment | RPR falls, FTA-ABS stays
+auto | Anti-dsDNA, anti-Sm | Lupus
+auto | Anti-CCP | Rheumatoid arthritis
+auto | Types I to IV | IgE, antibody on cells, immune complexes, T cells
+infser | Only anti-HBs | Vaccine
+infser | Only anti-HBc IgM | Window period
+infser | VCA IgM +, EBNA - | New Epstein-Barr infection
+uachem | What does vitamin C hide? | Blood, glucose, bilirubin, nitrite
+uachem | Ketone that the strip misses | Beta-hydroxybutyrate
+uachem | Blood pad +, no cells, clear plasma | Myoglobin
+uamic | Red cell casts | Glomerulonephritis
+uamic | White cell casts | Pyelonephritis
+uamic | Hexagons, coffin lids, envelopes | Cystine, triple phosphate, calcium oxalate
+fluid | Spinal fluid tubes 1, 2, 3 | Chemistry, micro, cells
+fluid | Bacterial meningitis | Neutrophils, very low glucose, high protein
+fluid | Gout or pseudogout? | Yellow when parallel, or blue when parallel
+mspec | Gram stain steps | Violet, iodine, alcohol, safranin
+mspec | Good sputum | Many neutrophils, few squamous cells
+mspec | 0.001 mL loop: multiply by | 1,000
+gpc | Staph or strep? | Catalase + is staph
+gpc | Bacitracin, CAMP, optochin | Group A, group B, pneumococcus
+gpc | PYR + and grows in 6.5% salt | *Enterococcus*
+gpr | Tumbling at room temperature | *Listeria*
+gpr | *B. anthracis* or *B. cereus*? | Anthracis does not move and does not hemolyze
+gpr | Double zone of hemolysis | *C. perfringens*
+gnr | All Enterobacterales are | Oxidase negative
+gnr | IMViC of *E. coli* and *Klebsiella* | + + - - and - - + +
+gnr | *Salmonella* or *Shigella*? | Salmonella moves and makes H2S
+gnr | Fast urease and swarming | *Proteus*
+fast | X and V factor | Hemin and NAD: *H. influenzae*
+fast | Glucose and maltose, glucose alone | *N. meningitidis*, *N. gonorrhoeae*
+fast | BCYE agar | *Legionella*
+ast | Heavy inoculum | Small zones, falsely resistant
+ast | D-zone positive | Report clindamycin as resistant
+ast | Screening disk for MRSA | Cefoxitin
+mycf | Digest and decontaminate with | NALC and NaOH
+mycf | Germ tube at 3 hours | *Candida albicans*
+mycf | 45 degrees with septa, 90 degrees without | *Aspergillus*, Mucorales
+para | Banana-shaped gametocytes | *P. falciparum*
+para | Maltese cross in red cells | *Babesia*
+para | Tape test | Pinworm
+para | Ameba that eats red cells | *Entamoeba histolytica*

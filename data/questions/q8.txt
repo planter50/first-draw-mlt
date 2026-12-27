@@ -1,0 +1,266 @@
+@infser
+
+im2 HBsAg negative, anti-HBc negative, anti-HBs positive. What is this?
+= A vaccinated person
+- Recovery from an old infection
+- An acute infection
+- The window period
+: The vaccine holds surface antigen only, so it can never produce a core antibody. That is what separates a vaccine from a real infection.
+
+im2 HBsAg negative, anti-HBc positive, anti-HBs positive. What is this?
+= A past infection
+- A vaccine
+- A chronic infection
+- No contact at all
+: The core antibody proves the real virus was once there, and the surface antibody shows it has been cleared.
+
+im3 HBsAg negative, anti-HBc IgM positive, anti-HBs negative. What is this?
+= The window period
+- A vaccinated person
+- No infection
+- Chronic infection
+: Surface antigen has gone and surface antibody has not arrived. The IgM core antibody is the only marker left.
+
+im2 HBsAg has been positive for nine months with no anti-HBs. What is this?
+= A chronic infection
+- An acute infection
+- Recovery
+- A vaccine response
+: More than six months of surface antigen defines chronic infection. HBeAg and a viral load say how infectious the patient is.
+
+im2 Which hepatitis B marker means the patient is very infectious?
+= HBeAg
+- Anti-HBs
+- Anti-HBc IgG
+- HBsAg alone
+: It goes with active viral replication, which a viral load measures directly.
+
+im2 Which hepatitis never becomes chronic, and how is a recent infection shown?
+= Hepatitis A, shown by anti-HAV IgM
+- Hepatitis B, shown by HBsAg
+- Hepatitis C, shown by anti-HCV
+- Hepatitis D, shown by anti-HDV
+: It spreads by food and water. Hepatitis C is the opposite: most infections become chronic.
+
+im2 A patient's anti-HCV screen is reactive. What comes next?
+= An HCV RNA test
+- A liver biopsy
+- An anti-HCV IgM test
+- A second screen in a year
+: The antibody stays positive after the virus has been cleared, so only the RNA says what is happening now.
+
+im2 Why is HIV in a baby born to an infected mother diagnosed by nucleic acid testing rather than antibody?
+= The mother's antibody stays for up to 18 months
+- The baby's blood volume is too small for a screen
+- The virus hides the antibody in the first year
+- The screen finds only antibodies of adults
+: Maternal IgG crosses the placenta, so a positive antibody test in a baby does not mean the baby is infected.
+
+im2 Which test is used to follow treatment in HIV, and which follows the immune system?
+= The viral load follows treatment, and the CD4 count follows the immune system
+- The CD4 count follows treatment, and the viral load follows the immune system
+- The antibody titer follows both
+- The p24 antigen follows both
+: A CD4 count under 200 defines AIDS and guides prophylaxis against opportunistic infections.
+
+im2 VCA IgM positive, VCA IgG positive, EBNA negative, with reactive lymphocytes. What is this?
+= A recent Epstein-Barr infection
+- An old Epstein-Barr infection
+- Cytomegalovirus
+- Toxoplasmosis
+: EBNA takes weeks to months to appear, so its absence dates the infection as recent.
+
+im2 Rubella IgG positive and IgM negative in a woman planning a pregnancy. What does this mean?
+= She is immune
+- She has a current infection
+- She has never been exposed
+- The test must be repeated
+: Rubella IgM in a newborn would be the opposite: proof that the baby was infected, since IgM does not cross the placenta.
+
+@uachem
+
+ua2 A urine strip shows leukocyte esterase 2+ and nitrite positive. What does this suggest?
+= A urinary tract infection
+- A sample full of skin cells
+- A stone in the kidney
+- A glomerulonephritis
+: Nitrite needs bacteria that make the enzyme and time in the bladder, so a first morning sample is best.
+
+ua2 Leukocyte esterase is positive and nitrite is negative. Does this rule out infection?
+= No: some organisms make no nitrite
+- Yes: both must be positive
+- Yes, if the urine is also clear
+- No: nitrite is always false in women
+: *Enterococcus*, *Staphylococcus saprophyticus* and yeasts do not reduce nitrate.
+
+ua2 Which substance lowers the blood, glucose, bilirubin and nitrite pads falsely?
+= Vitamin C
+- Glucose
+- Protein
+- Urea
+: Ascorbic acid is a reducing agent that interferes with the peroxidase-based pads. Many strips now carry a pad to warn of it.
+
+ua2 Which urinary protein does the strip miss, and how is it found?
+= Bence Jones protein, found by immunofixation
+- Albumin, found by a refractometer reading
+- Hemoglobin, found by the pad for blood
+- Myoglobin, found by the pad for glucose
+: The protein pad is sensitive mainly to albumin, so a light-chain protein can slip past it entirely.
+
+ua2 The blood pad is positive, the sediment shows no red cells, and the plasma is clear. What is the likely cause?
+= Myoglobin, from muscle damage
+- Hemoglobin from hemolysis
+- Red cells that have lysed in alkaline urine
+- A false positive from vitamin C
+: Free hemoglobin colors the plasma pink, because it is bound to haptoglobin. Myoglobin is small and clears straight through.
+
+ua2 A specific gravity of 1.010 in every sample from one patient. What does that mean?
+= The kidney can no longer concentrate or dilute
+- The patient has been drinking far too little
+- The patient has been drinking far too much
+- The strips have been stored in a damp place
+: 1.010 is the specific gravity of the plasma filtrate itself, so the tubules are doing nothing to it.
+
+ua2 Which ketone does the strip not detect, and why does that matter?
+= Beta-hydroxybutyrate, the largest part in ketoacidosis
+- Acetoacetate, the largest part in ketoacidosis
+- Acetone, the part that smells of fruit on the breath
+- Lactate, the part that rises after a long run
+: Early in ketoacidosis the strip can look falsely reassuring, and it may even seem to rise as treatment works.
+
+ua2 A urine pH of 8.0 in a sample collected six hours ago and left out. What should you suspect?
+= Bacteria have grown and split the urea
+- A kidney tubular problem
+- A vegetarian diet alone
+- Nothing: this is normal
+: Urea-splitting organisms such as *Proteus* make ammonia, which drives the pH up and dissolves casts.
+
+ua2 Why is the first morning urine the best sample for a routine urinalysis?
+= It is the most concentrated
+- It is the least contaminated
+- It has the highest pH
+- It holds the least glucose
+: A random sample is acceptable, but a dilute one hides what matters.
+
+@uamic
+
+ua2 Red cell casts are found in the sediment. What do they mean?
+= Bleeding in the glomerulus
+- Bleeding in the bladder
+- A stone in the ureter
+- Blood from menstruation
+: Casts are formed in the tubule, so anything inside one came from the kidney itself. That is what makes casts so useful.
+
+ua2 White cell casts point to which diagnosis?
+= Pyelonephritis
+- Cystitis
+- Urethritis
+- Prostatitis
+: A bladder infection gives white cells but no casts.
+
+ua2 Waxy casts with sharp edges and cracks suggest what?
+= Long-standing kidney failure
+- An acute infection
+- Dehydration
+- Hard exercise
+: They sit at the end of the line: hyaline, then granular, then waxy, as a cast stays in a tubule that has almost stopped flowing.
+
+ua2 Envelope-shaped crystals are seen in an acid urine. What are they, and when do they matter?
+= Calcium oxalate: watch for ethylene glycol poisoning
+- Triple phosphate: watch for urea-splitting bacteria
+- Uric acid: watch for gout and dying tumor cells
+- Cystine: watch for an inherited transport defect
+: Seeing them in a drowsy patient with a high anion gap and a high osmolal gap is a warning.
+
+ua2 Coffin-lid crystals are found. What are they, and in which urine?
+= Triple phosphate, in alkaline urine
+- Calcium oxalate, in acid urine
+- Cystine, in acid urine
+- Cholesterol, in any urine
+: They often appear with *Proteus*, which splits urea and raises the pH.
+
+ua2 Flat colorless hexagonal crystals are seen. What are they, and what do they mean?
+= Cystine, which is always abnormal and means cystinuria
+- Uric acid, which is normal in acid urine
+- Triple phosphate, which is normal in alkaline urine
+- Calcium carbonate, which is harmless
+: These patients make stones for life, and need to drink and alkalinize.
+
+ua2 How many red cells per high power field is abnormal, and how are casts reported?
+= More than 3, and casts per low power field
+- More than 10, and casts per high power field
+- More than 30, and casts per low power field
+- More than 3, and casts per oil immersion field
+: Squamous cells are also reported per low power field, because they are large and few.
+
+ua2 Why must urine be examined fresh or refrigerated?
+= Casts and cells break down
+- The specific gravity rises
+- The glucose rises
+- The protein disappears
+: Two hours at room temperature is the usual limit.
+
+ua2 Sort each finding into where it comes from.
+[The glomerulus] Red cell casts|Dysmorphic red cells|Heavy proteinuria
+[The tubules] Renal tubular cells|Waxy casts|Granular casts
+[The lower tract] Squamous cells|Bacteria with no casts|Transitional cells
+[Not from the patient at all] Starch granules|Fibers|Pollen
+: Casts and renal cells say kidney. Squamous cells say skin, and often say the sample needs taking again.
+
+@fluid
+
+ua2 A spinal fluid has 3,200 cells with 90% neutrophils, a glucose of 14 mg/dL against a blood glucose of 100, and a protein of 240 mg/dL. What is this?
+= Bacterial meningitis
+- Viral meningitis
+- Tuberculous meningitis
+- A bloody tap
+: Bacteria consume glucose, which is why a very low spinal fluid glucose is such a strong clue.
+
+ua2 A spinal fluid has 180 cells, 92% lymphocytes, a normal glucose and a mildly raised protein. What is this?
+= Viral meningitis
+- Bacterial meningitis
+- Fungal meningitis
+- A normal fluid
+: A normal glucose with lymphocytes is the usual viral picture. A low glucose with lymphocytes points to tuberculosis or a fungus.
+
+ua2 All three spinal fluid tubes are equally red and the supernatant is yellow after spinning. What does this mean?
+= A bleed that is hours old
+- A needle that hit a vein
+- A bacterial infection
+- A sample left too long
+: The yellow is called xanthochromia, and it comes from bilirubin made as the cells break down. A traumatic tap clears from tube 1 to tube 3 and the supernatant stays colorless.
+
+ua2 Which spinal fluid tube goes to microbiology, and which is used for the cell count?
+= Tube 2 to microbiology, and tube 3 for the cell count
+- Tube 1 to microbiology, and tube 2 for the cell count
+- Tube 3 to microbiology, and tube 1 for the cell count
+- Any tube for either
+: Tube 1 goes to chemistry and serology, and tube 3 is used for cells because it is the least contaminated by the needle.
+
+ua2 Joint fluid shows 12,000 cells and needle-shaped crystals that are yellow when parallel to the slow axis. What is this?
+= Gout, from monosodium urate
+- Pseudogout, from calcium pyrophosphate
+- Septic arthritis
+- A normal joint
+: Negative birefringence. Calcium pyrophosphate is rhomboid and blue when parallel: ABC, aligned, blue, calcium pyrophosphate.
+
+ua2 Joint fluid shows 70,000 cells with 95% neutrophils and gram-positive cocci. What is this, and how urgent is it?
+= Septic arthritis: an emergency
+- Gout: not dangerous, but painful
+- Rheumatoid arthritis: a long illness
+- A normal joint: nothing to do
+: Phone the result. A joint can be destroyed within days.
+
+ua3 A pleural fluid has a fluid to serum protein ratio of 0.6 and an LD ratio of 0.8. What is it?
+= An exudate
+- A transudate
+- A chylous effusion
+- A normal fluid
+: Light's criteria. Either ratio above its cutoff, or a fluid LD over two thirds of the upper serum limit, makes it an exudate: an inflamed membrane rather than a pressure problem.
+
+ua2 Which values matter most in a semen analysis, and how is the sample handled?
+= Count, motility and shape, kept warm, within one hour
+- Volume and color, kept cold, within four hours
+- pH and fructose, kept frozen, within one week
+- Count and white cells, kept cold, within one day
+: Abstinence of two to seven days is recommended, and the whole sample must be collected.

@@ -1,0 +1,304 @@
+@heme
+
+he1 Where does blood formation happen in an adult?
+= The pelvis, sternum, ribs and vertebrae
+- The shafts of the arm and leg bones
+- The liver, the spleen and lymph nodes
+- The thymus and the bones of the hand
+: In a child the long bones are active too. When the marrow cannot keep up, the liver and spleen can start again, which is called extramedullary hematopoiesis.
+
+he1 Which hormone tells the marrow to make red cells, and where is it made?
+= Erythropoietin, made by the kidney
+- Thrombopoietin, made by the liver
+- Erythropoietin, made by the marrow
+- G-CSF, made by the kidney
+: This is why kidney failure causes anemia with a normal-looking marrow.
+
+he2 How long does a red cell live, and how does it usually die?
+= 120 days, then macrophages in the spleen take it apart
+- 30 days, then it breaks open inside a small vessel
+- 10 days, then the kidney filters it into the urine
+- One year, then it goes back into the bone marrow
+: Breakdown outside the vessels is the normal route. Hemolysis inside the vessels frees hemoglobin into the plasma and uses up haptoglobin.
+
+he2 A reticulocyte count is 6.0% with a hematocrit of 21%. What is the corrected count, and what does it say?
+= 2.8%: too low for an anemia this deep
+- 12.9%: the marrow is answering well
+- 6.0%: no correction is needed
+- 0.3%: the marrow has failed
+: 6.0 × (21 ÷ 45) = 2.8%. Young cells also stay longer in the blood when the hematocrit is this low, so divide by 2 or more for the production index: about 1.2. Under 2 means a weak answer.
+
+he2 Which stain is used for a manual reticulocyte count, and why?
+= New methylene blue, because it stains RNA in living cells
+- Wright stain, because it shows the nucleus of young cells
+- Prussian blue, because it shows the iron of young cells
+- Giemsa stain, because it shows parasites in young cells
+: A supravital stain works on unfixed cells. On a Wright stain the same cells look faintly blue, which is called polychromasia.
+
+he2 Which set of results points to hemolysis inside the vessels rather than outside?
+= Low haptoglobin with hemoglobin in the urine
+- High indirect bilirubin with normal urine
+- Spherocytes with a positive antiglobulin test
+- High reticulocytes with a normal haptoglobin
+: Haptoglobin mops up free hemoglobin and is used up. Days later, hemosiderin appears in the urine.
+
+he1 What is the normal ratio of white cell precursors to red cell precursors in the marrow?
+= About 2 to 4 to 1
+- About 1 to 1
+- About 1 to 5
+- About 10 to 1
+: A raised M:E ratio means either too many white precursors or too few red ones, so it is read next to the blood count.
+
+he2 What does polychromasia on a Wright-stained smear tell you?
+= Young red cells are being released
+- Iron is missing from the red cells
+- Red cells are breaking in the vessels
+- The stain had the wrong pH that day
+: It is the same cell that a supravital stain would show as a reticulocyte.
+
+@cbc
+
+he2 Hemoglobin 10.2 g/dL, hematocrit 31%, RBC 4.10 ×10⁶/µL. What is the MCV?
+= 76 fL
+- 25 fL
+- 33 fL
+- 100 fL
+: MCV = Hct × 10 ÷ RBC = 31 × 10 ÷ 4.10. Under 80 fL is microcytic.
+
+he2 An MCHC comes back at 38.5 g/dL. What should you think first?
+= Something in the sample, such as cold agglutinins
+- An iron deficiency that has lasted for years
+- A normal result for a healthy young adult
+- A thalassemia with many small pale cells
+: A true MCHC above about 36 is almost impossible, apart from hereditary spherocytosis. Warm the sample or run a saline replacement.
+
+he2 RBC 3.00, hemoglobin 9.0, hematocrit 27. Does the rule of three hold?
+= Yes: 3 × 3 = 9, and 9 × 3 = 27
+- No: the hemoglobin is too high
+- No: the hematocrit is too low
+- The rule only applies to children
+: When it fails, look for lipemia, cold agglutinins, a very high white count or truly abnormal cells.
+
+he3 The analyzer reports a WBC of 24.0 ×10³/µL, and the smear shows 50 nucleated red cells per 100 white cells. What is the corrected WBC?
+= 16.0 ×10³/µL
+- 48.0 ×10³/µL
+- 12.0 ×10³/µL
+- 24.0 ×10³/µL
+: 24 × 100 ÷ 150. The counter cannot tell a nucleated red cell from a white cell.
+
+he2 A well child's platelet count is reported as 45 ×10³/µL with no bruising. The smear shows clumps at the feather edge. What do you do?
+= Redraw in citrate and multiply by 1.1
+- Report it and phone it as critical
+- Redraw in heparin and divide by 1.1
+- Run the same EDTA tube twice more
+: EDTA-dependent clumping is an artifact. The citrate tube dilutes the sample by a tenth, which the factor corrects.
+
+he2 Which of these is reported from the smear rather than from the analyzer?
+= Red cell shape and inclusions
+- The hemoglobin
+- The hematocrit
+- The MCV
+: The analyzer flags, and the smear answers. A flag is a question, not a result.
+
+he1 What does a raised RDW mean?
+= The cells vary more in size
+- The cells are smaller
+- The cells hold less color
+- The cells are fewer
+: Iron deficiency raises it early. Thalassemia trait usually leaves it normal, which helps tell the two apart.
+
+@rbcm
+
+he2 A smear shows round cells with no central pale area, and the antiglobulin test is positive. What are they, and what do they mean?
+= Spherocytes, from immune hemolysis
+- Target cells, from liver disease
+- Echinocytes, an artifact
+- Elliptocytes, inherited
+: Hereditary spherocytosis gives the same cells with a negative antiglobulin test.
+
+he2 Which cell is a red cell fragment, and what causes it?
+= A schistocyte, cut by fibrin strands or a bad valve
+- A spherocyte, cut by antibodies in the plasma
+- A teardrop cell, cut on its way out of the marrow
+- A target cell, cut by too much fat in the plasma
+: Schistocytes with a low platelet count and a normal PT and aPTT point to TTP or HUS.
+
+he2 Teardrop cells with a leukoerythroblastic picture suggest what?
+= Myelofibrosis
+- Iron deficiency
+- Lead poisoning
+- G6PD deficiency
+: The cells are squeezed as they leave a stiff marrow. A dry tap is usual.
+
+he2 Bite cells and Heinz bodies appear after a patient takes an antimalarial. What is the cause, and when should the test be done?
+= G6PD deficiency, tested after the attack has passed
+- Hereditary spherocytosis, tested at once
+- Pyruvate kinase deficiency, tested at once
+- Lead poisoning, tested after the attack
+: During the attack the old cells with the least enzyme have already gone, so the test can look normal.
+
+he2 Which inclusion is made of leftover DNA, and where is it removed?
+= A Howell-Jolly body, removed by the spleen
+- Basophilic stippling, removed by the liver
+- A Pappenheimer body, removed by the marrow
+- A Heinz body, removed by the spleen
+: Their presence usually means there is no working spleen.
+
+he2 Coarse basophilic stippling in a child with anemia and belly pain suggests what?
+= Lead poisoning
+- Iron deficiency
+- Sickle cell trait
+- Spherocytosis
+: Lead blocks the enzymes of heme formation, and ribosomes clump.
+
+he2 Which stain shows Pappenheimer bodies, and what are they?
+= Prussian blue shows them, and they are iron
+- Wright stain only, and they are RNA
+- New methylene blue, and they are DNA
+- Crystal violet, and they are hemoglobin
+: They also show faintly on a Wright stain, where they can be mistaken for stippling.
+
+he2 Rouleaux is seen on a smear from an older patient with back pain and a high total protein. What is the likely cause?
+= Multiple myeloma
+- Cold agglutinins
+- An EDTA artifact
+- Iron deficiency
+: Rouleaux looks like stacked coins and spreads out when saline is added. True agglutination stays clumped.
+
+he2 Sort each red cell finding into what it most suggests.
+[A spleen that is missing or not working] Howell-Jolly bodies|Target cells|Acanthocytes
+[Mechanical damage to the cell] Schistocytes|Helmet cells
+[An immune cause] Spherocytes with a positive antiglobulin test|Agglutination in the cold
+[A problem making hemoglobin] Microcytic hypochromic cells|Basophilic stippling
+: The smear narrows the differential before any other test is run.
+
+@micro
+
+he2 Ferritin 6 ng/mL, iron low, TIBC high. What is this?
+= Iron deficiency
+- Anemia of chronic disease
+- Thalassemia trait
+- Sideroblastic anemia
+: Ferritin is the store, and a low ferritin is the one result that is almost always iron deficiency. TIBC is the number of empty seats on transferrin, so it rises when iron is short.
+
+he2 Iron low, TIBC low, ferritin 450 ng/mL, in a patient with rheumatoid arthritis. What is this?
+= Anemia of chronic disease
+- Iron deficiency
+- Hemochromatosis
+- Lead poisoning
+: Hepcidin locks iron away in the stores, so there is plenty of iron but none reaches the marrow.
+
+he3 MCV 65 fL, RBC 6.1 ×10⁶/µL, RDW normal, ferritin normal. Which is most likely, and which index helps?
+= Thalassemia trait: MCV ÷ RBC is under 13
+- Iron deficiency: MCV ÷ RBC is over 13
+- Chronic disease: MCV ÷ RBC is over 13
+- Lead poisoning: MCV ÷ RBC is over 20
+: In thalassemia the marrow makes many small cells, so the red cell count stays high. In iron deficiency it makes few.
+
+he2 A 55-year-old man with iron deficiency and no obvious bleeding needs what next?
+= A search for bleeding in the gut
+- Iron tablets and nothing else
+- A biopsy of the bone marrow
+- A hemoglobin electrophoresis
+: Iron deficiency in an adult man or a woman past menopause is bleeding until proved otherwise.
+
+he2 What does a ringed sideroblast in the marrow mean, and what stain shows it?
+= Iron stuck in mitochondria, seen with Prussian blue
+- Leftover DNA in the cytoplasm, seen with Wright stain
+- Broken hemoglobin on the membrane, with crystal violet
+- Leftover RNA in ribosomes, with new methylene blue
+: It marks sideroblastic anemia, which may be inherited, or caused by lead, alcohol or isoniazid.
+
+he2 Transferrin saturation is 68% with a ferritin of 1,200 ng/mL. What is this?
+= Iron overload, such as hemochromatosis
+- Iron deficiency
+- Anemia of chronic disease
+- A normal result
+: Too much iron damages the liver, pancreas and heart. Saturation is iron ÷ TIBC × 100, and normal is 20 to 50%.
+
+@macro
+
+he2 MCV 118 fL with hypersegmented neutrophils and a raised methylmalonic acid. What is the cause?
+= B12 deficiency
+- Folate deficiency
+- Liver disease
+- Myelodysplasia
+: Folate deficiency raises homocysteine but leaves methylmalonic acid normal. The difference matters, because treating a B12 lack with folate alone lets the nerve damage go on.
+
+he2 Which cause of a raised MCV comes with a normal or low reticulocyte count and no hypersegmentation?
+= Liver disease or alcohol
+- B12 deficiency
+- Hemolysis
+- Recent blood loss with a good marrow answer
+: Alcohol and liver disease widen the membrane. Hemolysis raises the MCV because reticulocytes are large.
+
+he2 Pancytopenia with a reticulocyte count of 0.2% and an empty marrow. What is this?
+= Aplastic anemia
+- Myelodysplasia
+- Acute leukemia
+- Hypersplenism
+: Myelodysplasia usually gives a busy marrow with odd-looking cells, not an empty one.
+
+he2 A patient on chemotherapy has a normocytic anemia, a creatinine of 6.8 and a low erythropoietin. What explains the anemia?
+= Kidney disease
+- Iron deficiency
+- B12 deficiency
+- Hemolysis
+: The marrow is willing but nobody is asking it to work.
+
+he2 Sort each anemia by cell size.
+[Microcytic] Iron deficiency|Thalassemia|Sideroblastic anemia|Lead poisoning
+[Normocytic] Acute blood loss|Kidney disease|Aplastic anemia|Most hemolysis
+[Macrocytic] B12 deficiency|Folate deficiency|Liver disease|Myelodysplasia
+: Grouping by MCV is the first step in every anemia. Then the reticulocyte count says whether the marrow is answering.
+
+@hgb
+
+he2 Electrophoresis at alkaline pH shows HbA 58% and HbS 40%. What is this?
+= Sickle cell trait
+- Sickle cell disease
+- HbSC disease
+- Beta thalassemia minor
+: In trait there is more A than S, and the patient is usually well. In disease there is no HbA at all.
+
+he2 Which hemoglobin moves the slowest toward the anode at alkaline pH?
+= HbC
+- HbA
+- HbF
+- HbS
+: The order from fastest is A, F, S, C. A-F-S-C, and "A Fast Snail Crawls".
+
+he2 Why is acid electrophoresis run after an alkaline gel?
+= It separates HbS from HbD, which run together
+- It gives the same answer in half of the time
+- It needs a much smaller amount of blood
+- It is the only way to measure HbA2
+: HbC and HbE also move together at alkaline pH, and acid pulls them apart.
+
+he2 HbA2 is 5.4% with an MCV of 62 fL and a normal ferritin. What is this?
+= Beta thalassemia minor
+- Alpha thalassemia trait
+- Iron deficiency
+- HbC trait
+: A raised HbA2 is the mark of beta thalassemia. Alpha thalassemia leaves it normal, and iron deficiency lowers it.
+
+he3 A baby is born swollen and very pale, and almost all of the hemoglobin is Hb Bart. What is the cause?
+= All four alpha genes are missing
+- One alpha gene is missing
+- Both beta genes are missing
+- One beta gene has the S change
+: Hb Bart is four gamma chains with no alpha to pair with. It holds oxygen too tightly to let it go. This is hydrops fetalis. A small amount of Hb Bart at birth points to a milder alpha thalassemia.
+
+he2 Why does sickle cell disease not show in the first weeks of life?
+= Most of the hemoglobin is still HbF
+- The test cannot find HbS in newborns
+- The mother's hemoglobin is still there
+- The spleen still removes sickled cells
+: Signs begin as HbF falls, usually after about six months.
+
+he2 A solubility screen for sickling is positive. What must be done next?
+= Electrophoresis or HPLC
+- Nothing: it is certain
+- A reticulocyte count
+- A bone marrow biopsy
+: The screen only says HbS is present. It cannot say how much, and it is unreliable in a newborn or in severe anemia.

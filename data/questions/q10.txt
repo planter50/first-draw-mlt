@@ -1,0 +1,493 @@
+@draw
+
+lo1 What does EDTA do to stop blood from clotting?
+= It binds calcium
+- It blocks thrombin
+- It removes fibrinogen
+- It destroys platelets
+: Citrate and oxalate also bind calcium. Heparin is the different one: it helps antithrombin block thrombin.
+
+lo1 Which additive makes a green tube green-topped?
+= Heparin
+- Citrate
+- Oxalate
+- EDTA
+: Heparin plasma is ready to spin at once, so it is popular for urgent chemistry.
+
+lo3 A chemistry panel from a gold tube shows these results in a well patient. What is the best explanation?
+` Potassium 14.2 mmol/L
+` Calcium    2.1 mg/dL
+` ALP        8 U/L
+` Sodium     141 mmol/L
+= The serum was contaminated with potassium EDTA
+- The sample was badly hemolyzed on the way
+- The patient is in severe kidney failure
+- The sample was drawn above a saline drip
+: Potassium EDTA adds potassium and takes away calcium, and ALP needs magnesium and zinc, which EDTA also binds. A patient with those values would not be well.
+
+lo3 A patient with a hematocrit of 62% needs a PT. What must be done with the light blue tube?
+= The amount of citrate must be reduced
+- A larger tube must be used and overfilled
+- The sample must be drawn into heparin
+- Nothing, if the tube is filled to the line
+: Above 55% there is too little plasma for the citrate in the tube, and the clotting times come out falsely long.
+
+lo3 With a winged (butterfly) set, a light blue tube is the first tube needed. What do you do?
+= Draw a discard tube first to clear the air in the tubing
+- Draw the light blue tube first, and accept the short fill
+- Draw a lavender tube first to clear the air in the tubing
+- Fill the light blue tube from a syringe and a red tube
+: Air in the tubing takes up part of the vacuum, so the first tube is underfilled. The discard tube is a second light blue or a tube with no additive.
+
+@qc
+
+lo1 What does a Levey-Jennings chart show?
+= Control results over time against the mean and SD
+- Patient results against the reference range
+- Reagent lots against their expiry dates
+- Calibrator values against the absorbance
+: Time runs along the bottom, and lines mark the mean and 1, 2 and 3 SD on each side.
+
+lo3 Look at the two control levels. Which rule is broken, and what kind of error is it?
+` Run      Level 1 (SD)   Level 2 (SD)
+` Mon      +0.4           -0.2
+` Tue      -0.6           +0.9
+` Wed      +2.3           -2.1
+= R-4s, random error
+- 2-2s, systematic error
+- 4-1s, systematic error
+- 1-3s, random error
+: Within one run the two levels are more than 4 SD apart, one high and one low. Think of a bubble, a bad pipetting step or an unstable voltage.
+
+lo3 Control values rise a little each day for two weeks. No value is past 2 SD yet. What is this, and what is a common cause?
+= A trend, often from a reagent or lamp slowly failing
+- A shift, often from a new reagent lot on day one
+- Random error, often from a bubble in the probe
+- Dispersion, often from several different operators
+: A shift is a sudden step to a new level. A trend is a slow walk in one direction.
+
+@math
+
+lo1 What does a 1:10 dilution contain?
+= 1 part sample and 9 parts diluent
+- 1 part sample and 10 parts diluent
+- 10 parts sample and 1 part diluent
+- 1 part sample and 11 parts diluent
+: The second number is the total number of parts.
+
+lo3 0.1 mL of serum is added to 0.9 mL of saline. Then 0.5 mL of that is added to 1.5 mL of saline. What is the final dilution of the serum?
+= 1:40
+- 1:30
+- 1:14
+- 1:50
+: The first step is 0.1 in 1.0, or 1:10. The second is 0.5 in 2.0, or 1:4. Multiply: 1:40.
+
+lo3 How many milliliters of 95% alcohol do you need to make 500 mL of 70% alcohol?
+= 368 mL
+- 350 mL
+- 475 mL
+- 132 mL
+: C1 × V1 = C2 × V2. 70 × 500 ÷ 95 = 368 mL. Then add water up to 500 mL.
+
+@stats
+
+lo1 Two standard deviations on each side of the mean hold about what share of a normal population?
+= 95%
+- 68%
+- 99.7%
+- 90%
+: One SD holds 68%, and three hold 99.7%. This is why most reference ranges are the mean plus and minus 2 SD.
+
+lo3 A screening test has a sensitivity of 90% and a specificity of 90%. In a group of 1,000 people, 10 have the disease. About what share of the positive results is true?
+= 8%
+- 90%
+- 50%
+- 81%
+: 9 of the 10 sick people are found, and 99 of the 990 healthy people are called positive by mistake. 9 ÷ 108 is about 8%.
+
+lo1 What is the last step after you phone a critical value?
+= Record who took it, and the read-back
+- Repeat the test on a second instrument
+- Send a printed copy by internal mail
+- Ask the caller to order the test again
+: Without a record, the call never happened.
+
+@instr
+
+lo1 What does the monochromator in a spectrophotometer do?
+= Selects one wavelength of light
+- Measures the light that comes through
+- Holds the sample in the light path
+- Makes the light brighter
+: The lamp makes the light, the cuvette holds the sample, and the detector measures what gets through.
+
+lo3 A chemistry analyzer uses indirect ion-selective electrodes. A serum looks like milk. What happens to the sodium?
+= It reads falsely low, because fat takes up space in the diluted volume
+- It reads falsely high, because fat carries sodium into the cup
+- It does not change, because electrodes ignore fat and protein
+- It cannot be read, because the electrode is coated by the fat
+: This is pseudohyponatremia. A direct electrode, such as the one in a blood gas analyzer, reads the undiluted water phase and gives the true value.
+
+lo1 Which way does protein move in serum electrophoresis at pH 8.6?
+= Toward the anode, because it is negatively charged
+- Toward the anode, because it is positively charged
+- Toward the cathode, because it is negatively charged
+- It stays in place until stain is added
+: At pH 8.6 almost all serum proteins carry a negative charge. Albumin runs farthest. Gamma globulins drift back because of the flow of the buffer.
+
+lo2 How do you check that a centrifuge spins at the speed that it shows?
+= With a tachometer
+- With a stopwatch
+- With a thermometer
+- With a reference weight
+: A stopwatch checks the timer. Both checks are recorded.
+
+@safety
+
+lo1 What is the most important way to stop infections from spreading in the laboratory?
+= Washing your hands
+- Wearing two pairs of gloves
+- Spraying the bench with alcohol
+- Keeping the windows closed
+: Wash after taking off gloves, before you leave, and whenever hands are soiled.
+
+lo1 Which class of fire is an electrical fire?
+= Class C
+- Class A
+- Class B
+- Class D
+: A is paper and wood, B is flammable liquid, C is electrical, and D is metal. An ABC extinguisher covers the first three.
+
+lo2 In the NFPA diamond, what does the blue part describe?
+= The health hazard
+- The fire hazard
+- How unstable it is
+- A special warning
+: Blue is health, red is fire, yellow is instability and white is special. The scale runs from 0 to 4, and 4 is the worst.
+
+lo2 A used needle has just been taken out of a patient's arm. What do you do with it?
+= Turn on the safety device and drop it into the sharps box
+- Put the cap back on with two hands and throw it away
+- Lay it on the tray until all the tubes are labeled
+- Bend it so that nobody can use it again
+: Most needle sticks happen when people recap or put a needle down.
+
+@heme
+
+he1 What is a normal reticulocyte count in an adult?
+= 0.5 to 1.5%
+- 5 to 10%
+- 10 to 15%
+- 0.01 to 0.05%
+: About one red cell in a hundred is replaced each day.
+
+he1 Which organ removes old red cells?
+= The spleen
+- The thymus
+- The kidney
+- The pancreas
+: The macrophages of the spleen, helped by those in the liver, take the old cells apart and save the iron.
+
+he3 A patient has these results. What is happening?
+` Hemoglobin          7.9 g/dL
+` Reticulocytes       14%
+` Haptoglobin         under 10 mg/dL
+` LD                  980 U/L
+` Indirect bilirubin  3.4 mg/dL
+= Red cells are being destroyed, and the marrow is answering
+- Red cells are being destroyed, and the marrow is not answering
+- The marrow has failed, and cells live a normal time
+- Iron has run out, and new cells cannot be finished
+: High LD and bilirubin and an empty haptoglobin show destruction. A reticulocyte count of 14% shows a marrow that works hard.
+
+he3 Put the red cell stages in order, starting with the youngest.
++ Pronormoblast
++ Basophilic normoblast
++ Polychromatic normoblast
++ Orthochromic normoblast
++ Reticulocyte
++ Mature red cell
+: The cell gets smaller, the cytoplasm goes from blue to pink, and the nucleus shrinks and then leaves.
+
+@cbc
+
+he1 Which tube is used for a complete blood count?
+= Lavender, with EDTA
+- Light blue, with citrate
+- Green, with heparin
+- Gray, with fluoride
+: EDTA keeps the shape of the cells best. Heparin gives the smear a blue background.
+
+he1 What does the MCV tell you?
+= The average size of the red cells
+- The average weight of hemoglobin per cell
+- The spread in the size of the red cells
+- The share of blood that is red cells
+: The others are, in order, the MCH, the RDW and the hematocrit.
+
+he3 A CBC gives these results. What do you do first?
+` RBC   1.92
+` Hgb   11.8
+` Hct   20.4
+` MCV   106
+` MCHC  57.8
+= Warm the sample to 37 °C and run it again
+- Report it as a severe macrocytic anemia
+- Dilute the sample one to two and run it again
+- Ask for a new sample in a citrate tube
+: An MCHC of 57.8 is impossible. Cold agglutinins clump the red cells, so the RBC and hematocrit are too low, while the hemoglobin is right.
+
+he3 A lipemic sample gives a hemoglobin of 16.9 g/dL and a hematocrit of 39%. What is the best way to get the right hemoglobin?
+= Replace the plasma with saline and run it again
+- Warm the sample to 37 °C and run it again
+- Multiply the result by 1.1 and report it
+- Spin the sample and read the plasma alone
+: Fat makes the plasma cloudy and adds to the reading of the hemoglobin. 16.9 × 3 is about 51, not 39, so the rule of three has failed.
+
+@rbcm
+
+he1 What does hypochromic mean?
+= The cells are pale, with a large white center
+- The cells are smaller than the normal size
+- The cells have many different shapes
+- The cells are blue because they are young
+: Small is microcytic, many shapes is poikilocytosis, and blue is polychromasia.
+
+he1 Which normal cell's nucleus is a good ruler for the size of a red cell?
+= The small lymphocyte
+- The neutrophil
+- The monocyte
+- The eosinophil
+: A normal red cell is about as large as the nucleus of a small lymphocyte: 7 to 8 µm.
+
+he3 All red cells on a smear have short, even spikes. The sample is eight hours old, and the patient is well. What do you do?
+= Make a new smear from a fresh sample
+- Report acanthocytes and call the ward
+- Report burr cells and suggest kidney failure
+- Report spherocytes and suggest a DAT
+: Even spikes on every cell, called crenation, come from an old sample or a slow-drying smear. Real burr cells are seen in uremia, with other changes.
+
+@micro
+
+he1 What is the most common cause of anemia in the world?
+= Iron deficiency
+- B12 deficiency
+- Sickle cell disease
+- Aplastic anemia
+: Women who menstruate, young children and people who bleed from the gut are most at risk.
+
+he1 In which form is iron stored in the body?
+= Ferritin
+- Transferrin
+- Haptoglobin
+- Hepcidin
+: Transferrin carries iron in the blood. Hepcidin decides how much iron gets in.
+
+he3 A man starts iron tablets for iron deficiency. Which result changes first?
+= The reticulocyte count, after about a week
+- The ferritin, after about a day
+- The MCV, after about two days
+- The hemoglobin, after about an hour
+: Reticulocytes peak at 7 to 10 days. Hemoglobin follows over weeks, and the stores take months.
+
+@macro
+
+he1 What does B12 need in order to be absorbed?
+= Intrinsic factor from the stomach
+- Bile from the gallbladder
+- Insulin from the pancreas
+- Vitamin C from the diet
+: In pernicious anemia, antibodies attack the parietal cells or intrinsic factor.
+
+he1 Which neutrophil change is typical of B12 and folate deficiency?
+= Too many lobes
+- Only two lobes
+- Döhle bodies
+- Auer rods
+: Five or more cells with 5 lobes, or one cell with 6, counts as hypersegmentation.
+
+he3 A patient has a hemoglobin of 6.8 g/dL, dark urine in the morning, a low platelet count and a clot in a liver vein. The DAT is negative. Which test do you suggest?
+= Flow cytometry for CD55 and CD59
+- Hemoglobin electrophoresis at two pHs
+- An osmotic fragility test
+- A G6PD screen
+: This is paroxysmal nocturnal hemoglobinuria. The cells lack the anchor that holds the proteins that protect them from complement.
+
+he3 A child has bloody diarrhea, then schistocytes, 28 platelets and a creatinine of 4.1. The PT and aPTT are normal. What fits best?
+= Hemolytic uremic syndrome
+- Disseminated intravascular coagulation
+- Immune thrombocytopenia
+- Hereditary spherocytosis
+: DIC would lengthen the PT and aPTT. HUS follows Shiga toxin, often from *E. coli* O157:H7.
+
+@hgb
+
+he1 Which chains make up normal adult hemoglobin A?
+= Two alpha and two beta
+- Two alpha and two gamma
+- Two alpha and two delta
+- Four beta
+: Alpha with gamma is HbF, alpha with delta is HbA2, and four beta chains is HbH.
+
+he1 What changes in the beta chain in hemoglobin S?
+= Valine takes the place of glutamic acid at position 6
+- Lysine takes the place of glutamic acid at position 6
+- The whole chain is missing
+- The chain is too long
+: Lysine at position 6 is HbC. One changed amino acid is enough to make hemoglobin stick together without oxygen.
+
+he3 A Black patient's alkaline gel shows no band at A, one band at S and one band of equal size at the position of C, E, O and A2. Acid agar shows bands at S and C. What is reported?
+= HbSC disease
+- HbS trait
+- HbSE disease
+- HbS with beta-plus thalassemia
+: Acid agar separates C from E. With beta-plus thalassemia there would be some HbA.
+
+@wbc
+
+he1 What is a normal white cell count in an adult?
+= 4.5 to 11.5 ×10³/µL
+- 0.4 to 1.1 ×10³/µL
+- 11.5 to 25 ×10³/µL
+- 150 to 450 ×10³/µL
+: The last range is for platelets. Each laboratory sets its own limits, so expect small differences.
+
+he1 Which white cell has large orange-red granules?
+= The eosinophil
+- The basophil
+- The monocyte
+- The lymphocyte
+: Its nucleus usually has two lobes. The basophil's granules are dark blue.
+
+he3 A patient's WBC is 1.4 ×10³/µL with 30% segmented neutrophils and 5% bands. What is the absolute neutrophil count, and what does it mean?
+= 0.49 ×10³/µL: a high risk of infection
+- 0.42 ×10³/µL: a mild change only
+- 4.9 ×10³/µL: a normal count
+- 0.07 ×10³/µL: no neutrophils at all
+: Bands count too: 1.4 × 0.35 = 0.49. Under 0.5 is severe neutropenia.
+
+@wben
+
+he1 What is infectious mononucleosis usually caused by?
+= Epstein-Barr virus
+- Hepatitis B virus
+- Influenza virus
+- Rubella virus
+: The reactive lymphocytes are T cells that attack the infected B cells.
+
+he3 A smear shows light blue patches in the neutrophils and giant platelets, and the patient has a lifelong low platelet count. Which condition is this?
+= May-Hegglin anomaly
+- Pelger-Huët anomaly
+- Chédiak-Higashi syndrome
+- Alder-Reilly anomaly
+: The patches look like Döhle bodies, but they are larger and stay for life. The gene is *MYH9*.
+
+@leuk
+
+he1 What share of blasts in the marrow or blood is the usual line for acute leukemia?
+= 20% or more
+- 2% or more
+- 50% or more
+- 5% or more
+: Certain gene changes, such as t(15;17), make the diagnosis even below 20%.
+
+he1 Which chromosome change is called the Philadelphia chromosome?
+= t(9;22), with BCR::ABL1
+- t(15;17), with PML::RARA
+- t(8;14), with MYC
+- t(14;18), with BCL2
+: The others belong to promyelocytic leukemia, Burkitt lymphoma and follicular lymphoma.
+
+he3 A 68-year-old has back pain, a calcium of 12.1 mg/dL and a creatinine of 2.6 mg/dL. The smear shows rouleaux. Which finding in the marrow would prove the diagnosis?
+= Clonal plasma cells, 10% or more
+- Myeloblasts with Auer rods, 20% or more
+- Hairy cells that hold TRAP, 30% or more
+- Lymphoblasts that hold TdT, 20% or more
+: CRAB: calcium, renal, anemia, bone. This is multiple myeloma.
+
+@plts
+
+he1 Which cell in the marrow makes platelets?
+= The megakaryocyte
+- The myeloblast
+- The plasma cell
+- The normoblast
+: It is the largest cell in the marrow. Each one sheds thousands of platelets.
+
+he1 How long does a platelet live?
+= 7 to 10 days
+- 24 hours
+- 60 days
+- 120 days
+: So the effect of aspirin lasts about a week.
+
+he3 A smear has about 8 platelets in each oil immersion field. Roughly what is the platelet count, by the usual rule?
+= 160 ×10³/µL
+- 80 ×10³/µL
+- 16 ×10³/µL
+- 800 ×10³/µL
+: Multiply the average per field by 20,000. 8 × 20,000 = 160,000 per µL. If the analyzer says something quite different, find out why.
+
+he3 A patient has fever, confusion, 11 platelets, many schistocytes and a normal PT and aPTT. ADAMTS13 is 3%. Which treatment does the blood bank prepare for?
+= Plasma exchange
+- Platelet transfusion
+- Cryoprecipitate
+- Vitamin K
+: This is TTP. Plasma exchange takes away the antibody and brings new ADAMTS13. Platelets are avoided unless bleeding threatens life.
+
+@coag
+
+he1 Which pathway does the prothrombin time test?
+= The extrinsic and common pathway
+- The intrinsic and common pathway
+- The intrinsic pathway alone
+- The fibrinolytic pathway
+: The aPTT tests the intrinsic and common pathway.
+
+he1 Which vitamin do factors II, VII, IX and X need?
+= Vitamin K
+- Vitamin C
+- Vitamin B12
+- Vitamin D
+: Protein C and protein S need it as well. Warfarin blocks it.
+
+he1 What does thrombin turn fibrinogen into?
+= Fibrin
+- Plasmin
+- Prothrombin
+- Thromboplastin
+: Factor XIII then ties the fibrin strands together.
+
+he3 A thrombin time is 65 seconds, and a reptilase time on the same sample is normal. What is the reason?
+= Heparin in the sample
+- A very low fibrinogen
+- An abnormal fibrinogen
+- A lack of factor X
+: Snake venom clots fibrinogen without thrombin, so heparin does not disturb it. A bad or missing fibrinogen would lengthen both.
+
+@bleed
+
+he1 Hemophilia A is a lack of which factor?
+= Factor VIII
+- Factor IX
+- Factor VII
+- Factor XI
+: B, also called Christmas disease, is factor IX. Both are X-linked, so almost all patients are male.
+
+he1 What does a D-dimer show?
+= Cross-linked fibrin has been broken down
+- Fibrinogen has not been used
+- Platelets have been activated
+- Vitamin K is missing
+: A normal result helps to rule out a clot in a patient at low risk.
+
+he3 Mixing gives these results. What does the patient most likely have?
+`                    aPTT, no wait   aPTT after 2 hours at 37 °C
+` Patient            88 s            90 s
+` Normal plasma      30 s            31 s
+` 1 to 1 mix         34 s            66 s
+= An antibody against factor VIII
+- A simple lack of factor VIII
+- A lupus anticoagulant
+- A lack of factor XII
+: It corrects at first and then gets long again, because the antibody needs time and warmth. A lupus anticoagulant usually fails to correct at once.

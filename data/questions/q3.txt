@@ -1,0 +1,285 @@
+@wbc
+
+he1 Which white cell is the most numerous in a healthy adult, and what is its job?
+= The neutrophil, which eats bacteria
+- The lymphocyte, which makes antibody
+- The monocyte, which becomes a macrophage
+- The eosinophil, which fights parasites
+: Neutrophils make up about half to two thirds of the white cells. In a young child lymphocytes lead instead.
+
+he2 WBC 12.5 ×10³/µL with 8% eosinophils. What is the absolute eosinophil count, and what does it suggest?
+= 1.00 ×10³/µL: raised, think of allergy or parasites
+- 0.08 ×10³/µL: low, think of steroids or stress
+- 8.00 ×10³/µL: very high, think of a leukemia first
+- 1.56 ×10³/µL: normal, no need to think of anything
+: 12.5 × 0.08. The mnemonic NAACP covers neoplasm, allergy, Addison disease, connective tissue disease and parasites.
+
+he2 Which cell holds dark granules full of histamine and heparin, and in which disease does it rise?
+= The basophil, which rises in chronic myeloid leukemia
+- The eosinophil, which rises in asthma
+- The monocyte, which rises in tuberculosis
+- The neutrophil, which rises in sepsis
+: Basophilia is one of the few findings that points strongly at a myeloproliferative disorder.
+
+he1 Which cell leaves the blood and becomes a macrophage in the tissue?
+= The monocyte
+- The neutrophil
+- The lymphocyte
+- The basophil
+: It is the largest cell on the smear, with a folded nucleus and gray-blue cytoplasm that often holds vacuoles.
+
+he2 Which lymphocyte carries CD4, and what does HIV do to it?
+= The helper T cell, which HIV destroys
+- The cytotoxic T cell, which HIV destroys
+- The B cell, which HIV destroys
+- The natural killer cell, which HIV spares
+: A CD4 count under 200 defines AIDS. The viral load follows treatment, and the CD4 count follows the immune system.
+
+he2 Which stage is the last granulocyte precursor that can still divide?
+= The myelocyte
+- The promyelocyte
+- The metamyelocyte
+- The band
+: Secondary, specific granules appear at the myelocyte stage. After it, cells only mature.
+
+he2 How do you tell a band from a segmented neutrophil?
+= A band has no thin thread between lobes
+- A band has no granules in the cytoplasm
+- A band is twice as large as the other
+- A band has a deep blue cytoplasm
+: If any part of the bridge is wide enough to see two edges and nuclear material between them, call it a band.
+
+he2 What is a shift to the left?
+= More young neutrophils in the blood
+- More lymphocytes than neutrophils
+- Fewer white cells than on the day before
+- Neutrophils with six lobes or more
+: With toxic granulation, Döhle bodies and vacuoles it points to a serious infection.
+
+@wben
+
+he2 A teenager with a sore throat has large lymphocytes whose cytoplasm hugs the neighboring red cells. What is this?
+= Reactive lymphocytes of infectious mononucleosis
+- Lymphoblasts of acute leukemia
+- Smudge cells of chronic lymphocytic leukemia
+- Plasma cells of myeloma
+: The cells vary in size and shape, which is what tells a reactive population from a malignant one.
+
+he2 Which stain separates myeloid blasts from lymphoblasts?
+= Myeloperoxidase, positive in myeloid blasts
+- Periodic acid-Schiff, positive in myeloid blasts
+- Prussian blue, positive in lymphoblasts
+- Leukocyte alkaline phosphatase, positive in lymphoblasts
+: Sudan black B does the same job. Lymphoblasts give blocks of PAS positivity instead.
+
+he2 A white count of 40 ×10³/µL with mostly mature neutrophils, toxic granulation and a high leukocyte alkaline phosphatase score. What is this?
+= A leukemoid reaction
+- Chronic myeloid leukemia
+- Acute myeloid leukemia
+- Chronic lymphocytic leukemia
+: CML has a low LAP score, basophilia and the Philadelphia chromosome.
+
+he2 What are toxic granulation, Döhle bodies and vacuoles together a sign of?
+= A severe bacterial infection
+- A viral infection
+- A chronic leukemia
+- An artifact of long storage
+: Vacuoles alone can be an artifact if the sample has sat in EDTA for hours.
+
+he2 Which inherited change gives neutrophils a two-lobed, spectacle-shaped nucleus with no illness?
+= Pelger-Huët anomaly
+- Chédiak-Higashi syndrome
+- May-Hegglin anomaly
+- Alder-Reilly anomaly
+: A pseudo-Pelger-Huët change, acquired, is a sign of myelodysplasia instead.
+
+he2 Which anomaly gives giant granules in the white cells with albinism and repeated infections?
+= Chédiak-Higashi syndrome
+- Pelger-Huët anomaly
+- May-Hegglin anomaly
+- Hereditary elliptocytosis
+: The granules are lysosomes that have fused and cannot do their job.
+
+@leuk
+
+he2 Auer rods are seen in the blasts of an adult with a high white count. What does this prove?
+= The blasts are myeloid
+- The blasts are lymphoid
+- The patient has a chronic leukemia
+- The sample is too old
+: Auer rods are fused primary granules and are never seen in lymphoblasts.
+
+he2 A child has blasts that are TdT and CD10 positive and peroxidase negative. What is this?
+= Acute lymphoblastic leukemia
+- Acute myeloid leukemia
+- Chronic myeloid leukemia
+- Hairy cell leukemia
+: ALL is the commonest childhood leukemia, and most of it does well.
+
+he3 A patient with many Auer rods in some cells, a low fibrinogen and a high D-dimer has which leukemia, and what is the danger?
+= Acute promyelocytic leukemia, with sudden bleeding from DIC
+- Chronic myeloid leukemia, with sudden change into a blast crisis
+- Chronic lymphocytic leukemia, with infection after infection
+- Hairy cell leukemia, with a marrow that gives a dry tap
+: It carries t(15;17) and is treated with all-trans retinoic acid, which must be started quickly.
+
+he2 Smudge cells with many small mature-looking lymphocytes in a 72-year-old found by chance. What is this?
+= Chronic lymphocytic leukemia
+- Acute lymphoblastic leukemia
+- Infectious mononucleosis
+- A leukemoid reaction
+: Smudge cells are fragile lymphocytes crushed by the spreader. An albumin smear preserves them.
+
+he2 Which leukemia gives cells with hairy edges, a positive tartrate-resistant acid phosphatase and a dry tap?
+= Hairy cell leukemia
+- Chronic myeloid leukemia
+- Acute monocytic leukemia
+- Multiple myeloma
+: The marrow is full of fibrous tissue, which is why nothing can be aspirated.
+
+he2 A raised red cell mass with a **low** erythropoietin and a JAK2 mutation. What is this?
+= Polycythemia vera
+- Secondary polycythemia from lung disease
+- Relative polycythemia from dehydration
+- Essential thrombocythemia
+: Secondary polycythemia has a high erythropoietin, because something is asking for more cells.
+
+he2 Sort each finding into the disease it points to.
+[Chronic myeloid leukemia] The Philadelphia chromosome|Basophilia|A low LAP score
+[Acute myeloid leukemia] Auer rods|Peroxidase positive blasts
+[Chronic lymphocytic leukemia] Smudge cells|Small mature lymphocytes
+[Primary myelofibrosis] Teardrop cells|A dry tap|Nucleated red cells in the blood
+: One finding rarely stands alone. Put the age, the count and the smear together.
+
+@plts
+
+he2 Giant platelets with a low count and no response to ristocetin alone. Which receptor is missing?
+= Glycoprotein Ib: Bernard-Soulier syndrome
+- Glycoprotein IIb/IIIa: Glanzmann thrombasthenia
+- Von Willebrand factor
+- Collagen
+: Normal plasma does not correct it, because the problem is the platelet, not the plasma.
+
+he2 A normal platelet count, no aggregation with any agonist except ristocetin. What is this?
+= Glanzmann thrombasthenia
+- Bernard-Soulier syndrome
+- Von Willebrand disease
+- Aspirin use
+: Ristocetin works because it only needs glycoprotein Ib, which is present. Everything else needs IIb/IIIa.
+
+he2 No aggregation with arachidonic acid in a patient who takes one tablet each morning. What is the cause, and how long does it last?
+= Aspirin, for 7 to 10 days
+- Clopidogrel, for one day
+- Heparin, for six hours
+- Warfarin, for three days
+: Aspirin blocks cyclooxygenase for good in that platelet, so only new platelets work.
+
+he2 A platelet count falls by half on day 7 of heparin, and the patient has a new clot. What is this?
+= Heparin-induced thrombocytopenia
+- Disseminated intravascular coagulation
+- Immune thrombocytopenia
+- A dilution from fluids
+: Stop all heparin, including flushes, and use a different anticoagulant. The danger is clotting, not bleeding.
+
+he2 Which count is usually the threshold for serious spontaneous bleeding?
+= Under 20 ×10³/µL
+- Under 150 ×10³/µL
+- Under 100 ×10³/µL
+- Under 50 ×10³/µL
+: Bleeding with trauma or surgery becomes likely under about 50.
+
+@coag
+
+he2 The PT is long and the aPTT is normal. Which factor should you think of first?
+= Factor VII
+- Factor VIII
+- Factor IX
+- Factor XII
+: Factor VII has the shortest half-life, so it falls first with warfarin, vitamin K lack or liver disease.
+
+he2 A long aPTT with a normal PT in a boy with bleeding into a joint. What is the likely diagnosis?
+= Hemophilia A or B
+- Von Willebrand disease
+- Factor VII deficiency
+- Lupus anticoagulant
+: A factor assay separates them. Hemophilia A is factor VIII, and B is factor IX.
+
+he2 A long aPTT that does **not** correct when mixed with normal plasma, in a patient with no bleeding. What is this?
+= A lupus anticoagulant
+- A lack of factor VIII
+- An effect of warfarin
+- A lack of vitamin K
+: A missing factor corrects, because the normal plasma supplies it. An inhibitor blocks the normal plasma too.
+
+he2 A long aPTT and PT with a low fibrinogen, a high D-dimer and a falling platelet count. What is this?
+= DIC
+- Hemophilia A
+- Liver disease
+- Vitamin K deficiency
+: Clotting and bleeding happen at once. The fibrinogen and the D-dimer are the key pair.
+
+he3 A patient bleeds late after surgery, with a normal PT, aPTT and platelet count, and the clot dissolves in 5 M urea. Which factor is missing?
+= Factor XIII
+- Factor VII
+- Von Willebrand factor
+- Factor XII
+: No routine test sees factor XIII, because it works after the clot has formed.
+
+he2 How do you tell liver disease from vitamin K deficiency when both lengthen the PT?
+= Factor V is low only in liver disease
+- Factor VII is low only in liver disease
+- The aPTT is long only in vitamin K lack
+- Factor V is low only in vitamin K lack
+: Factor V does not need vitamin K, so only a failing liver lowers it.
+
+he2 Which factor deficiency lengthens the aPTT but never causes bleeding?
+= Factor XII
+- Factor XI
+- Factor IX
+- Factor VIII
+: It belongs to the contact pathway, which matters in the tube but not in the body.
+
+he2 Put the steps of a mixing study in order.
++ Find a long aPTT on the patient's plasma
++ Mix the patient's plasma one to one with normal plasma
++ Test the mix straight away
++ Incubate the mix at 37 °C for one to two hours
++ Test it again and compare with the incubated patient and normal plasmas
+: Correction at once that fades after incubation is the picture of a factor VIII inhibitor.
+
+@bleed
+
+he2 A patient has mucosal bleeding, a long bleeding history in the family, a slightly long aPTT and a weak ristocetin response that normal plasma corrects. What is this?
+= Von Willebrand disease
+- Hemophilia A
+- Bernard-Soulier syndrome
+- Glanzmann thrombasthenia
+: Von Willebrand factor carries factor VIII, so the aPTT can be mildly long. It is the commonest inherited bleeding disorder.
+
+he2 Which pattern of bleeding points to a platelet or vessel problem rather than a factor problem?
+= Tiny skin spots and bleeding gums, at once
+- Bleeding into joints and muscles, hours later
+- Bleeding that stops and starts a week later
+- Bleeding only after a very large operation
+: Factor problems bleed deep and late. Platelet problems bleed shallow and early.
+
+he2 Which test is most useful to follow unfractionated heparin?
+= The aPTT or anti-Xa
+- The PT and the INR
+- The thrombin time
+- The bleeding time
+: Low molecular weight heparin needs no routine test, and anti-Xa is used when one is wanted.
+
+he2 Which inherited cause of clotting is the commonest in people of European descent?
+= Factor V Leiden
+- Protein C deficiency
+- Antithrombin deficiency
+- Prothrombin G20210A
+: The mutated factor V resists being cut by activated protein C, so clotting carries on.
+
+he2 Sort each result into the disorder it fits.
+[Hemophilia A] A long aPTT|A normal PT|Factor VIII of 2%
+[Disseminated intravascular coagulation] A low fibrinogen|A very high D-dimer|A falling platelet count
+[Liver disease] A long PT and aPTT|A low factor V|A low albumin
+[Lupus anticoagulant] A long aPTT that does not correct|Clots rather than bleeding
+: Read the panel as a whole. One long time rarely gives the answer by itself.

@@ -1,0 +1,10 @@
+{
+  "appId": "io.github.planter50.firstdrawmlt",
+  "appName": "First Draw",
+  "webDir": "www",
+  "backgroundColor": "#7a1626",
+  "plugins": {
+    "SystemBars": { "insetsHandling": "css", "style": "DARK", "initialViewportFitValueHint": "cover" },
+    "LocalNotifications": { "smallIcon": "ic_stat_firstdraw", "iconColor": "#8f1b2e" }
+  }
+}

@@ -1,0 +1,267 @@
+# carb | Glucose and diabetes
+> The most requested chemistry test, and the easiest to ruin by waiting.
+## Normal and not
+| Fasting glucose | Means |
+| **70 to 99 mg/dL** | Normal |
+| **100 to 125** | Prediabetes |
+| **126 or more** | Diabetes, if repeated |
+
+| Test | Prediabetes | Diabetes |
+| **HbA1c** | 5.7 to 6.4% | **6.5% or more** |
+| **2 hours after 75 g glucose** | 140 to 199 | **200 or more** |
+| **Any time, with symptoms** | | **200 or more** |
+[widget:glucpick]
+!! Unspun blood loses **5 to 7%** of its glucose an hour. Spin within an hour, use gel, or use a **gray** tube. A very high white count makes it fall faster.
+Whole blood reads about 10 to 15% **lower** than plasma. CSF glucose is about **60%** of the plasma value.
+## Hormones
+- **Insulin** (beta cells) is the only one that **lowers** glucose. **C-peptide** is made with it, one for one. Injected insulin has **no** C-peptide.
+- **Glucagon** (alpha cells), epinephrine, cortisol and growth hormone **raise** it.
+## Methods
+| Method | Steps | Watch out |
+| **Hexokinase** (reference) | Glucose + ATP, then G6PD makes **NADPH**, read at **340 nm** | Very specific |
+| **Glucose oxidase** | Glucose + O2 gives **H2O2**, then peroxidase gives color (Trinder) | **Vitamin C** and uric acid give low results |
+! NADH and NADPH absorb at **340 nm**. This one number answers many chemistry questions.
+## HbA1c
+Glucose sticks to the end of the **beta chain** of HbA for the life of the red cell. It shows the average of the last **2 to 3 months**. An A1c of 6% is about 126 mg/dL, and each further 1% adds about 29.
+Anything that **shortens red cell life** (hemolysis, bleeding, HbSS) makes A1c **falsely low**. Then use **fructosamine** (2 to 3 weeks).
+[widget:a1c]
+## Type 1 or type 2?
+| | Type 1 | Type 2 |
+| **Cause** | Autoimmune, beta cells destroyed | Insulin does not work well |
+| **Insulin, C-peptide** | Very low | Normal or high at first |
+| **Antibodies** | GAD65, islet cell | None |
+| **Emergency** | **Ketoacidosis** | Hyperosmolar state |
+**Pregnancy:** screen at 24 to 28 weeks. **Ketoacidosis:** high glucose, ketones, low pH, **high anion gap**. The usual ketone test sees acetoacetate, but not **beta-hydroxybutyrate**, which is the largest part.
+**Urine albumin** (30 to 299 mg a day) is the first sign of kidney damage.
+~ A glucose of 38 in a healthy outpatient, from a red tube that sat for six hours, is a story about the tube.
+?q Fasting glucose is 131 mg/dL, and a week later 134. What does this mean?
+= Diabetes
+* Normal
+* Prediabetes
+* Hypoglycemia
+: Two fasting values of 126 or more.
+
+# lipid | Lipids
+> Four numbers, one formula, and a sample that must not be fresh from breakfast.
+## What we want
+| Test | Good for adults |
+| **Total cholesterol** | Under 200 mg/dL |
+| **LDL** | Under 100 is best |
+| **HDL** | 60 or more protects. Under 40 is low |
+| **Triglycerides** | Under 150 |
+## The carriers
+| Particle | Carries | Protein |
+| **Chylomicron** | Fat from **food** | B-48. Floats on top as a **creamy layer** |
+| **VLDL** | Triglycerides made by the **liver** | B-100 |
+| **LDL** | Cholesterol **to** the tissues. "Bad" | **B-100** |
+| **HDL** | Cholesterol **back** to the liver. "Good" | **A-I** |
+HDL is the smallest and **densest**. On electrophoresis: chylomicrons stay at the start, LDL is beta, VLDL is pre-beta, and **HDL is alpha** and runs farthest.
+[sort] Which carrier?
+Chylomicron: Fat after a meal | Creamy layer in the refrigerator
+VLDL: Triglycerides made by the liver
+LDL: Apo B-100 and most of the cholesterol
+HDL: Apo A-I | Protects the heart
+: Turbid all through means VLDL. A creamy layer on clear serum means chylomicrons.
+## Friedewald
+**LDL = total cholesterol - HDL - triglycerides ÷ 5**
+[widget:ldl]
+!! Not valid if triglycerides are **over 400**, or if the patient has not fasted. Then measure LDL **directly**.
+**Non-HDL cholesterol** = total - HDL. It needs no fasting.
+## The sample
+**Fast 9 to 12 hours** for triglycerides. Total cholesterol and HDL change little with food.
+## Methods
+- **Cholesterol:** esterase and oxidase make **H2O2**, and peroxidase makes the color.
+- **Triglycerides:** lipase frees **glycerol**, which is measured. Free glycerol gives falsely high values.
+- **HDL:** the others are bound or removed, and the rest is measured.
+## Disease
+| Problem | Finding |
+| **Familial hypercholesterolemia** | LDL receptor missing. Very high LDL, early heart attacks |
+| **Lipoprotein lipase missing** | Chylomicrons, triglycerides in the thousands, **pancreatitis** |
+| **Tangier disease** | Almost no HDL |
+| **Abetalipoproteinemia** | No apo B, **acanthocytes** |
+High lipids also come with low thyroid, diabetes, alcohol and nephrotic syndrome.
+~ Sodium 122 in milky serum? The sodium may be fine. Use a direct ISE, or clear the sample first.
+?q Total cholesterol 220, HDL 45, triglycerides 150. What is the LDL?
+= 145 mg/dL
+* 175 mg/dL
+* 25 mg/dL
+* 190 mg/dL
+: 220 - 45 - 30 = 145.
+
+# prot | Proteins
+> Two numbers and a curve that tells a story.
+## Total protein, albumin, globulin
+| Test | Normal |
+| **Total protein** | 6.4 to 8.3 g/dL |
+| **Albumin** | 3.5 to 5.0 g/dL |
+| **Globulins** | Total - albumin |
+| **A/G ratio** | 1 to 2. Turned around (under 1) in myeloma, liver disease |
+**Albumin** is made in the **liver**, keeps water in the vessels, and carries bilirubin, calcium and drugs. Low in liver disease, kidney loss, burns and hunger. High only when **dehydrated**.
+## Methods
+| Test | Method |
+| **Total protein** | **Biuret:** copper and **peptide bonds** give violet, 540 nm |
+| **Albumin** | **Bromcresol green or purple** (dye binding) |
+| **Protein in CSF or urine** | Turbidity, or pyrogallol red |
+| **Single proteins** | Nephelometry |
+## The curve
+At **pH 8.6** proteins run to the anode (+): **albumin, alpha-1, alpha-2, beta, gamma**.
+| Zone | Contains |
+| **Albumin** | Albumin |
+| **Alpha-1** | **Alpha-1 antitrypsin** |
+| **Alpha-2** | **Haptoglobin**, alpha-2 macroglobulin, ceruloplasmin |
+| **Beta** | Transferrin, C3, LDL. **Fibrinogen** if plasma was used |
+| **Gamma** | Antibodies, CRP |
+[widget:spep]
+| Pattern | Think of |
+| **Sharp spike in gamma** | Myeloma, Waldenström, MGUS |
+| **Broad hump in gamma** | Infection, liver, autoimmune (polyclonal) |
+| **Beta-gamma bridge** | **Cirrhosis** (IgA) |
+| **Alpha-2 up, albumin very low** | **Nephrotic syndrome** |
+| **Alpha-1 missing** | Alpha-1 antitrypsin deficiency: lung and liver |
+| **Alpha-1 and alpha-2 up** | Acute inflammation |
+| **Gamma missing** | Immune deficiency |
+| **Small extra peak between beta and gamma** | Fibrinogen: it is plasma, not serum |
+! A spike needs **immunofixation** to name the antibody, such as "IgG kappa."
+## Acute phase proteins
+**Up:** **CRP** (fastest, up to 1,000 times), haptoglobin, fibrinogen, ferritin, ceruloplasmin, C3. **Down** (negative): **albumin, transferrin, prealbumin**.
+**Prealbumin** (transthyretin) lives 2 days and shows whether feeding works. **Ceruloplasmin** carries copper and is **low in Wilson disease**.
+**CSF oligoclonal bands** that are not in serum point to **multiple sclerosis**.
+~ Total protein 9.8 with albumin 3.0? Subtract. A globulin of 6.8 needs an electrophoresis.
+?q A curve shows a very low albumin and a tall alpha-2. The urine has much protein. What is it?
+= Nephrotic syndrome
+* Cirrhosis
+* Myeloma
+* Acute inflammation
+: Small proteins are lost in the urine. The large alpha-2 macroglobulin stays.
+
+# enz | Enzymes
+> Enzymes leak when cells are hurt. Which one leaks tells you where.
+## Where they come from
+| Enzyme | Main source | Rises in |
+| **ALT** | **Liver** | Hepatitis. Most specific for liver cells |
+| **AST** | Liver, heart, muscle, red cells | Hepatitis, muscle injury. AST over twice ALT: **alcohol** |
+| **ALP** | **Bile ducts, bone**, placenta, bowel | Blocked bile duct, Paget disease, growing children, pregnancy |
+| **GGT** | Liver and bile | Blocked duct, **alcohol** |
+| **LD** | Everywhere | Hemolysis, megaloblastic anemia, cancer |
+| **CK** | **Muscle, heart, brain** | Muscle injury, heart attack |
+| **Lipase** | **Pancreas** | Pancreatitis. More specific, stays high longer |
+| **Amylase** | Pancreas, **saliva** | Pancreatitis, mumps |
+| **ACE** | Lung | Sarcoidosis |
+[widget:enzpick]
+! **ALP high and GGT high:** liver. **ALP high and GGT normal:** bone.
+## Hepatitis or a blocked duct?
+| | Hepatitis | Blocked duct |
+| **ALT, AST** | **Very high** (over 10 times) | A little |
+| **ALP, GGT** | A little | **Very high** |
+| **Bilirubin** | Both kinds | **Direct** |
+## CK and LD in parts
+- **CK-MM:** muscle. **CK-MB:** heart. **CK-BB:** brain.
+- **LD-1, LD-2:** heart and red cells. **LD-5:** liver and muscle. Normally **LD-2 is higher than LD-1**. The "flip" means heart or hemolysis.
+## How activity is measured
+Enzymes are measured by **what they do**, not by weight. One **international unit (U)** turns 1 µmol of substrate in 1 minute.
+- There must be **more than enough substrate** (zero-order kinetics), so that only the enzyme limits the speed.
+- Temperature 37 °C, right pH, and the right cofactor. **AST and ALT** need **vitamin B6** (pyridoxal phosphate). **CK and ALP** need **magnesium**.
+- Many reactions end with **NADH** at **340 nm**. A falling absorbance means that NADH is used up, as in the AST and ALT tests.
+[sort] Which tube or sample ruins the test?
+Hemolysis: LD | AST
+EDTA: ALP | CK
+Saliva: Amylase
+: EDTA takes away magnesium. Red cells are full of LD.
+## The heat test for ALP
+Heat at 56 °C for 10 minutes: "**Bone burns, liver lasts, placenta persists.**"
+**Macroamylase:** amylase bound to IgG. High in serum, **low in urine**, and the patient is well.
+~ An ALP of 300 in a 13-year-old is growth. The same value in his grandfather is a question.
+?q ALP is 420, GGT is normal, and ALT is normal in a 70-year-old man with bone pain. Where does the ALP come from?
+= Bone
+* Liver
+* Pancreas
+* Heart
+: A normal GGT speaks against the liver. Think of Paget disease.
+
+# card | Heart and tumor markers
+> A protein that should never be in blood is the best alarm.
+## Heart attack
+| Marker | Rises after | Peaks | Normal again |
+| **Myoglobin** | **1 to 4 hours** (first) | 6 to 12 h | 24 h |
+| **CK-MB** | 4 to 6 hours | 12 to 24 h | 2 to 3 days |
+| **Troponin I, T** | 3 to 6 hours (earlier with high-sensitivity tests) | 12 to 24 h | **7 to 14 days** |
+[widget:cardtime]
+**Troponin** is the best marker, because it is specific for **heart muscle**. One value is not enough: take a second one after a few hours, and look for a **rise or fall**. The limit is the **99th percentile** of healthy people.
+! **Second heart attack** three days after the first? **CK-MB** is useful, because troponin is still high.
+Myoglobin rises early, but it comes from any muscle. If it stays normal for several hours, a heart attack is unlikely.
+## Heart failure
+**BNP** and **NT-proBNP** come from stretched **ventricles**. High in heart failure, normal in lung disease. BNP needs **EDTA** plasma.
+**hs-CRP** and **homocysteine** show the risk for the future.
+## Tumor markers
+| Marker | Tumor |
+| **PSA** | Prostate |
+| **CEA** | Colon. Smokers have a little more |
+| **AFP** | Liver, testis. Also **high** in a fetus with an open spine and **low** in Down syndrome |
+| **hCG** | Testis, placenta, and pregnancy |
+| **CA 125** | Ovary |
+| **CA 19-9** | Pancreas |
+| **CA 15-3, CA 27.29** | Breast |
+| **Calcitonin** | Medullary thyroid cancer |
+| **Thyroglobulin** | Thyroid cancer after surgery |
+| **Beta-2 microglobulin** | Myeloma, lymphoma |
+| **Catecholamines, metanephrines** | Pheochromocytoma |
+| **5-HIAA** | Carcinoid |
+[widget:tumorpick]
+!! Most markers are for **following** a known cancer and not for finding it. Always use the **same method** for the same patient.
+## The hook effect
+With a **huge** amount of antigen, a sandwich test can read **falsely low**. Dilute the sample and repeat. Classic: hCG and prolactin.
+[order] Which marker rises first after a heart attack?
+Myoglobin
+Troponin and CK-MB
+LD
+: LD is no longer used for this.
+~ High-dose **biotin** (hair and nail vitamins) disturbs many immunoassays. Sandwich tests such as troponin and TSH can read falsely **low**.
+?q Chest pain began 5 days ago. Which marker can still show a heart attack?
+= Troponin
+* Myoglobin
+* CK-MB
+* BNP
+: It stays high for one to two weeks.
+
+# nitro | Kidney tests
+> The kidney hides its losses well. Creatinine rises only when half of it is gone.
+## The waste
+| Test | From | Normal |
+| **BUN** (urea) | Protein, made in the **liver** | 6 to 20 mg/dL |
+| **Creatinine** | Muscle. Steady | 0.6 to 1.2 mg/dL |
+| **Uric acid** | Purines (DNA) | 3.5 to 7.2 mg/dL |
+| **Ammonia** | Protein. The liver makes urea from it | 19 to 60 µg/dL |
+**BUN ÷ creatinine** is normally **10 to 20**.
+| Problem | Ratio | Examples |
+| **Before the kidney** | **Over 20** | Dehydration, bleeding in the gut, heart failure |
+| **In the kidney** | 10 to 20, both high | Kidney disease |
+| **After the kidney** | Over 20, both high | Stone, prostate |
+| **Low BUN** | Under 10 | **Liver failure**, little protein |
+[widget:bunpick]
+## Clearance and GFR
+**Creatinine clearance = (U × V ÷ P) × (1.73 ÷ A)**. U and P in mg/dL, V in mL a minute, A is the body surface. Normal: about 90 to 130 mL/min.
+[widget:crcl]
+!! The most common error is an **incomplete 24-hour urine**. Throw away the first morning urine, collect everything after that, and include the first one of the next day.
+**eGFR** is calculated from serum creatinine, age and sex, and needs no urine. The 2021 formula (CKD-EPI) leaves out race. Under **60** for 3 months is chronic kidney disease. **Cystatin C** does not depend on muscle.
+## Methods
+- **Creatinine, Jaffe:** alkaline **picrate** gives red-orange. Glucose, ketones and protein disturb it. Enzyme methods are cleaner.
+- **Urea:** **urease** makes ammonia. **Never use fluoride**, because it stops urease.
+- **Uric acid:** **uricase**. Uric acid absorbs at 293 nm, and the product does not.
+- BUN × 2.14 = urea.
+## Uric acid
+High in **gout**, kidney failure, and when many cells die (chemotherapy, leukemia).
+## Ammonia
+High in **liver failure** and Reye syndrome: confusion, coma. Draw in **EDTA or heparin**, on **ice**, and test within minutes. No smoking, no hemolysis.
+[sort] Which value goes up?
+Dehydration: BUN much more than creatinine
+Kidney failure: BUN and creatinine together
+Liver failure: Ammonia
+Gout: Uric acid
+: The ratio tells you where to look.
+~ An ammonia tube that comes without ice is not an ammonia tube. Ask for a new one.
+?q BUN 48, creatinine 1.1. What is the most likely reason?
+= Dehydration
+* Chronic kidney failure
+* Liver failure
+* Gout
+: The ratio is 44. The kidney works, and too little blood reaches it.

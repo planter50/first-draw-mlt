@@ -1,0 +1,1043 @@
+## Samples and collection
+Additive :: A chemical inside a tube that keeps the sample fit for the test.
+Aliquot [AL-ih-kwot] :: A measured part of a sample, poured into another tube.
+Antecubital fossa [an-tih-KYOO-bih-tul] :: The bend of the elbow, where most blood is drawn.
+Anticoagulant :: Anything that keeps blood from clotting, in a tube or in a patient.
+Arterial blood :: Blood from an artery. Used to measure gases.
+Basal state :: The body at rest in the early morning, 12 hours after food.
+Basilic vein [buh-SIL-ik] :: The vein on the inner side of the elbow. Last choice, since a nerve and an artery lie close by.
+Bevel :: The slanted tip of a needle. It points up when you enter a vein.
+Butterfly :: A short needle with wings and a tube, for small or rolling veins.
+Capillary sample :: Blood from a finger or a heel.
+Cephalic vein [seh-FAL-ik] :: The vein on the thumb side of the elbow. Second choice.
+Chain of custody :: A written record of everybody who had a legal sample in hand.
+Citrate :: Salt that binds calcium in light blue tubes.
+Clean catch :: Urine from the middle of the stream after cleaning the skin.
+Clot activator :: Particles in a tube that make blood clot faster.
+Diurnal variation [dy-UR-nul] :: The way a value rises and falls over a day, as cortisol does.
+EDTA :: A chemical that binds calcium. In lavender and pink tubes.
+Fasting :: No food for 8 to 12 hours. Water is fine.
+Fluoride :: Salt that stops cells from using glucose. In gray tubes.
+Gauge :: How wide a needle is. The larger the number, the thinner the needle.
+Gel separator :: A layer that moves between cells and serum when the tube is spun.
+Hematoma [hee-muh-TOH-muh] :: Blood that leaked under the skin. A bruise with a lump.
+Hemoconcentration :: Thicker blood because water has left the vein, as under a long tourniquet.
+Hemolysis [hee-MOL-ih-sis] :: Red cells breaking open, in the body or in the tube.
+Heparin [HEP-uh-rin] :: A substance that helps antithrombin stop thrombin. In green tubes, and also a drug.
+Icteric [ik-TAIR-ik] :: Yellow-brown from bilirubin. Said of serum or skin.
+Interstitial fluid :: The liquid between cells. It dilutes a finger-stick when you squeeze.
+Lancet :: A small blade for finger and heel sticks.
+Lipemic [lih-PEE-mik] :: Milky from fat.
+Lymphedema :: Swelling after lymph nodes were removed. Do not draw from that arm.
+Median cubital vein :: The vein in the middle of the elbow. First choice.
+Order of draw :: The fixed order of tubes that keeps additives from getting into the wrong tube.
+Oxalate :: Salt that binds calcium. In gray tubes, together with fluoride.
+Palpate :: To feel for a vein with a fingertip.
+Petechiae [peh-TEE-kee-ee] :: Tiny red skin spots. They warn you that a patient may bleed longer.
+Phlebotomy [fluh-BOT-uh-mee] :: Drawing blood from a vein.
+Plasma :: The liquid part of blood that has not clotted. It still holds fibrinogen.
+Preanalytical :: Everything before the test: order, patient, draw, transport, spin.
+Random sample :: A sample taken at any time.
+Requisition :: The form or electronic order that says which tests are wanted.
+Serum :: The liquid that is left after blood has clotted.
+SPS :: The additive in blood culture bottles. It stops clotting and weakens the body's own defenses.
+Syncope [SIN-kuh-pee] :: Fainting.
+Timed sample :: A sample that must be taken at an exact time, such as a drug level.
+Tourniquet [TUR-nih-kut] :: The band around the arm that makes veins stand out. One minute at most.
+Trough [trof] :: The lowest drug level, just before the next dose.
+Two identifiers :: Full name and birth date, or a record number. Checked before every draw.
+Venipuncture :: Going into a vein with a needle.
+Whole blood :: Blood with all its cells and plasma.
+
+## Quality, math and rules
+Absorbance :: How much light a solution takes up. It grows in step with concentration.
+Accreditation :: A formal approval of a laboratory or school after an inspection.
+Accuracy :: How close a result is to the true value.
+Analytical error :: A mistake during the test itself.
+Assay :: A test that measures how much of something there is.
+Autoverification :: Results that fit the rules go out by themselves.
+Beer's law :: Absorbance rises in a straight line with concentration.
+Bias :: A steady difference from the true value, in one direction.
+Calibration :: Teaching an instrument its scale with samples of exact value.
+Calibrator :: A sample with an exact value that sets the scale.
+CAP :: College of American Pathologists. It inspects laboratories.
+CLIA [KLEE-uh] :: The US law for all laboratories that test human samples.
+CLSI :: The group that writes laboratory standards and drug breakpoints.
+Coefficient of variation :: The standard deviation as a percent of the mean. A measure of precision.
+Competency :: Proof, checked each year, that a person does a test correctly.
+Control :: A sample of known value that is run like a patient to check the test.
+Corrective action :: What you do, and write down, after a control fails.
+Critical value :: A result so dangerous that somebody must be told at once.
+Delta check :: Comparing a result with the last one of the same patient.
+Diluent [DIL-yoo-ent] :: The liquid that you dilute with.
+Dilution factor :: The number you multiply a diluted result by.
+Dispersion :: More scatter than usual around the mean.
+False negative :: A test that says no although the disease is there.
+False positive :: A test that says yes although the disease is not there.
+Gaussian curve [GOW-see-un] :: The bell-shaped curve of values that vary by chance.
+HIPAA [HIP-uh] :: The US law that protects health information.
+Incident report :: A written report of an error or a near miss.
+Interference :: Something in the sample that changes the result.
+Levey-Jennings chart :: Control values plotted day by day against the mean and SD.
+Limit of detection :: The smallest amount that a test can tell from zero.
+Linearity :: The range over which the test gives results in step with the amount.
+Lot number :: The number of a batch of reagent or control.
+Mean :: The average.
+Median :: The middle value when all are put in order.
+Mode :: The value that comes up most often.
+Molarity :: Moles of a substance in one liter.
+Negative predictive value :: The share of negative results that are truly negative.
+Normality :: Molarity times the number of charges.
+Postanalytical :: Everything after the test: report, phone call, storage.
+Positive predictive value :: The share of positive results that are truly positive.
+Precision :: How close repeated results are to each other.
+Proficiency testing :: Unknown samples from outside that show how a laboratory compares with others.
+Quality assurance :: All the steps that keep the whole process good, from order to report.
+Quality control :: Running controls to check each batch of tests.
+Random error :: Mistakes that scatter in both directions, such as a bubble.
+Read-back :: The listener repeats a phoned result so that both know it is right.
+Recovery study :: Adding a known amount to see how much of it the test finds.
+Reference range :: The values between which 95% of healthy people fall.
+Reflex test :: A second test that a rule adds when the first is abnormal.
+Reliability :: Being accurate and precise over a long time.
+Sensitivity :: The share of sick people that a test finds.
+Serial dilution :: Several dilutions in a row, each made from the last one.
+Shift :: A sudden step of the control values to a new level.
+Specificity :: The share of healthy people that a test calls healthy.
+Standard deviation :: A number for how far values spread around the mean.
+Standard operating procedure :: The written steps for a test. Everybody follows them.
+Systematic error :: Mistakes that push all results the same way.
+Titration :: Adding a solution step by step until a reaction is complete.
+Trend :: Control values that move slowly in one direction.
+Turnaround time :: The time from order or arrival to the result.
+Validation :: Proving that a new test does what it should before patients depend on it.
+Waived test :: A simple test with few rules, such as a glucose meter.
+Westgard rules :: Rules that decide if a run may be accepted.
+
+## Instruments and safety
+Aerosol :: Tiny drops in the air that can carry germs.
+Amperometry :: Measuring a current at a fixed voltage. Used for pO2.
+Autoclave :: A machine that kills all germs with steam at 121 °C under pressure.
+Biohazard :: Anything that may carry an infection.
+Biological safety cabinet :: A hood with filtered air that protects you and the sample.
+Biosafety level :: One of four levels of protection. Most clinical work is level 2.
+Bloodborne pathogen :: A germ that travels in blood, such as HBV, HCV or HIV.
+Carryover :: Some of one sample gets into the next one.
+Centrifuge :: A machine that spins tubes to separate cells from liquid.
+Chemical hygiene plan :: The laboratory's written plan for work with chemicals.
+Chemiluminescence [kem-ee-loo-mih-NES-ens] :: Light made by a chemical reaction. Used in most immunoassays.
+Chromatography :: Separating a mixture by how fast each part travels.
+Coulometry :: Measuring charge. Used for chloride in sweat.
+Cuvette [koo-VET] :: The small clear cup that light passes through.
+Cytometry :: Counting and measuring cells one by one.
+Densitometer :: A device that reads the bands on a gel.
+Diffraction grating :: A part that splits light into its colors.
+Electrophoresis [ee-lek-troh-fuh-REE-sis] :: Separating molecules in an electric field.
+Endpoint assay :: A test that is read once, when the reaction has finished.
+Engineering control :: A device that removes the danger, such as a safety needle.
+Exposure control plan :: The laboratory's plan against bloodborne germs. Reviewed each year.
+Flame photometry :: An old way to measure sodium and potassium by the color of a flame.
+Flow cytometry :: Cells pass a laser one by one and are sorted by size and markers.
+Fluorometry :: Measuring light that a molecule gives back at a longer wavelength.
+Fume hood :: A cabinet that carries chemical vapors outside.
+Gas chromatography :: Separating substances as gases. Used for alcohols.
+HEPA filter :: A filter that catches almost all tiny particles.
+Hydrodynamic focusing :: Lining cells up in a narrow stream so that they pass one by one.
+Impedance :: Resistance to a current. Each cell that passes makes one pulse.
+Ion-selective electrode :: An electrode that answers to one ion only.
+Kinetic assay :: A test that measures how fast a reaction runs.
+MALDI-TOF :: A laser method that names germs by the pattern of their proteins.
+Mass spectrometry :: Sorting molecules by mass and charge.
+Meniscus :: The curve at the top of a liquid. Read it at eye level, at the lowest point.
+Monochromator :: The part that lets one wavelength through.
+Nephelometry [nef-uh-LOM-uh-tree] :: Measuring light that is scattered to the side.
+NFPA diamond :: A sign with four colors: health blue, fire red, instability yellow, special white.
+Osmometer :: A device that finds osmolality from the freezing point.
+Personal protective equipment :: Gloves, gown, goggles and mask.
+Pipette :: A tool that moves an exact volume.
+Point-of-care testing :: Testing next to the patient.
+Potentiometry :: Measuring a voltage. Used for pH, pCO2 and ions.
+RCF :: Relative centrifugal force, in g. What the tube really feels.
+Refractometer :: A device that reads how much a liquid bends light. Used for specific gravity.
+Safety data sheet :: The page that lists the dangers of a chemical and what to do.
+Sharps container :: A hard box for needles and blades.
+Spectrophotometer :: A device that measures how much light of one color gets through.
+Standard precautions :: Treating every patient sample as infectious.
+Tachometer :: A device that measures the speed of a centrifuge.
+Transmittance :: The share of light that gets through.
+Turbidimetry :: Measuring how much light is lost in a cloudy liquid.
+Wavelength :: The color of light, in nanometers.
+
+## Red cells
+Acanthocyte [uh-KAN-thuh-syt] :: A red cell with a few uneven spikes. Seen in liver disease.
+Anemia :: Too little hemoglobin for the age and sex.
+Anisocytosis [an-eye-soh-sy-TOH-sis] :: Red cells of different sizes.
+Aplastic anemia [ay-PLAS-tik] :: The marrow is empty, and all blood cells are few.
+Autosplenectomy :: The spleen scars away by itself, as in sickle cell disease.
+Basophilic stippling :: Blue dots of RNA in red cells. Think of lead or thalassemia.
+Bite cell :: A red cell with a piece missing. Seen in G6PD deficiency.
+Bone marrow :: The soft tissue inside bones where blood is made.
+Burr cell :: A red cell with short, even spikes. Also called echinocyte.
+Cabot ring :: A thin ring or figure eight in a red cell. The rest of the spindle.
+Cold agglutinin :: An antibody that clumps red cells in the cold.
+Dacryocyte [DAK-ree-oh-syt] :: The formal name of a teardrop cell.
+Drepanocyte [DREP-uh-noh-syt] :: The formal name of a sickle cell.
+Elliptocyte :: An oval or cigar-shaped red cell.
+Erythrocyte [eh-RITH-roh-syt] :: A red blood cell.
+Erythropoiesis [eh-rith-roh-poy-EE-sis] :: The making of red cells.
+Erythropoietin :: The kidney hormone that tells the marrow to make red cells.
+Extramedullary hematopoiesis :: Blood made outside the marrow, in the liver or spleen.
+Extravascular hemolysis :: Red cells destroyed by macrophages in the spleen or liver.
+Ferritin [FAIR-ih-tin] :: The storage form of iron. A low value proves iron deficiency.
+Folate :: A vitamin for making DNA. Lack gives large red cells.
+G6PD deficiency :: A lack of an enzyme that protects red cells from certain drugs and foods.
+Haptoglobin [hap-toh-GLOH-bin] :: A protein that picks up free hemoglobin. Low in hemolysis.
+Heinz body [hynz] :: A lump of broken hemoglobin. Seen only with a stain for living cells.
+Hematocrit [hee-MAT-oh-krit] :: The share of blood that is red cells.
+Hematopoiesis [hee-muh-toh-poy-EE-sis] :: The making of all blood cells.
+Heme :: The part of hemoglobin that holds iron.
+Hemochromatosis :: Inherited iron overload that harms the liver, heart and pancreas.
+Hemoglobin :: The red protein that carries oxygen.
+Hemoglobin A :: Normal adult hemoglobin: two alpha and two beta chains.
+Hemoglobin A2 :: Two alpha and two delta chains. Raised in beta thalassemia minor.
+Hemoglobin Bart :: Four gamma chains. Seen in babies with alpha thalassemia.
+Hemoglobin C :: A changed beta chain that makes target cells and bar-shaped crystals.
+Hemoglobin F :: The hemoglobin of the unborn baby: two alpha and two gamma chains.
+Hemoglobin H :: Four beta chains. Seen when three alpha genes are missing.
+Hemoglobin S :: The changed hemoglobin that makes cells sickle.
+Hemolytic anemia :: Anemia because red cells die too early.
+Hemosiderin :: Iron stored in clumps. In urine it shows old hemolysis inside vessels.
+Hepcidin [HEP-sih-din] :: The liver hormone that keeps iron locked in the stores.
+Hereditary spherocytosis :: An inherited weak membrane that makes round, dense red cells.
+Howell-Jolly body :: A round dot of DNA in a red cell. The spleen is missing or does not work.
+Hydrops fetalis [HY-drops fee-TAL-is] :: Severe swelling and anemia of an unborn baby.
+Hypochromic [hy-poh-KROH-mik] :: Pale, with too little hemoglobin.
+Intravascular hemolysis :: Red cells breaking inside the vessels.
+Intrinsic factor :: A stomach protein that lets B12 be absorbed.
+Iron deficiency anemia :: Small, pale cells because the iron stores are empty.
+Leptocyte :: A thin, flat red cell.
+Macrocytic :: With large red cells. MCV over 100.
+Macro-ovalocyte :: A large oval red cell. Typical of B12 or folate deficiency.
+MCH :: The average weight of hemoglobin in a red cell.
+MCHC :: The average concentration of hemoglobin in the red cells.
+MCV :: The average volume of a red cell.
+Megaloblastic anemia [meg-uh-loh-BLAS-tik] :: Large cells with young nuclei, from a lack of B12 or folate.
+Mentzer index :: MCV divided by RBC. Under 13 speaks for thalassemia.
+Methemoglobin [met-HEE-moh-gloh-bin] :: Hemoglobin with iron in the wrong state. It cannot carry oxygen, and blood looks brown.
+Microcytic :: With small red cells. MCV under 80.
+Myeloid to erythroid ratio :: White to red precursors in the marrow. Normally about 3 to 1.
+Normoblast :: A young red cell that still has its nucleus.
+Normocytic :: With red cells of normal size.
+Osmotic fragility :: How easily red cells burst in thin salt water. Raised in spherocytosis.
+Pappenheimer bodies [PAP-en-hy-mer] :: Small iron grains in red cells.
+Paroxysmal nocturnal hemoglobinuria :: Cells lack a shield against complement and break. Found by flow cytometry.
+Pernicious anemia [per-NISH-us] :: B12 deficiency because antibodies attack the stomach.
+Poikilocytosis [POY-kih-loh-sy-TOH-sis] :: Red cells of many shapes.
+Polychromasia [pol-ee-kroh-MAY-zhuh] :: Bluish red cells on a Wright stain. They are young.
+Polycythemia [pol-ee-sy-THEE-mee-uh] :: Too many red cells.
+Pronormoblast :: The first red cell stage that you can recognize.
+Pyruvate kinase deficiency :: An inherited lack of an enzyme that gives red cells energy.
+RDW :: How much red cells differ in size.
+Reticulocyte [reh-TIK-yoo-loh-syt] :: A young red cell with some RNA left.
+Reticulocyte production index :: The reticulocyte count corrected for anemia and for early release.
+Ringed sideroblast :: A normoblast with a ring of iron around its nucleus.
+Rouleaux [roo-LOH] :: Red cells stacked like coins, from much protein in plasma.
+Rule of three :: RBC times three is hemoglobin, and hemoglobin times three is hematocrit.
+Schistocyte [SHIS-toh-syt] :: A piece of a red cell that was cut in the vessels.
+Sickle cell disease :: Two S genes. Cells sickle, block vessels and die early.
+Sickle cell trait :: One S gene and one A gene. Usually no illness.
+Sideroblastic anemia :: Iron is there but cannot be built into heme.
+Siderocyte :: A red cell with iron grains.
+Spherocyte [SFEER-oh-syt] :: A small round red cell without a pale center.
+Stomatocyte [STOH-muh-toh-syt] :: A red cell with a slit like a mouth.
+Target cell :: A red cell like a bull's eye. Also called codocyte.
+Thalassemia [thal-uh-SEE-mee-uh] :: Too few alpha or beta chains are made. Many small cells.
+TIBC :: Total iron-binding capacity. Shows how much transferrin there is.
+Transferrin :: The protein that carries iron in blood.
+Vitamin B12 :: Needed for DNA and nerves. Lack gives large cells and nerve damage.
+
+## White cells and marrow
+Absolute count :: The real number of one kind of cell, not its percent.
+Acute leukemia :: Cancer with 20% blasts or more. Fast.
+Agranulocytosis :: Almost no neutrophils. A high risk of infection.
+Alder-Reilly anomaly :: Large dark granules in all white cells, from a storage disease.
+Auer rod [OW-er] :: A red needle in a myeloid blast. Proof of a myeloid leukemia.
+B lymphocyte :: The lymphocyte that becomes a plasma cell and makes antibodies.
+Band :: A neutrophil whose nucleus is a curved band, one step before the mature cell.
+Basophil :: A white cell with dark blue granules of histamine and heparin.
+Basophilia :: Too many basophils. A hint of chronic myeloid leukemia.
+Bence Jones protein :: Free light chains in urine, from myeloma.
+Blast :: The youngest cell of a line that you can recognize. Not normal in blood.
+Burkitt lymphoma :: A very fast B cell lymphoma with t(8;14) and vacuoles.
+Chédiak-Higashi syndrome [SHAY-dee-ak hih-GAH-shee] :: Giant granules, pale skin and infections.
+Chronic lymphocytic leukemia :: Many small, mature-looking lymphocytes and smudge cells in older people.
+Chronic myeloid leukemia :: All stages of granulocytes in blood, with the Philadelphia chromosome.
+Cluster of differentiation :: A numbered marker on cells, such as CD4.
+Differential :: The percent of each kind of white cell.
+Döhle body [DUR-luh] :: A light blue patch in a neutrophil during infection.
+Downey cell :: An old name for a reactive lymphocyte.
+Eosinophil [ee-oh-SIN-oh-fil] :: A white cell with orange granules. For allergy and worms.
+Eosinophilia :: Too many eosinophils.
+Granulocyte :: A white cell with granules: neutrophil, eosinophil or basophil.
+Hairy cell leukemia :: B cells with hairy edges, TRAP positive, with a dry tap.
+Hodgkin lymphoma :: A lymphoma with Reed-Sternberg cells.
+Hypersegmented neutrophil :: A neutrophil with six lobes or more. B12 or folate deficiency.
+Immunophenotyping :: Naming cells by the markers on their surface.
+JAK2 :: A gene that is changed in polycythemia vera.
+Left shift :: More young neutrophils in the blood than normal.
+Leukemia [loo-KEE-mee-uh] :: Cancer of blood-forming cells in marrow and blood.
+Leukemoid reaction [LOO-keh-moyd] :: A very high white count from infection. It looks like leukemia. LAP is high.
+Leukocyte :: A white blood cell.
+Leukocyte alkaline phosphatase :: A stain score. High in infection, low in CML.
+Leukocytosis :: Too many white cells.
+Leukoerythroblastic :: Young white cells and nucleated red cells in blood together.
+Leukopenia :: Too few white cells.
+Lymphoblast :: The blast of the lymphoid line.
+Lymphocyte :: The white cell of the immune system: T, B or natural killer.
+Lymphocytosis :: Too many lymphocytes. Common in viral infections.
+Lymphoma :: Cancer of lymphocytes in lymph nodes.
+Macrophage [MAK-roh-fayj] :: A monocyte that moved into tissue and eats germs and old cells.
+May-Hegglin anomaly :: Blue patches in neutrophils with giant platelets.
+Metamyelocyte :: A granulocyte with a kidney-shaped nucleus. It no longer divides.
+Monocyte :: The largest white cell in blood. It becomes a macrophage.
+Multiple myeloma :: Cancer of plasma cells, with a protein spike and bone damage.
+Myeloblast :: The blast of the granulocyte line.
+Myelocyte :: The last granulocyte stage that can divide. The special granules appear here.
+Myelodysplastic syndrome :: Odd-looking cells and low counts from a sick marrow. It can turn into leukemia.
+Myelofibrosis :: Scar tissue fills the marrow. Teardrop cells and a dry tap.
+Myeloperoxidase :: An enzyme stain that is positive in myeloid blasts.
+Myeloproliferative neoplasm :: Too many mature cells of one or more lines, such as polycythemia vera.
+Neutropenia :: Too few neutrophils. Severe when under 0.5.
+Neutrophil :: The most common white cell. It eats bacteria.
+Neutrophilia :: Too many neutrophils.
+Nonspecific esterase :: A stain that is positive in monocytes.
+Pancytopenia [pan-sy-toh-PEE-nee-uh] :: Red cells, white cells and platelets are all low.
+Pelger-Huët anomaly [PEL-ger HYOO-et] :: Harmless inherited neutrophils with two lobes.
+Phagocytosis [fag-oh-sy-TOH-sis] :: Eating of germs by a cell.
+Philadelphia chromosome :: t(9;22). The mark of CML.
+Plasma cell :: A mature B cell that makes antibodies. Its nucleus sits to one side.
+Polycythemia vera :: Too many red cells from a JAK2 change, with low erythropoietin.
+Promyelocyte :: A large young granulocyte full of dark red granules.
+Reactive lymphocyte :: A large, active lymphocyte during a viral infection.
+Reed-Sternberg cell :: A giant cell with two nuclei like owl eyes. Hodgkin lymphoma.
+Sézary cell [SAY-zuh-ree] :: A T cell with a folded nucleus, from a skin lymphoma.
+Smudge cell :: A lymphocyte that broke on the slide. Common in CLL.
+Sudan black B :: A fat stain that is positive in myeloid blasts.
+T lymphocyte :: The lymphocyte that matures in the thymus and helps or kills.
+TdT :: A marker of very young lymphocytes. Positive in ALL.
+Toxic granulation :: Dark, heavy granules in neutrophils during a bad infection.
+TRAP :: A stain that stays positive in hairy cells.
+Waldenström macroglobulinemia [VAHL-den-strem] :: A lymphoma that makes too much IgM. Blood gets thick.
+
+## Platelets and clotting
+ADAMTS13 :: The enzyme that cuts von Willebrand factor. Missing in TTP.
+Afibrinogenemia :: No fibrinogen at all.
+Agonist :: A substance that makes platelets clump in a test, such as ADP.
+Anti-Xa assay :: A test that measures heparin and similar drugs.
+Antithrombin :: A natural brake on clotting. Heparin makes it much faster.
+Aspirin effect :: Platelets cannot make thromboxane for the rest of their life.
+aPTT :: A clotting test of the intrinsic and common pathway.
+Bernard-Soulier syndrome [ber-NAR soo-lee-AY] :: Giant platelets that lack glycoprotein Ib.
+Bethesda assay :: A test that measures how strong an inhibitor against a factor is.
+Bleeding time :: An old test of platelets with a small cut. Rarely used now.
+Common pathway :: The last part of clotting: factors X, V, II and I.
+D-dimer :: A piece of cross-linked fibrin that was cut. High when clots form and dissolve.
+Disseminated intravascular coagulation :: Clotting everywhere uses up factors and platelets, and then bleeding starts.
+dRVVT :: A snake venom test that finds a lupus anticoagulant.
+Dysfibrinogenemia :: Fibrinogen that does not work well.
+Essential thrombocythemia :: Far too many platelets from a marrow disease.
+Euglobulin lysis time :: A test for clots that dissolve too fast.
+Extrinsic pathway :: The start of clotting with tissue factor and factor VII. Tested by the PT.
+Factor V Leiden :: A changed factor V that protein C cannot stop. The most common inherited cause of clots.
+Fibrin :: The net of threads that makes a clot firm.
+Fibrin degradation products :: Pieces of fibrin and fibrinogen after plasmin has cut them.
+Fibrinogen :: Factor I. Thrombin turns it into fibrin.
+Fibrinolysis [fy-brih-NOL-ih-sis] :: Dissolving a clot.
+Glanzmann thrombasthenia [throm-bas-THEE-nee-uh] :: Platelets lack glycoprotein IIb/IIIa and do not clump.
+Hemophilia A :: An inherited lack of factor VIII.
+Hemophilia B :: An inherited lack of factor IX. Also called Christmas disease.
+Hemostasis [hee-moh-STAY-sis] :: Stopping a bleed.
+Heparin-induced thrombocytopenia :: An antibody to heparin and PF4 lowers platelets and causes clots.
+Immune thrombocytopenia :: Antibodies destroy platelets.
+Inhibitor :: An antibody that blocks a clotting factor or a clotting test.
+INR :: A PT that means the same in every laboratory. Used for warfarin.
+Intrinsic pathway :: Factors XII, XI, IX and VIII. Tested by the aPTT.
+ISI :: The number that says how sensitive a PT reagent is.
+Lupus anticoagulant :: An antibody that makes the aPTT long in the tube and causes clots in the body.
+Megakaryocyte [meg-uh-KAIR-ee-oh-syt] :: The giant marrow cell that sheds platelets.
+Mixing study :: Patient plasma is mixed with normal plasma to tell a lack from an inhibitor.
+Plasmin :: The enzyme that dissolves fibrin.
+Plasminogen :: The resting form of plasmin.
+Platelet :: A small cell piece that plugs a hole in a vessel.
+Platelet aggregation :: Platelets sticking to each other. Also the test for it.
+Platelet satellitism :: Platelets stick around neutrophils in EDTA. The count is falsely low.
+Primary hemostasis :: The platelet plug.
+Protein C :: A natural brake that cuts factors V and VIII. Needs vitamin K.
+Protein S :: The helper of protein C.
+Prothrombin :: Factor II. It becomes thrombin.
+Prothrombin time :: A clotting test of the extrinsic and common pathway.
+Purpura [PUR-pyoo-ruh] :: Purple spots from bleeding into the skin.
+Reptilase time :: Like a thrombin time, but heparin does not disturb it.
+Ristocetin [ris-toh-SEE-tin] :: A drug that makes platelets stick with von Willebrand factor. Used in a test.
+Secondary hemostasis :: The fibrin net made by the clotting factors.
+Thrombin :: Factor IIa. It turns fibrinogen into fibrin and wakes platelets.
+Thrombin time :: A test of the last step, from fibrinogen to fibrin.
+Thrombocytopenia [throm-boh-sy-toh-PEE-nee-uh] :: Too few platelets.
+Thrombocytosis :: Too many platelets.
+Thrombosis :: A clot in a vessel where none should be.
+Thrombotic thrombocytopenic purpura :: Small clots use up platelets and cut red cells, because ADAMTS13 is missing.
+Tissue factor :: The protein outside vessels that starts clotting.
+Vitamin K :: Needed to finish factors II, VII, IX and X.
+von Willebrand disease [fon VIL-uh-brahnt] :: The most common inherited bleeding disorder.
+von Willebrand factor :: The glue between platelets and the vessel wall. It also carries factor VIII.
+Warfarin :: A pill that blocks vitamin K. Followed with the INR.
+
+## Chemistry
+Acidosis :: Blood that is too acid. pH under 7.35.
+Acute phase reactant :: A protein that rises with inflammation, such as CRP.
+Addison disease :: The adrenal cortex has failed. Low cortisol, low sodium, high potassium.
+Albumin [al-BYOO-min] :: The main protein in serum. It holds water in the vessels.
+Aldosterone [al-DOS-ter-ohn] :: The hormone that keeps sodium and lets potassium go.
+Alkaline phosphatase :: An enzyme from bile ducts, bone and placenta.
+Alkalosis :: Blood that is too alkaline. pH over 7.45.
+ALT :: The enzyme that is most specific for the liver.
+Ammonia :: A waste product that the liver should remove. High levels harm the brain.
+Amylase [AM-ih-lays] :: An enzyme of the pancreas and the salivary glands.
+Analyte :: The substance that you measure.
+Anion gap :: Sodium minus chloride and bicarbonate. High when an unmeasured acid is there.
+Apolipoprotein :: The protein part of a lipoprotein. A-I belongs to HDL, and B-100 to LDL.
+AST :: An enzyme of liver, heart, muscle and red cells.
+Azotemia [az-oh-TEE-mee-uh] :: Too much urea and creatinine in blood.
+Beta-hydroxybutyrate :: The main ketone in ketoacidosis. The urine strip does not see it.
+Bicarbonate :: The most important buffer in blood. The kidney controls it.
+Bilirubin [BIL-ih-roo-bin] :: The yellow pigment that is made from heme.
+BNP :: A hormone from a stretched heart. High in heart failure.
+Buffer :: A mixture that keeps the pH steady.
+C-peptide :: A piece that is cut off when insulin is made. Shows the body's own insulin.
+C-reactive protein :: A protein that rises within hours of inflammation.
+Calcitonin [kal-sih-TOH-nin] :: A thyroid hormone that lowers calcium. A tumor marker too.
+Carboxyhemoglobin :: Hemoglobin that is blocked by carbon monoxide.
+Ceruloplasmin [seh-ROO-loh-plaz-min] :: The protein that carries copper. Low in Wilson disease.
+Cholestasis [koh-leh-STAY-sis] :: Bile does not flow.
+Cholesterol :: A fat for membranes and hormones. Too much LDL clogs arteries.
+Chylomicron [ky-loh-MY-kron] :: The particle that carries fat from food. It floats on top.
+CK-MB :: The form of creatine kinase that is mostly in the heart.
+Conjugated bilirubin :: Bilirubin that the liver made soluble. Also called direct.
+Conn syndrome :: An adrenal tumor makes too much aldosterone.
+Cortisol [KOR-tih-sol] :: The stress hormone of the adrenal cortex. Highest in the morning.
+Creatine kinase :: An enzyme of muscle, heart and brain.
+Creatinine [kree-AT-ih-neen] :: A waste product of muscle that the kidney filters out.
+Creatinine clearance :: How much blood the kidneys clean of creatinine in a minute.
+Cushing syndrome :: Too much cortisol, from any cause.
+Cystatin C :: A small protein that shows how well the kidney filters, whatever the muscle mass.
+Diabetes insipidus :: Too little antidiuretic hormone, or no response to it. Much thin urine.
+Diabetes mellitus :: High glucose because insulin is missing or does not work.
+Direct bilirubin :: Bilirubin that reacts without a helper. The conjugated form.
+Electrolyte :: A salt with a charge, such as sodium or potassium.
+Free T4 :: The active part of thyroxine that is not bound to protein.
+Friedewald formula :: LDL = total - HDL - triglycerides ÷ 5.
+Fructosamine [frook-TOH-suh-meen] :: Protein with sugar on it. Shows glucose over two to three weeks.
+Gestational diabetes :: Diabetes that begins in pregnancy.
+GGT :: A liver enzyme that rises with bile duct trouble and alcohol.
+Gilbert syndrome [zheel-BAIR] :: A harmless, mild rise of indirect bilirubin.
+Globulin :: All serum proteins except albumin.
+Glomerular filtration rate :: How much plasma the kidneys filter in a minute.
+Glucagon :: The hormone that raises glucose.
+Glycolysis [gly-KOL-ih-sis] :: Cells breaking down glucose for energy. It goes on in the tube.
+Graves disease :: Antibodies drive the thyroid too hard.
+HDL :: The particle that brings cholesterol back to the liver.
+Hemoglobin A1c :: Hemoglobin with glucose on it. Shows the average of two to three months.
+Henderson-Hasselbalch equation :: The formula that ties pH to bicarbonate and carbon dioxide.
+Hypercalcemia :: Too much calcium.
+Hyperglycemia :: Too much glucose.
+Hyperkalemia [hy-per-kuh-LEE-mee-uh] :: Too much potassium. The heart can stop.
+Hypernatremia :: Too much sodium for the water in the body.
+Hypocalcemia :: Too little calcium. Muscles cramp.
+Hypoglycemia :: Too little glucose.
+Hypokalemia :: Too little potassium.
+Hyponatremia :: Too little sodium for the water in the body.
+Hypothyroidism :: The thyroid makes too little hormone.
+Immunofixation :: A gel test that names the kind of a monoclonal protein.
+Insulin :: The hormone that lets cells take up glucose.
+International unit :: The amount of enzyme that turns over one micromole in a minute.
+Ionized calcium :: The free, active part of calcium.
+Isoenzyme :: One of several forms of an enzyme, from different organs.
+Jaundice [JAWN-dis] :: Yellow skin and eyes from bilirubin.
+Kernicterus [ker-NIK-ter-us] :: Brain damage in a newborn from too much indirect bilirubin.
+Ketoacidosis :: Acid blood from too many ketones, mostly in type 1 diabetes.
+Ketones :: Acids made from fat when glucose cannot be used.
+Lactate :: An acid made when tissue lacks oxygen.
+Lactate dehydrogenase :: An enzyme of almost all cells. Very high in hemolysis.
+LDL :: The particle that brings cholesterol to the tissues.
+Lipase [LY-pays] :: The best enzyme for the pancreas.
+Lipoprotein :: A particle of fat and protein that travels in blood.
+Metabolic acidosis :: Too much acid or too little bicarbonate.
+Metabolic alkalosis :: Too much bicarbonate, as after vomiting.
+Metanephrines [met-uh-NEF-rinz] :: Break-down products of adrenaline. High in pheochromocytoma.
+Microalbumin :: A small amount of albumin in urine. An early sign of diabetic kidney damage.
+Monoclonal protein :: One antibody made by copies of one cell. A narrow spike.
+Myoglobin [MY-oh-gloh-bin] :: The oxygen protein of muscle. Rises first after a heart attack.
+Nephrotic syndrome :: Heavy loss of protein in urine, low albumin, high fat and swelling.
+Osmolal gap :: Measured minus calculated osmolality. High with alcohols.
+Osmolality [oz-moh-LAL-ih-tee] :: The number of dissolved particles in a kilogram of water.
+Pancreatitis :: Inflammation of the pancreas. Lipase is high.
+Parathyroid hormone :: The hormone that raises calcium and lowers phosphorus.
+pCO2 :: The pressure of carbon dioxide in blood. The lung controls it.
+Peak level :: The highest drug level after a dose.
+pH :: A number for how acid something is. Under 7 is acid.
+Pheochromocytoma [fee-oh-kroh-moh-sy-TOH-muh] :: An adrenal tumor that makes adrenaline.
+Polyclonal gammopathy :: Many kinds of antibodies are raised, as in long infections. A broad hump.
+Prealbumin :: A protein with a short life. Shows nutrition. Also called transthyretin.
+Prediabetes :: Glucose above normal but below diabetes.
+Procalcitonin :: A marker that rises in serious bacterial infection.
+Pseudohyponatremia :: A falsely low sodium because much fat or protein takes up space.
+Respiratory acidosis :: Too much carbon dioxide because breathing is too weak.
+Respiratory alkalosis :: Too little carbon dioxide because breathing is too fast.
+Rhabdomyolysis [rab-doh-my-OL-ih-sis] :: Muscle that breaks down. High CK and brown urine.
+Serum protein electrophoresis :: A test that splits serum proteins into five or six bands.
+SIADH :: Too much antidiuretic hormone. Water stays, and sodium falls.
+Steady state :: As much drug goes in as goes out. After about five half-lives.
+Sweat chloride :: The test for cystic fibrosis. 60 mmol/L or more is positive.
+Therapeutic range :: The drug level that works without doing harm.
+Thyroglobulin :: A thyroid protein. A marker after thyroid cancer.
+Thyroxine [thy-ROK-sin] :: The main thyroid hormone. T4.
+Triglycerides [try-GLIS-er-ydz] :: Fat for energy. High after a meal.
+Triiodothyronine :: The strongest thyroid hormone. T3.
+Troponin [TROH-poh-nin] :: The best marker of heart muscle damage.
+TSH :: The pituitary hormone that drives the thyroid. The first test for it.
+Tumor marker :: A substance that some cancers make. Used mostly to follow treatment.
+Unconjugated bilirubin :: Bilirubin before the liver. Bound to albumin. Also called indirect.
+Urea [yoo-REE-uh] :: The waste product of protein. Reported as BUN.
+Uremia [yoo-REE-mee-uh] :: Illness from kidney failure.
+Uric acid :: The waste product of purines. High in gout.
+VLDL :: The particle that carries fat made by the liver.
+Wilson disease :: Copper builds up in liver, brain and eyes.
+Xanthochromia [zan-thoh-KROH-mee-uh] :: Yellow spinal fluid after a bleed.
+
+## Blood bank
+ABO system :: The most important blood group system: A, B, AB and O.
+Acquired B antigen :: Type A cells that look a little like B, after changes by gut bacteria.
+Adsorption :: Taking an antibody out of plasma with red cells.
+Agglutination :: Red cells clumping because antibodies hold them together.
+Alloantibody :: An antibody against an antigen of another person.
+Amniocentesis :: Taking fluid from around the unborn baby.
+Antibody identification panel :: Ten or more cells with known antigens. Shows which antibody a patient has.
+Antibody screen :: A search for unexpected antibodies with two or three type O cells.
+Antigen typing :: Testing red cells for one antigen, such as K.
+Antiglobulin test :: A test with an antibody against human antibody. Also called Coombs test.
+Apheresis [af-uh-REE-sis] :: A machine takes one part of the blood and gives back the rest.
+Autoantibody :: An antibody against your own cells.
+Autocontrol :: The patient's plasma with the patient's own cells.
+Autologous donation [aw-TOL-uh-gus] :: Giving blood for yourself.
+Bombay phenotype :: No H, A or B antigen. Such people can only get Bombay blood.
+Check cells :: Red cells coated with IgG. They prove that a negative antiglobulin test worked.
+Chloroquine :: A chemical that takes IgG off red cells so that they can be typed.
+Clerical check :: Comparing names, numbers and types on labels and forms.
+Clinically significant antibody :: One that can destroy red cells or harm an unborn baby.
+Compatible :: The patient has no antibody against the unit.
+Cord blood :: Blood from the umbilical cord, for testing the baby.
+Crossmatch :: The patient's plasma is tested with the donor's red cells.
+Cryoprecipitate [kry-oh-pree-SIP-ih-tayt] :: A small, cold-prepared product with much fibrinogen.
+Deferral :: A donor must wait, or may not give at all.
+Delayed hemolytic reaction :: Destruction of donor cells days after the transfusion.
+Direct antiglobulin test :: Finds antibody or complement that is already on red cells.
+Dolichos biflorus [DOL-ih-kos by-FLOR-us] :: A plant extract that reacts with A1 cells, but not with A2.
+Dosage :: A stronger reaction with cells that have a double dose of the antigen.
+DTT :: A chemical that breaks IgM and destroys Kell antigens.
+Duffy system :: The antigens Fy(a) and Fy(b). Destroyed by ficin.
+Electronic crossmatch :: The computer checks ABO when the screen and history are clean.
+Eluate [EL-yoo-ayt] :: Liquid with the antibody that was taken off red cells.
+Elution :: Taking an antibody off red cells.
+Exchange transfusion :: A baby's blood is replaced in small steps.
+Febrile nonhemolytic reaction :: Fever during a transfusion with no other cause.
+Ficin [FY-sin] :: An enzyme from figs that changes red cell antigens.
+Forward typing :: Testing red cells for A and B antigens.
+Fresh frozen plasma :: Plasma that is frozen within hours. Holds all clotting factors.
+Genotype :: The genes that a person has.
+Graft-versus-host disease :: Donor lymphocytes attack the patient. Irradiation prevents it.
+H antigen :: The base on which A and B are built. Most of it is on type O cells.
+Hemolytic disease of the fetus and newborn :: The mother's IgG destroys the baby's red cells.
+Hemolytic transfusion reaction :: Donor cells are destroyed by the patient's antibodies.
+Heterozygous [het-er-oh-ZY-gus] :: With two different genes for a trait.
+Homozygous [hoh-moh-ZY-gus] :: With the same gene twice.
+I antigen :: On adult red cells. The target of many cold autoantibodies.
+Immediate spin :: Mix, spin and read at once at room temperature.
+Incompatible :: The patient's plasma reacts with the donor's cells.
+Indirect antiglobulin test :: Finds antibodies in plasma by letting them bind to test cells first.
+Irradiated blood :: Radiation has stopped the donor lymphocytes from dividing.
+Kell system :: K is the strongest antigen after D.
+Kidd system :: Jk(a) and Jk(b). Its antibodies hide and cause delayed reactions.
+Kleihauer-Betke test [KLY-how-er BET-kuh] :: Acid stain that counts the baby's red cells in the mother's blood.
+Lectin :: A plant protein that binds a sugar on red cells.
+Leukoreduced :: Most white cells were filtered out.
+Lewis system :: Antigens that are made in tissue and stick to red cells from plasma.
+LISS :: A solution with little salt that helps antibodies bind faster.
+Massive transfusion :: Replacing the whole blood volume within a day.
+Mixed field :: Two groups of red cells in one tube, some clumped and some free.
+MNS system :: M and N react in the cold. S and s can do harm.
+Neutralization :: Blocking an antibody with free antigen, such as Lewis substance.
+Partial D :: A D antigen with parts missing. Such a person can make anti-D.
+Passive antibody :: An antibody that was given, not made, such as after RhIG.
+Phenotype :: The antigens that can be found on the cells.
+Plasma exchange :: The patient's plasma is replaced. The treatment for TTP.
+Polyethylene glycol :: A chemical that helps antibodies bind in tests.
+Rare donor :: Somebody who lacks an antigen that almost all have.
+Reverse typing :: Testing plasma for anti-A and anti-B.
+Rh immune globulin :: Anti-D that is given so that a mother does not make her own.
+Rh null :: No Rh antigens at all. The cells break easily.
+Rh system :: D, C, E, c, e and many more antigens.
+Rosette test :: A screen for a large bleed from baby to mother.
+Rouleaux in the blood bank :: False clumps from protein. They go away with saline.
+Saline replacement :: Plasma is swapped for saline to undo rouleaux.
+Secretor :: A person who has A, B or H substance in saliva.
+Sensitization :: Antibody binds to red cells without clumping them. Also the first contact that makes antibodies.
+Septic transfusion reaction :: Bacteria in the unit cause high fever and shock.
+Subgroup of A :: A2 and weaker forms of A.
+TACO :: Fluid overload from a transfusion. High blood pressure.
+TRALI :: Lung injury from donor antibodies. Low blood pressure.
+Type and screen :: ABO, Rh and antibody screen, with no units set aside.
+Universal donor :: Type O negative for red cells, and AB for plasma.
+Universal recipient :: Type AB positive for red cells.
+Washed red cells :: Plasma was rinsed away. For severe allergies.
+Weak D :: So little D that only the antiglobulin test finds it.
+Zeta potential :: The electric cloud that keeps red cells apart.
+
+## Immunology
+Active immunity :: The body makes its own antibodies, after an infection or vaccine.
+Affinity :: How tightly one binding site holds its antigen.
+Allergen :: Something that causes an allergy.
+Anaphylaxis [an-uh-fih-LAK-sis] :: A sudden, dangerous allergic reaction of the whole body.
+Anergy :: No reaction where you would expect one.
+Antibody :: A Y-shaped protein from plasma cells that binds one antigen.
+Antigen :: Anything that the immune system can recognize.
+Antinuclear antibody :: An antibody against parts of the cell nucleus. The screen for lupus.
+Antistreptolysin O :: An antibody that shows a recent group A strep infection.
+Autoimmune disease :: The immune system attacks its own body.
+Avidity :: How tightly an antibody holds with all its sites together.
+CD4 count :: The number of helper T cells. It falls in HIV.
+CD8 :: The marker of T cells that kill.
+Cell-mediated immunity :: Defense by T cells.
+Chemotaxis [kee-moh-TAK-sis] :: White cells move toward a chemical signal.
+Classical pathway :: Complement that is started by antibodies.
+Competitive immunoassay :: Patient analyte and labeled analyte fight for few antibodies. Less signal means more analyte.
+Complement :: A chain of blood proteins that breaks cells and calls white cells.
+Cross-reaction :: An antibody binds something that only looks like its target.
+Cytokine :: A signal protein between immune cells.
+DiGeorge syndrome :: No thymus and few T cells.
+ELISA :: An immunoassay with an enzyme that makes a color.
+Epitope :: The exact spot on an antigen where an antibody binds.
+Equivalence zone :: Antigen and antibody in the right balance, so that clumps form.
+Fab fragment :: The arm of the antibody that binds the antigen.
+Fc fragment :: The stem of the antibody that talks to cells and complement.
+Fluorescent antibody test :: An antibody with a glowing dye shows its target under the microscope.
+Haptens :: Molecules that are too small to start a response alone.
+Heterophile antibody [HET-er-oh-fyl] :: An antibody that reacts with cells of other animals. The mono test looks for it.
+HLA :: Tissue markers that must match for a transplant.
+Hook effect :: So much antigen that a sandwich assay reads falsely low.
+Humoral immunity :: Defense by antibodies.
+Hypersensitivity :: An immune reaction that does harm.
+IgA :: The antibody of tears, saliva and milk.
+IgD :: An antibody on the surface of B cells.
+IgE :: The antibody of allergy and worms.
+IgG :: The most common antibody. It crosses the placenta.
+IgM :: The first and largest antibody. Best at clumping.
+Immune complex :: Antigen and antibody stuck together.
+Immunodeficiency :: A part of the immune system is missing or weak.
+Immunofluorescence :: Finding a target with glowing antibodies.
+Innate immunity :: Defense that you are born with: skin, neutrophils, complement.
+Interferon :: A signal that helps cells resist viruses.
+Interleukin :: A signal from one white cell to another.
+Isotype :: The class of an antibody, such as IgG.
+Light chain :: The short chain of an antibody, kappa or lambda.
+Lysis :: Breaking open.
+Major histocompatibility complex :: The proteins that show antigens to T cells.
+Mast cell :: A tissue cell full of histamine.
+Memory cell :: A long-lived cell that answers faster the second time.
+Monoclonal antibody :: Copies of one antibody from one cell line. Used as reagents and drugs.
+Natural killer cell :: A lymphocyte that kills infected and tumor cells without being taught.
+Nontreponemal test :: RPR or VDRL. It follows the activity of syphilis.
+Opsonization [op-suh-nih-ZAY-shun] :: Coating a germ so that it is easier to eat.
+Passive immunity :: Antibodies from somebody else. Fast but short.
+Polyclonal antibody :: A mix of antibodies against many spots of an antigen.
+Postzone :: Too much antigen, so that no clumps form.
+Precipitation :: Antigen and antibody fall out of a solution.
+Primary response :: The first contact: slow, mostly IgM.
+Prozone :: Too much antibody, so that no clumps form. Dilute and repeat.
+Rheumatoid factor :: An IgM against the body's own IgG.
+RPR :: A flocculation test for syphilis that is read by eye on a card.
+Sandwich immunoassay :: Two antibodies hold the analyte between them. More signal means more analyte.
+Secondary response :: The second contact: fast, strong, mostly IgG.
+Seroconversion :: The moment when an antibody can first be found.
+Severe combined immunodeficiency :: Neither T nor B cells work.
+Systemic lupus erythematosus :: An autoimmune disease of skin, joints, kidney and blood.
+Thymus :: The gland behind the breastbone where T cells mature.
+Titer [TY-ter] :: The highest dilution that still reacts.
+Treponemal test :: A test with the germ of syphilis itself. Positive for life.
+Vaccine :: A harmless form of an antigen that teaches the immune system.
+Western blot :: Proteins are separated on a gel and then tested with antibodies.
+Window period :: The time after infection when tests are still negative.
+
+## Urine and body fluids
+Amorphous crystals [uh-MOR-fus] :: Sand without a shape. Urates are pink, and phosphates white.
+Anuria [an-YOO-ree-uh] :: No urine.
+Ascites [uh-SY-teez] :: Fluid in the belly.
+Bacteriuria :: Bacteria in urine.
+Bilirubinuria :: Bilirubin in urine. Always the conjugated form.
+Birefringence [by-ree-FRIN-jens] :: The way a crystal splits light. Used for gout.
+Broad cast :: A very wide cast from a dying kidney.
+Calcium oxalate :: Envelope-shaped crystals. Common, and typical of antifreeze poisoning.
+Calcium pyrophosphate :: The rhomboid crystal of pseudogout.
+Cast :: A mold of a kidney tubule.
+Cerebrospinal fluid [seh-ree-broh-SPY-nul] :: The clear liquid around the brain and spinal cord.
+Chylous effusion [KY-lus] :: Milky fluid that leaked from a lymph vessel.
+Clue cell :: A skin cell covered with bacteria. Bacterial vaginosis.
+Crystalluria :: Crystals in urine.
+Cystine [SIS-teen] :: Hexagonal crystals. Always abnormal.
+Cystitis :: Infection of the bladder.
+Cytocentrifuge :: A centrifuge that puts a few cells of a fluid on a slide.
+Diazo reaction :: The color reaction for bilirubin.
+Dysmorphic red cell :: A bent red cell in urine that squeezed through the glomerulus.
+Effusion [eh-FYOO-zhun] :: Fluid in a space where little should be.
+Ehrlich reaction :: The color reaction for urobilinogen.
+Error of indicators :: How the protein pad works: protein changes the color of a dye.
+Exudate [EKS-yoo-dayt] :: Fluid from inflammation. Rich in protein and LD.
+Fatty cast :: A cast with fat drops. Nephrotic syndrome.
+Fern test :: Amniotic fluid dries in the shape of a fern.
+Galactosemia :: A newborn cannot use milk sugar.
+Glomerulonephritis [gloh-mer-yoo-loh-neh-FRY-tis] :: Inflammation of the kidney's filters.
+Glomerulus :: The filter at the start of each kidney unit.
+Glucosuria :: Glucose in urine.
+Granular cast :: A cast full of grains.
+Hematuria [hee-muh-TOOR-ee-uh] :: Red cells in urine.
+Hemoglobinuria :: Free hemoglobin in urine.
+Hyaline cast [HY-uh-lin] :: A clear cast. A few are normal.
+Hyaluronic acid :: What makes joint fluid thick and stringy.
+Isosthenuria [eye-sos-thuh-NOOR-ee-uh] :: Specific gravity stuck at 1.010. The kidney cannot concentrate.
+Ketonuria :: Ketones in urine.
+Leukocyte esterase :: An enzyme of white cells. A pad on the strip.
+Lumbar puncture :: Taking spinal fluid from the lower back.
+Maltese cross :: A bright cross of a fat drop in polarized light. Also the shape of *Babesia*.
+Meningitis :: Inflammation of the covers of the brain.
+Monosodium urate :: The needle crystal of gout.
+Myoglobinuria :: Muscle protein in urine.
+Nephron :: One working unit of the kidney.
+Nitrite :: Made by many bacteria from nitrate. A pad on the strip.
+Oligoclonal bands :: Extra IgG bands in spinal fluid. Multiple sclerosis.
+Oliguria [ol-ih-GYOOR-ee-uh] :: Very little urine.
+Orthostatic proteinuria :: Protein in urine only while standing. Harmless.
+Oval fat body :: A tubular cell full of fat.
+Pericardial fluid :: Fluid around the heart.
+Peritoneal fluid :: Fluid in the belly.
+Phenylketonuria [fee-nil-kee-toh-NOOR-ee-uh] :: A baby cannot break down phenylalanine. Part of newborn screening.
+Pleural fluid [PLOOR-ul] :: Fluid around the lungs.
+Polyuria :: Too much urine.
+Proteinuria :: Protein in urine.
+Pyelonephritis [py-eh-loh-neh-FRY-tis] :: Infection of the kidney itself.
+Pyuria [py-YOOR-ee-uh] :: White cells in urine.
+Renal threshold :: The blood level above which a substance spills into urine. For glucose, 160 to 180.
+Renal tubular cell :: A round cell from the tubules. It shows real kidney damage.
+Specific gravity :: How heavy urine is compared with water.
+Squamous cell :: A flat skin cell. Many of them mean a poor sample.
+Sulfosalicylic acid test :: A test that makes any protein cloudy.
+Synovial fluid [sih-NOH-vee-ul] :: The fluid in a joint.
+Tamm-Horsfall protein :: The base of all casts. Also called uromodulin.
+Transitional cell :: A cell from the lining of the bladder.
+Transudate [TRAN-syoo-dayt] :: Fluid pushed out by pressure. Poor in protein.
+Triple phosphate :: Coffin-lid crystals of alkaline urine.
+Urinalysis :: Look, strip and microscope.
+Urobilinogen [yoor-oh-by-LIN-oh-jen] :: Made from bilirubin by gut bacteria. High in hemolysis.
+Urochrome :: The yellow pigment of urine.
+Waxy cast :: A stiff cast with sharp edges. Kidney failure.
+
+## Microbiology
+Acid-fast :: Keeps the red dye even in acid. Mycobacteria do.
+Aerobe [AIR-ohb] :: A germ that needs oxygen.
+Alpha hemolysis :: A green zone on blood agar.
+Anaerobe [AN-uh-rohb] :: A germ that cannot live in oxygen.
+Antibiogram :: A table of which drugs work on which germs in one hospital.
+Bacillus [buh-SIL-us] :: A rod-shaped bacterium.
+Bacitracin test :: A disk that tells group A strep from others.
+Bacteremia :: Bacteria in blood.
+Beta hemolysis :: A clear zone on blood agar.
+Beta-lactamase :: An enzyme that breaks penicillin.
+Bile esculin test :: Enterococci and group D strep turn it black.
+Bile solubility test :: Pneumococci dissolve in bile salts.
+Biofilm :: Germs in a slimy layer on plastic or tissue.
+Breakpoint :: The MIC or zone that separates sensitive from resistant.
+Broth microdilution :: Growing a germ in small wells with more and more drug.
+CAMP test :: An arrow of hemolysis next to *S. aureus*. Group B strep.
+Capnophile [KAP-noh-fyl] :: A germ that likes extra carbon dioxide.
+Capsule :: A slimy coat that protects a germ.
+Carbapenemase :: An enzyme that breaks carbapenems, the drugs of last resort.
+Catalase [KAT-uh-lays] :: An enzyme that makes bubbles in hydrogen peroxide.
+Cefoxitin screen :: The disk test for MRSA.
+Coagulase [koh-AG-yoo-lays] :: An enzyme of *S. aureus* that clots plasma.
+Coccus [KOK-us] :: A round bacterium.
+Colony count :: The number of germs in a milliliter of urine.
+Colony-forming unit :: One germ or clump that grows into one colony.
+Commensal :: A germ that lives on us and does no harm.
+Contaminant :: A germ that got into the sample from outside.
+Decolorizer :: The alcohol of the Gram stain.
+Differential medium :: A medium on which germs look different.
+Disk diffusion :: Paper disks with drugs on agar. You measure the clear zones.
+D-zone test :: Finds resistance to clindamycin that erythromycin switches on.
+Endotoxin :: A poison in the wall of gram-negative germs.
+Enriched medium :: A medium with extra food for difficult germs.
+Enterobacterales [en-ter-oh-bak-ter-AY-leez] :: The large family of gut rods. All are oxidase negative.
+ESBL :: An enzyme that breaks most cephalosporins. Clavulanate stops it.
+Etest :: A strip with a scale that shows the MIC.
+Exotoxin :: A poison that a germ sends out.
+Facultative anaerobe :: A germ that grows with or without oxygen.
+Fastidious [fas-TID-ee-us] :: Hard to grow. It needs special food.
+Flagella [fluh-JEL-uh] :: Whips that move a bacterium.
+Gamma hemolysis :: No change on blood agar.
+Genus :: The first part of a germ's name.
+Gram stain :: The stain that splits bacteria into purple and pink.
+Gram-negative :: Pink. A thin wall and an outer membrane.
+Gram-positive :: Purple. A thick wall.
+Hippurate test :: Positive in group B strep and *Campylobacter jejuni*.
+IMViC :: Four tests for gut rods: indole, methyl red, Voges-Proskauer, citrate.
+Incubator :: A warm cabinet for cultures.
+Indole test [IN-dohl] :: Red ring if a germ splits tryptophan. *E. coli* does.
+Inoculum [ih-NOK-yoo-lum] :: The amount of germs that you put on a medium.
+Isolate :: A pure culture of one germ.
+Lactose fermenter :: A germ that makes acid from lactose. Pink on MacConkey.
+Lancefield group :: The letter of a streptococcus, from a sugar on its wall.
+McFarland standard :: A cloudy tube to compare a suspension with. 0.5 is used for drug tests.
+mecA :: The gene that makes a staph resistant to all usual beta-lactams.
+Methyl red test :: Red if a germ makes much acid from glucose.
+MIC :: The lowest drug level that stops visible growth.
+Microaerophile [my-kroh-AIR-oh-fyl] :: A germ that wants a little oxygen.
+Mordant :: Iodine in the Gram stain. It fixes the violet dye.
+Motility :: Moving by itself.
+MRSA :: *Staphylococcus aureus* that is resistant to methicillin and its relatives.
+Mueller-Hinton agar :: The medium for drug tests.
+Normal flora :: The germs that live on healthy people.
+Novobiocin test :: A disk that tells *S. saprophyticus* from *S. epidermidis*.
+Nucleic acid amplification test :: A test that copies DNA or RNA until it can be seen.
+Obligate anaerobe :: A germ that dies in oxygen.
+Opportunist :: A germ that harms only weak patients.
+Optochin test :: A disk that tells pneumococci from the viridans group.
+Oxidase test [OK-sih-days] :: Purple if a germ has cytochrome oxidase. *Pseudomonas* and *Neisseria* do.
+Pathogen :: A germ that causes disease.
+PCR :: Polymerase chain reaction. Copies a piece of DNA millions of times.
+Peptidoglycan :: The mesh of the bacterial wall.
+Pure culture :: Only one kind of germ on the plate.
+PYR test :: A fast color test. Group A strep and enterococci are positive.
+Resistant :: The drug will probably not work.
+Satellitism :: Small colonies grow only next to a staph streak. *Haemophilus*.
+Selective medium :: A medium that lets only some germs grow.
+Sepsis :: A deadly overreaction of the body to an infection.
+Species :: The second part of a germ's name.
+Spirochete [SPY-roh-keet] :: A thin, spiral bacterium, such as *Treponema*.
+Spore :: A sleeping form of a germ that survives heat and drying.
+Susceptible :: The drug should work at the usual dose.
+Swarming :: Growth in waves across the plate. *Proteus*.
+Transport medium :: Keeps germs alive on the way without letting them grow.
+TSI agar :: A tube that shows sugar use, gas and hydrogen sulfide.
+Urease [YOOR-ee-ays] :: An enzyme that splits urea. Turns the medium pink.
+V factor :: NAD. Some *Haemophilus* need it.
+Voges-Proskauer test [FOH-gus PROS-kow-er] :: Red if a germ makes acetoin from glucose.
+VRE :: Enterococci that vancomycin does not stop.
+X factor :: Hemin. Some *Haemophilus* need it.
+Zone of inhibition :: The clear ring around a drug disk.
+
+## Fungi, parasites and viruses
+Aspergillus [as-per-JIL-us] :: A mold with septa and branches at 45 degrees.
+Blastomyces :: A fungus with a broad-based bud at 37 °C.
+Budding :: How yeasts multiply.
+Calcofluor white :: A dye that makes fungi glow.
+Candida albicans [KAN-dih-duh AL-bih-kanz] :: The most common yeast in people. Germ tube positive.
+Cestode [SES-tohd] :: A tapeworm.
+Coccidioides [kok-sid-ee-OY-deez] :: A desert fungus. Dangerous in the laboratory.
+Cryptococcus [krip-toh-KOK-us] :: A yeast with a thick capsule. Meningitis in AIDS.
+Cyst :: The resting form of a protozoan. It survives outside.
+Cytomegalovirus :: A herpes virus that is dangerous for newborns and transplant patients.
+Dermatophyte [der-MAT-oh-fyt] :: A fungus of skin, hair and nails.
+Dimorphic fungus [dy-MOR-fik] :: A mold in the cold and a yeast at body heat.
+Epstein-Barr virus :: The cause of infectious mononucleosis.
+Gametocyte [guh-MEE-toh-syt] :: The malaria form that the mosquito takes up. A banana in *P. falciparum*.
+Germ tube :: A short sprout from a yeast after 3 hours in serum.
+Histoplasma :: A small yeast inside macrophages. From bat and bird droppings.
+Hookworm :: A gut worm that drinks blood and causes iron deficiency.
+Hyphae [HY-fee] :: The threads of a mold.
+Larva :: A young worm.
+Microfilaria :: The young form of some worms in blood.
+Mold :: A fungus that grows in threads.
+Mycelium [my-SEE-lee-um] :: A mass of mold threads.
+Mycology :: The study of fungi.
+Nematode :: A roundworm.
+Ova and parasite exam :: Looking for eggs, cysts and worms in stool.
+Parasitemia :: The percent of red cells with malaria.
+Protozoa :: Parasites of a single cell.
+Pseudohyphae [soo-doh-HY-fee] :: Chains of long yeast buds.
+Reservoir :: The animal or place where a germ lives.
+Ring form :: The youngest malaria form in a red cell.
+Schizont [SKIZ-ont] :: A malaria form that is about to burst into many.
+Schüffner dots [SHIF-ner] :: Fine pink dots in cells with *P. vivax* or *P. ovale*.
+Scolex :: The head of a tapeworm.
+Septate :: With walls across the threads.
+Spherule :: A round sac full of spores in tissue. *Coccidioides*.
+Tape test :: Clear tape on the skin around the anus finds pinworm eggs.
+Thick smear :: A drop of blood without fixing. Finds few malaria parasites.
+Thin smear :: A normal blood smear. Names the malaria species.
+Trematode :: A fluke, a flat worm.
+Trichrome stain :: The stain for protozoa in stool.
+Trophozoite [trof-oh-ZOH-yt] :: The active, feeding form of a protozoan.
+Vector :: An animal, such as a mosquito, that carries a germ to people.
+Viral load :: The number of virus copies in blood.
+Yeast :: A fungus of single cells.
+
+## Word parts
+a-, an- :: Without. Anemia: without (enough) blood.
+aniso- :: Unequal. Anisocytosis: cells of unequal size.
+auto- :: Self. Autoantibody: against oneself.
+bili- :: Bile. Bilirubin: the pigment of bile.
+-blast :: A young cell. Myeloblast: a young marrow cell.
+chol- :: Bile. Cholestasis: bile stands still.
+-cide :: Killing. Bactericidal: it kills bacteria.
+cyto-, -cyte :: Cell. Leukocyte: a white cell.
+dys- :: Bad or difficult. Dysplasia: bad shape.
+-emia :: In the blood. Bacteremia: bacteria in blood.
+erythro- :: Red. Erythrocyte: a red cell.
+extra- :: Outside. Extravascular: outside the vessels.
+glyco-, gluco- :: Sugar. Glycolysis: breaking sugar.
+hemo-, hemato- :: Blood. Hemostasis: blood stands still.
+hepato- :: Liver. Hepatitis: inflamed liver.
+hyper- :: Too much. Hyperglycemia: too much sugar in blood.
+hypo- :: Too little. Hypokalemia: too little potassium in blood.
+intra- :: Inside. Intravascular: inside the vessels.
+iso- :: Equal. Isotonic: equal salt.
+-itis :: Inflammation. Nephritis: inflamed kidney.
+leuko- :: White. Leukopenia: too few white cells.
+-lysis, -lytic :: Breaking. Hemolysis: breaking of blood cells.
+macro- :: Large. Macrocyte: a large red cell.
+mega-, megalo- :: Very large. Megakaryocyte: a cell with a giant nucleus.
+micro- :: Small. Microcyte: a small red cell.
+morpho- :: Shape. Morphology: the study of shape.
+myco- :: Fungus. Mycology: the study of fungi.
+myelo- :: Marrow. Myeloma: a tumor of the marrow.
+nephro- :: Kidney. Nephrotic: of the kidney.
+-oma :: Tumor or lump. Lymphoma: a tumor of lymph cells.
+-osis :: Condition, often too many. Leukocytosis: too many white cells.
+pan- :: All. Pancytopenia: all cells are few.
+-penia :: Too few. Neutropenia: too few neutrophils.
+-philia :: Liking, or too many. Eosinophilia: too many eosinophils.
+phlebo- :: Vein. Phlebotomy: cutting a vein.
+-poiesis :: Making. Hematopoiesis: making blood.
+poikilo- :: Varied. Poikilocytosis: cells of varied shape.
+poly- :: Many. Polycythemia: many cells in blood.
+pro- :: Before. Promyelocyte: before the myelocyte.
+pyo- :: Pus. Pyuria: pus in urine.
+reno- :: Kidney. Renal: of the kidney.
+sidero- :: Iron. Sideroblast: a young cell with iron.
+sphero- :: Ball. Spherocyte: a cell like a ball.
+-stasis :: Standing still. Hemostasis: the bleeding stops.
+thrombo- :: Clot. Thrombocyte: a clotting cell, or platelet.
+-tomy :: Cutting. Phlebotomy: cutting into a vein.
+-uria :: In the urine. Proteinuria: protein in urine.
+xantho- :: Yellow. Xanthochromia: yellow color.
+
+## Abbreviations
+A/G :: Albumin to globulin ratio.
+AABB :: Association for the Advancement of Blood and Biotherapies.
+ABG :: Arterial blood gas.
+ACTH :: Adrenocorticotropic hormone.
+ADH :: Antidiuretic hormone.
+AFB :: Acid-fast bacilli.
+AFP :: Alpha-fetoprotein.
+AHG :: Antihuman globulin.
+AIHA :: Autoimmune hemolytic anemia.
+ALL :: Acute lymphoblastic leukemia.
+AML :: Acute myeloid leukemia.
+ANA :: Antinuclear antibody.
+ANC :: Absolute neutrophil count.
+ANCA :: Antineutrophil cytoplasmic antibody.
+APL :: Acute promyelocytic leukemia.
+ASCP :: American Society for Clinical Pathology.
+AST and ALT :: Aspartate and alanine aminotransferase.
+BAP :: Blood agar plate.
+BMP :: Basic metabolic panel.
+BSC :: Biological safety cabinet.
+BUN :: Blood urea nitrogen.
+CBC :: Complete blood count.
+CEA :: Carcinoembryonic antigen.
+CFU :: Colony-forming unit.
+CHOC :: Chocolate agar.
+CK :: Creatine kinase.
+CLL :: Chronic lymphocytic leukemia.
+CML :: Chronic myeloid leukemia.
+CMP :: Comprehensive metabolic panel.
+CoNS :: Coagulase-negative staphylococci.
+CRP :: C-reactive protein.
+CSF :: Cerebrospinal fluid.
+CV :: Coefficient of variation.
+DAT :: Direct antiglobulin test.
+DIC :: Disseminated intravascular coagulation.
+DKA :: Diabetic ketoacidosis.
+eGFR :: Estimated glomerular filtration rate.
+EMB :: Eosin methylene blue agar.
+EPO :: Erythropoietin.
+ESR :: Erythrocyte sedimentation rate.
+FDP :: Fibrin degradation products.
+FFP :: Fresh frozen plasma.
+FTA-ABS :: Fluorescent treponemal antibody absorption test.
+GN, GP :: Gram-negative, gram-positive.
+GTT :: Glucose tolerance test.
+HAV, HBV, HCV :: Hepatitis A, B and C virus.
+HBsAg :: Hepatitis B surface antigen.
+hCG :: Human chorionic gonadotropin.
+Hct :: Hematocrit.
+HDFN :: Hemolytic disease of the fetus and newborn.
+Hgb :: Hemoglobin.
+HIT :: Heparin-induced thrombocytopenia.
+HIV :: Human immunodeficiency virus.
+HPF :: High power field.
+HUS :: Hemolytic uremic syndrome.
+IAT :: Indirect antiglobulin test.
+IDA :: Iron deficiency anemia.
+IFA :: Indirect fluorescent antibody test.
+ISE :: Ion-selective electrode.
+ITP :: Immune thrombocytopenia.
+KB :: Kirby-Bauer disk diffusion. In the blood bank it also means Kleihauer-Betke.
+LAP :: Leukocyte alkaline phosphatase.
+LD :: Lactate dehydrogenase.
+LIS :: Laboratory information system.
+LPF :: Low power field.
+MAC :: MacConkey agar.
+MDS :: Myelodysplastic syndrome.
+MHA :: Mueller-Hinton agar.
+MLT :: Medical laboratory technician.
+MPO :: Myeloperoxidase.
+NAACLS :: National Accrediting Agency for Clinical Laboratory Sciences.
+NAAT :: Nucleic acid amplification test.
+nRBC :: Nucleated red blood cell.
+O&P :: Ova and parasites.
+OSHA :: Occupational Safety and Health Administration.
+PBS :: Peripheral blood smear.
+PNH :: Paroxysmal nocturnal hemoglobinuria.
+PPE :: Personal protective equipment.
+PSA :: Prostate-specific antigen.
+PT :: Prothrombin time.
+PTH :: Parathyroid hormone.
+QA :: Quality assurance.
+QC :: Quality control.
+QNS :: Quantity not sufficient.
+RBC :: Red blood cell.
+RF :: Rheumatoid factor.
+RhIG :: Rh immune globulin.
+RT :: Room temperature.
+SDS :: Safety data sheet.
+SLE :: Systemic lupus erythematosus.
+SOP :: Standard operating procedure.
+SPEP :: Serum protein electrophoresis.
+SST :: Serum separator tube.
+STAT :: At once, from the Latin statim.
+TAT :: Turnaround time.
+TDM :: Therapeutic drug monitoring.
+TPO :: Thyroid peroxidase.
+TTP :: Thrombotic thrombocytopenic purpura.
+UA :: Urinalysis.
+UTI :: Urinary tract infection.
+VDRL :: Venereal Disease Research Laboratory test.
+WBC :: White blood cell.

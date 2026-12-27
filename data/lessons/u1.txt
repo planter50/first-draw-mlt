@@ -1,0 +1,281 @@
+# draw | Tubes and collection
+> Most lab errors happen before the sample reaches the analyzer. This lesson stops them.
+## The right patient first
+Ask the patient to **state** the full name and date of birth, and compare both with the wristband and the order. Label the tubes **at the bedside**, after the draw, before you leave.
+!! For a blood bank sample, a wrong label can kill. If the label does not match, **reject the sample and draw again**. Never correct it in the lab.
+## The order of draw
+Additives can carry over from one tube to the next, so the order matters.
+| Order | Cap | Additive | Used for |
+| **1** | Blood culture bottles | Broth, SPS | Culture. First, to stay sterile |
+| **2** | Light blue | Sodium citrate 3.2% | PT, aPTT, D-dimer |
+| **3** | Red or gold | Clot activator, with or without gel | Serum chemistry, serology |
+| **4** | Green | Heparin | Plasma chemistry, ammonia, STAT tests |
+| **5** | Lavender or pink | EDTA | CBC, HbA1c. Pink: blood bank |
+| **6** | Gray | Sodium fluoride and potassium oxalate | Glucose, lactate, alcohol |
+[widget:draworder]
+! The light blue tube must be **filled to the line**. The ratio is **9 parts blood to 1 part citrate**. Too little blood means too much citrate, and the clotting times look falsely long.
+## What each additive does
+| Additive | How it works | Watch out |
+| **EDTA** | Binds calcium | Best for cell shape. Raises potassium and lowers calcium and ALP |
+| **Citrate** | Binds calcium, and can be reversed | Never for calcium |
+| **Heparin** | Boosts antithrombin | Lithium heparin cannot be used for a lithium level |
+| **Fluoride** | Stops glycolysis | Slows many enzyme tests |
+[widget:tubepick]
+## Sample problems
+| Problem | What it does |
+| **Hemolysis** | Raises potassium, LD, AST, iron, magnesium and phosphorus |
+| **Lipemia** | Cloudy serum disturbs light-based tests. Falsely raises hemoglobin and MCHC |
+| **Icterus** | Yellow serum disturbs some color reactions |
+| **Drawn above an IV** | Diluted. IV fluid values go up, and the rest goes down |
+| **Tourniquet too long** (over 1 minute) | Concentrates proteins and cells. Fist pumping raises potassium |
+| **Unspun for hours** | Glucose falls 5 to 7% an hour, and potassium rises |
+| **EDTA carried into the chemistry tube** | Potassium very high, calcium very low |
+[sort] What would you do with this sample?
+Reject and redraw: Light blue tube half full | Clotted CBC tube | Blood bank tube with no name
+Accept: Lavender tube full and mixed | Gold tube clotted and spun
+: A clot in an EDTA tube traps platelets, and all counts are wrong.
+## Special handling
+- **On ice:** ammonia, lactate, ACTH, and blood gases that will wait.
+- **Away from light:** bilirubin, vitamins A and B6, porphyrins.
+- **Kept warm (37 °C):** cold agglutinins, cryoglobulins.
+- **Timed:** drug levels, cortisol (highest in the morning), glucose tolerance.
+~ Potassium 8.9 and calcium 5.1 in a patient who feels well? Think of EDTA contamination before you think of an emergency. Ask for a new sample.
+?q A CBC and a PT are ordered. Which tubes do you draw, and in what order?
+= Light blue, then lavender
+* Lavender, then light blue
+* Gray, then light blue
+* Green, then red
+: Citrate comes before EDTA, so that EDTA cannot disturb the clotting test.
+
+# qc | Quality control
+> Before you trust a patient's result, prove that the method works today.
+## Mean, SD and CV
+A **control** is a sample with a known range. Run it often enough, and the results form a bell curve.
+| Range | Holds |
+| **Mean ± 1 SD** | About 68% of results |
+| **Mean ± 2 SD** | About 95% |
+| **Mean ± 3 SD** | About 99.7% |
+**CV** = SD ÷ mean × 100. It lets you compare the precision of two methods, even with different units.
+- **Accuracy:** close to the true value.
+- **Precision:** the same result again and again.
+!! About 1 control in 20 falls outside 2 SD by chance alone. One value outside 2 SD is a **warning**, not yet a rejection.
+## The Levey-Jennings chart
+Each control result is a dot on a chart with lines at the mean and at ±1, 2 and 3 SD.
+[widget:levey]
+| Pattern | Looks like | Typical cause |
+| **Shift** | Six or more values suddenly on one side of the mean | New reagent lot, new calibration, new lamp |
+| **Trend** | Values move steadily up or down | Aging lamp, reagent going bad, dirty tubing |
+| **Random error** | One dot far out | Bubble, bad pipetting, a clot |
+## Westgard rules
+| Rule | Means | Kind of error |
+| **1-2s** | One control outside 2 SD | Warning. Look at the other rules |
+| **1-3s** | One control outside 3 SD | Random. Reject |
+| **2-2s** | Two in a row outside the same 2 SD line | Systematic. Reject |
+| **R-4s** | Two controls in one run differ by more than 4 SD | Random. Reject |
+| **4-1s** | Four in a row outside the same 1 SD line | Systematic. Reject |
+| **10-x** | Ten in a row on the same side of the mean | Systematic. Reject |
+! **R** and **1-3s** point to **random** error. The rules with several values on **one side** (2-2s, 4-1s, 10-x) point to **systematic** error.
+[widget:westgard]
+[order] A control is out. What now?
+Stop. Do not report patient results
+Look for a simple cause: expired, empty, bubble, wrong level
+Repeat with a fresh control
+Change the reagent or recalibrate
+Repeat the controls and check them
+Run the patients again since the last good control
+: Write down every step. Never repeat a control until it happens to pass.
+## Other checks
+- **Calibration** sets the instrument to known values. **Controls** check it.
+- **Proficiency testing:** samples from outside, treated **exactly like patient samples**. Never send them to another lab, and never discuss results before the deadline.
+- **Delta check:** compares a patient's result with the last one. A big jump may mean a mixed-up sample.
+- **Critical value:** call it at once, have it **read back**, and write down who, when and what.
+~ Trust the chart more than your hope. "It was fine yesterday" is not quality control.
+?q Both levels of a control have been above +2 SD in the same run. Which rule is broken, and what does it suggest?
+= 2-2s, a systematic error
+* R-4s, a random error
+* 1-3s, a random error
+* 10-x, a normal result
+: Two values beyond 2 SD on the same side. Think of calibration or a reagent.
+
+# math | Lab math
+> A few formulas cover almost every calculation on the exam. There is a calculator on the screen.
+## Dilutions
+A **1:5 dilution** is 1 part sample in 5 parts **total**: 1 + 4. The **dilution factor** is 5.
+- Result × dilution factor = true value.
+- Serial dilutions multiply: 1:10 and then 1:10 is 1:100.
+- C1 × V1 = C2 × V2
+[widget:dilute]
+!! "1 to 4" can be read as 1:5. On the exam, **1:5** means 5 parts in total.
+## Concentration
+| Unit | Means |
+| **% (w/v)** | Grams in 100 mL. 0.9% saline is 0.9 g in 100 mL |
+| **Molarity (M)** | Moles in 1 liter. Grams ÷ molecular weight ÷ liters |
+| **Normality (N)** | Molarity × valence. 1 M H2SO4 is 2 N |
+| **mg/dL to mmol/L** | mg/dL × 10 ÷ molecular weight |
+| **mEq/L** | mmol/L × valence |
+[widget:solution]
+## Beer's law
+Absorbance rises in a straight line with concentration: **A = abc**. From a standard you get
+**Unknown = (absorbance of unknown ÷ absorbance of standard) × concentration of standard**
+**A = 2 - log(%T)**. Full light (100% T) is absorbance 0. 10% T is absorbance 1.
+[widget:beer]
+## Formulas to know by heart
+| Name | Formula |
+| **LDL** (Friedewald) | Total cholesterol - HDL - (triglycerides ÷ 5). Not above 400 mg/dL triglycerides |
+| **Anion gap** | Na - (Cl + HCO3) |
+| **Osmolality** | 2 × Na + glucose ÷ 18 + BUN ÷ 2.8 |
+| **Creatinine clearance** | (U × V ÷ P) × (1.73 ÷ body surface). V in mL per minute |
+| **Indirect bilirubin** | Total - direct |
+| **Transferrin saturation** | Iron ÷ TIBC × 100 |
+| **MCV** | Hct × 10 ÷ RBC |
+| **MCH** | Hgb × 10 ÷ RBC |
+| **MCHC** | Hgb × 100 ÷ Hct |
+| **Corrected WBC** | WBC × 100 ÷ (100 + nRBC per 100 WBC) |
+| **Absolute count** | WBC × percent |
+! A 24-hour urine has **1,440 minutes**. 1,440 mL in a day is 1 mL a minute.
+## Temperature, spin and rounding
+- °C = (°F - 32) × 5 ÷ 9. Body temperature 98.6 °F is 37 °C.
+- **RCF** (g force) = 0.00001118 × radius in cm × rpm². It depends on the **radius**, so the same rpm gives different forces in different centrifuges.
+~ After each calculation, ask whether it makes sense. A hemoglobin of 140 g/dL means that a decimal point has moved.
+?q A glucose reads above the limit. You dilute the serum 1:4, and it reads 210 mg/dL. What do you report?
+= 840 mg/dL
+* 630 mg/dL
+* 1,050 mg/dL
+* 210 mg/dL
+: 210 × 4 = 840. The dilution factor is the total number of parts.
+
+# stats | Good tests, true results
+> A test can be wrong in two ways. These numbers tell you how often.
+## Four boxes
+| | Sick | Healthy |
+| **Test positive** | True positive (TP) | False positive (FP) |
+| **Test negative** | False negative (FN) | True negative (TN) |
+| Number | Formula | Question |
+| **Sensitivity** | TP ÷ (TP + FN) | How many of the **sick** does it find? |
+| **Specificity** | TN ÷ (TN + FP) | How many of the **healthy** does it clear? |
+| **Positive predictive value** | TP ÷ (TP + FP) | The test is positive. How likely is disease? |
+| **Negative predictive value** | TN ÷ (TN + FN) | The test is negative. How likely is health? |
+[widget:predictive]
+! Use a **sensitive** test to **screen**, and a **specific** test to **confirm**. SnNout: a **S**e**n**sitive test that is **N**egative rules **out**. SpPin: a **Sp**ecific test that is **P**ositive rules **in**.
+## Rare diseases fool you
+Predictive values depend on **prevalence**. In a rare disease even a good test gives many false positives, because there are so many healthy people.
+## Checking a new method
+| Study | Shows |
+| **Precision** | Run one sample many times. SD and CV |
+| **Accuracy** | Compare with the old method or a reference |
+| **Linearity** | The range in which results rise in a straight line |
+| **Recovery** | Add a known amount, and see if you find it |
+| **Interference** | Add bilirubin, fat or hemoglobin, and see what changes |
+| **Reference range** | About 120 healthy people. The middle **95%** |
+Because the range holds 95% of healthy people, **1 healthy person in 20** falls outside it.
+## Mean, median, mode
+**Mean** is the average. **Median** is the middle value. **Mode** is the one that comes most often. In a perfect bell curve, all three are the same.
+[sort] Which number does it change most?
+Sensitivity: The test misses early cases
+Specificity: The test reacts with another antibody
+Precision: Results jump up and down on the same sample
+Accuracy: Every result is 5% too high
+: False negatives hurt sensitivity, and false positives hurt specificity.
+## Before, during, after
+| Phase | Examples of errors |
+| **Preanalytical** | Wrong patient, wrong tube, hemolysis, late delivery. **Most errors are here** |
+| **Analytical** | Control out, bubble, wrong reagent |
+| **Postanalytical** | Typing error, late call, wrong units |
+~ A result that does not fit the patient deserves a second look at the tube before a second look at the machine.
+?q A screening test finds 95 of 100 sick people and gives a false alarm in 10 of 100 healthy people. What is its specificity?
+= 90%
+* 95%
+* 10%
+* 5%
+: 90 of the 100 healthy people tested negative. Sensitivity is 95%.
+
+# instr | Instruments
+> Every analyzer uses one of a handful of ideas. Know the idea, and you know the machine.
+## Light
+| Method | Measures | Used for |
+| **Spectrophotometry** | Light that is **absorbed** | Most chemistry |
+| **Reflectance** | Light that bounces off a dry slide or strip | Dry chemistry, urine strips |
+| **Fluorometry** | Light **given off** at a longer wavelength | Hormones, drugs. Very sensitive |
+| **Chemiluminescence** | Light from a chemical reaction. **No lamp** | Immunoassays |
+| **Nephelometry** | Light **scattered** by particles, at an angle | IgG, complement |
+| **Turbidimetry** | Light **blocked** by particles, straight ahead | Proteins, clotting |
+[order] Follow the light in a spectrophotometer
+Light source
+Monochromator picks one wavelength
+Cuvette with the sample
+Detector (photomultiplier or diode)
+Readout
+: Tungsten lamp for visible light, and deuterium for ultraviolet. The entrance slit limits stray light.
+! In a **fluorometer** the detector sits at **90 degrees** to the lamp, so that it sees only the light from the sample.
+## Electricity
+| Method | Measures | Used for |
+| **Ion-selective electrode** (potentiometry) | Voltage | Na, K, Cl, pH, pCO2 |
+| **Amperometry** | Current | pO2, glucose |
+| **Coulometry** | Charge until the endpoint | Chloride in sweat |
+| **Osmometry** | Drop of the freezing point | Osmolality |
+The **pCO2** electrode is a pH electrode behind a membrane. The **pO2** electrode (Clark) measures current. The **potassium** electrode uses **valinomycin**.
+!! Lipemia or very high protein gives a falsely low sodium with an **indirect** ISE, because it dilutes the sample first. A **direct** ISE gives the true value.
+[widget:instrpick]
+## Separation
+- **Electrophoresis:** proteins move in an electric field. At pH 8.6 they are negative and run to the **anode** (+). **Albumin** runs fastest.
+- **Chromatography:** separates by how strongly things stick. HPLC measures HbA1c, and gas chromatography measures alcohols.
+- **Mass spectrometry:** sorts by mass and charge. With gas chromatography, it **confirms** drugs. **MALDI-TOF** names bacteria.
+## Cells
+- **Impedance** (Coulter): each cell blocks the current for a moment. The number of pulses is the **count**, and the size of the pulse is the **volume**.
+- **Flow cytometry:** forward scatter shows **size**, side scatter shows **granules**, and colored antibodies show **CD markers**.
+~ Balance the centrifuge, wait until it has stopped, and keep the lid closed. It is the most dangerous everyday machine in the room.
+?q Which method has no light source?
+= Chemiluminescence
+* Fluorometry
+* Nephelometry
+* Spectrophotometry
+: The light comes from the reaction itself.
+
+# safety | Safety and rules
+> Treat every sample as if it were infectious, and you never have to guess.
+## Standard precautions
+Gloves, gown and eye protection for all blood and body fluids. Wash your hands after you take the gloves off. No eating, drinking, lip balm or phones at the bench.
+| Risk after a needlestick | About |
+| **Hepatitis B** (not vaccinated) | Up to 30% |
+| **Hepatitis C** | 0.2 to 2% |
+| **HIV** | 0.3% |
+[order] You stick yourself with a used needle
+Wash with soap and water
+Tell your supervisor
+Go to employee health or the emergency room at once
+Have the source patient tested
+Start treatment if advised, and come back for follow-up tests
+: HIV medicine works best within hours. Vaccination protects against hepatitis B.
+## Cleaning up
+**Bleach 1:10** (made fresh) is the standard for blood spills. Cover with paper, pour, wait 10 minutes, wipe, and throw it into biohazard waste. Sharp things go into a **puncture-proof** box. Never recap.
+## Biosafety
+| Level | For | Example |
+| **BSL-1** | Harmless organisms | *Bacillus subtilis* |
+| **BSL-2** | Most clinical work | *Staphylococcus aureus*, hepatitis B |
+| **BSL-3** | Serious, through the air | *M. tuberculosis*, *Francisella*, *Brucella* cultures |
+| **BSL-4** | Deadly, no treatment | Ebola |
+Work that makes a spray belongs in a **biosafety cabinet**. Suspected bioterror agents go to a reference lab, and you do not try to identify them by automated systems.
+[widget:safepick]
+## Fire and chemicals
+| Class | Burns | |
+| **A** | Paper, wood | Ash |
+| **B** | Liquids | Barrel |
+| **C** | Electrical | Current |
+**RACE:** rescue, alarm, contain, extinguish. **PASS:** pull, aim, squeeze, sweep.
+The **NFPA diamond**: blue is health, red is fire, yellow is instability, white is special. 0 is harmless, and **4** is the worst. The **safety data sheet (SDS)** tells you all the rest.
+!! Always add **acid to water**, never water to acid. Splash in the eye: rinse for **15 minutes**.
+## The rules
+| Name | Does |
+| **CLIA** | US law for all labs that test people. Waived, moderate and high complexity |
+| **OSHA** | Safety of workers |
+| **CAP, Joint Commission, COLA** | Accredit labs |
+| **FDA** | Blood banks, reagents, devices |
+| **HIPAA** | Privacy |
+Under CLIA, proficiency testing comes **three times a year** for regulated tests. Competency is checked **twice in the first year**, and then **once a year**.
+~ Shipping a sample? Leakproof tube, leakproof second container with absorbent, strong outer box. Three layers.
+?q A small paper fire starts in a wastebasket. Nobody is hurt. What comes next after making sure that everyone is safe?
+= Sound the alarm
+* Look for the SDS
+* Open the windows
+* Finish the run
+: RACE: rescue, **alarm**, contain, extinguish.

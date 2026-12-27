@@ -1,0 +1,400 @@
+@mspec
+
+mi2 A sputum shows 30 squamous cells and 4 white cells per low power field. What do you do?
+= Reject it and ask for a deep cough sample
+- Culture it and report everything that grows
+- Culture it and add a comment
+- Run a Gram stain only
+: Many squamous cells mean saliva, not sputum. Culturing it would grow mouth flora and send everyone down the wrong road.
+
+mi2 How much blood does an adult blood culture set need, and how many sets are taken?
+= 20 mL or more in each set, and two or three sets
+- 5 mL in each set, and one set from the best vein
+- 10 mL in each set, and one set from an IV line
+- 60 mL in each set, and one set once a day
+: Volume is the single most important factor in finding an organism. Collect before antibiotics where possible.
+
+mi2 One of four blood culture bottles grows coagulase-negative staphylococci. What does this usually mean?
+= Contamination from the skin
+- A true bloodstream infection
+- An infected heart valve
+- A laboratory error
+: If all the bottles grow the same organism, or the patient has a line or a prosthetic valve, take it seriously.
+
+mi2 How is a wound best sampled for anaerobic culture?
+= With tissue or fluid, kept away from air
+- With a dry swab, kept in a paper envelope
+- With a swab rolled over the skin around it
+- With a swab in saline, kept in the cold
+: Anaerobes die in air, and a surface swab mostly grows what lives on the skin.
+
+mi2 A stool for ova and parasites arrives from a patient admitted six days ago. What do you do?
+= Reject it, by the three-day rule
+- Run it as asked, three times
+- Run it for *Giardia* alone
+- Run a virus culture instead
+: After three days in hospital, diarrhea is far more likely to be *C. difficile* or a drug than a parasite.
+
+mi1 What are the steps of the Gram stain, in order?
++ Crystal violet, the primary stain
++ Iodine, the mordant
++ Alcohol or acetone, the decolorizer
++ Safranin, the counterstain
+: The decolorizing step is where nearly all errors happen.
+
+mi2 Gram-positive organisms appear pink on a stain from a three-day-old plate. What happened?
+= Old cells lost the violet dye
+- The iodine was left on too long
+- The violet was left on too long
+- The slide was not rinsed at all
+: Old cells lose the integrity of their wall and stain unreliably, so always stain from a fresh culture.
+
+mi2 Which organisms does the Gram stain not show?
+= *Mycoplasma* and *Chlamydia*
+- *Staphylococcus* and *Streptococcus*
+- *E. coli* and *Klebsiella*
+- *Clostridium* and *Bacteroides*
+: They have no ordinary cell wall, too much lipid, or are too thin to see. Each needs its own stain or method.
+
+@gpc
+
+mi2 A gram-positive coccus in clusters is catalase positive and coagulase positive, with golden beta-hemolytic colonies. What is it?
+= *Staphylococcus aureus*
+- *Staphylococcus epidermidis*
+- *Streptococcus pyogenes*
+- *Enterococcus faecalis*
+: Cefoxitin is then tested to look for MRSA, because it detects the mecA gene better than oxacillin.
+
+mi2 A catalase-positive, coagulase-negative coccus from a urine culture in a young woman is novobiocin resistant. What is it?
+= *Staphylococcus saprophyticus*
+- *Staphylococcus epidermidis*
+- *Staphylococcus aureus*
+- *Micrococcus*
+: *S. epidermidis* is novobiocin sensitive and usually comes from catheters and implants.
+
+mi2 A beta-hemolytic streptococcus is bacitracin sensitive and PYR positive. Which group is it?
+= Group A, *Streptococcus pyogenes*
+- Group B, *Streptococcus agalactiae*
+- Group D
+- The viridans group
+: *Enterococcus* is also PYR positive, so bacitracin and the salt tests are needed to tell them apart.
+
+mi2 A beta-hemolytic streptococcus is CAMP positive and hydrolyzes hippurate, found on a vaginal screen at 36 weeks. Which organism, and why does it matter?
+= Group B, *Streptococcus agalactiae*, because it can cause newborn sepsis
+- Group A, *Streptococcus pyogenes*, because it causes rheumatic fever
+- *Enterococcus*, because it is resistant
+- *Listeria*, because it grows in the cold
+: A positive screen means antibiotics during labor.
+
+mi2 An alpha-hemolytic streptococcus is optochin sensitive and bile soluble, with lancet-shaped pairs on the stain. What is it?
+= *Streptococcus pneumoniae*
+- A viridans streptococcus
+- *Enterococcus*
+- Group B streptococcus
+: Its colonies often dip in the middle, because the organism breaks itself down.
+
+mi2 A gram-positive coccus is PYR positive, grows in 6.5% sodium chloride and blackens bile esculin. What is it?
+= *Enterococcus*
+- Group A streptococcus
+- *Streptococcus bovis*
+- *Staphylococcus aureus*
+: Group D streptococci also grow on bile esculin but not in 6.5% salt.
+
+mi2 Sort each gram-positive coccus by the test that identifies it.
+[Catalase positive] *Staphylococcus aureus*|*Staphylococcus epidermidis*|*Micrococcus*
+[Catalase negative and beta hemolytic] *Streptococcus pyogenes*|*Streptococcus agalactiae*
+[Catalase negative and alpha hemolytic] *Streptococcus pneumoniae*|The viridans group
+[Grows in 6.5% salt] *Enterococcus faecalis*|*Enterococcus faecium*
+: Catalase first, then hemolysis, then one more test. The order never changes.
+
+@gpr
+
+mi2 Large gram-positive boxcar rods in chains are not motile and not hemolytic, from a skin ulcer on a farm worker. What do you do?
+= Close the plate and call a reference lab
+- Go on with tests on the open bench
+- Report *Bacillus cereus* today
+- Throw it away as a contaminant
+: *Bacillus anthracis* is a select agent. *B. cereus* is motile and beta hemolytic, which is how the two are separated.
+
+mi2 Small gram-positive rods show tumbling motility at room temperature, grown from the spinal fluid of a newborn. What is it?
+= *Listeria monocytogenes*
+- *Corynebacterium*
+- *Bacillus cereus*
+- Group B streptococcus
+: It grows in the cold, which is why it survives in refrigerated food. It is also beta hemolytic and CAMP positive.
+
+mi2 Club-shaped gram-positive rods lie in Chinese letter arrangements, with black colonies on Tinsdale medium. What is it?
+= *Corynebacterium diphtheriae*
+- *Listeria monocytogenes*
+- *Nocardia*
+- *Actinomyces*
+: The disease is caused by a toxin, so toxin testing matters as much as the culture.
+
+mi2 Branching filaments are modified acid-fast positive, from a lung abscess in a transplant patient. What is it?
+= *Nocardia*
+- *Actinomyces*
+- *Mycobacterium tuberculosis*
+- *Aspergillus*
+: *Actinomyces* also branches but is anaerobic and not acid-fast, and gives sulfur granules.
+
+mi2 Which anaerobe causes a double zone of hemolysis with gas in the tissues of a wound?
+= *Clostridium perfringens*
+- *Clostridium tetani*
+- *Bacteroides fragilis*
+- *Clostridioides difficile*
+: The inner zone comes from one toxin and the outer from another.
+
+mi2 Watery diarrhea follows a week of antibiotics, and a toxin is found in the stool. What is the organism, and which stools should be tested?
+= *Clostridioides difficile*, and only loose stools
+- *Clostridium perfringens*, and any stool
+- *Salmonella*, and only loose stools
+- *Campylobacter*, and any stool
+: Testing a formed stool finds carriers, not disease. The test must never be used to prove a cure.
+
+@gnr
+
+mi2 Which single test takes the whole Enterobacterales family off the list?
+= A positive oxidase
+- A positive catalase
+- Lactose fermentation
+- Motility
+: Every member of the family is oxidase negative, so oxidase is the first question asked of any gram-negative rod.
+
+mi2 A lactose-positive gram-negative rod is indole positive and makes a green metallic sheen on EMB, from a urine culture. What is it?
+= *Escherichia coli*
+- *Klebsiella pneumoniae*
+- *Enterobacter*
+- *Proteus mirabilis*
+: It is the commonest cause of urinary infection, and the commonest gram-negative cause of sepsis.
+
+mi2 A lactose-positive rod makes sticky mucoid colonies and is not motile, from a sputum. What is it?
+= *Klebsiella pneumoniae*
+- *Escherichia coli*
+- *Serratia*
+- *Pseudomonas*
+: The capsule makes the colony string out when it is touched with a loop.
+
+mi2 A rod swarms across the whole plate, is urease positive and makes hydrogen sulfide. What is it, and what does it do to urine?
+= *Proteus mirabilis*, which makes it alkaline
+- *Pseudomonas aeruginosa*, which makes it green
+- *Klebsiella pneumoniae*, which makes it sticky
+- *Escherichia coli*, which makes it more acid
+: Splitting urea makes ammonia, which is why triple phosphate crystals turn up in the sediment.
+
+mi3 A TSI tube reads alkaline over acid with no gas and no hydrogen sulfide, from a stool culture. Which organism fits?
+= *Shigella*
+- *Salmonella*
+- *Escherichia coli*
+- *Pseudomonas*
+: Glucose only, no gas, no H2S, and not motile. *Salmonella* is motile and makes H2S, which blackens the butt.
+
+mi2 Which organism is oxidase positive, makes a green pigment, smells of grapes and grows at 42 °C?
+= *Pseudomonas aeruginosa*
+- *Acinetobacter*
+- *Stenotrophomonas*
+- *Burkholderia cepacia*
+: It is a common problem in burns, cystic fibrosis and ventilated patients, and it is naturally resistant to many drugs.
+
+mi2 Curved gram-negative rods look like gull wings and grow at 42 °C in a low-oxygen atmosphere, after a meal of undercooked chicken. What is it?
+= *Campylobacter jejuni*
+- *Vibrio cholerae*
+- *Helicobacter pylori*
+- *Salmonella*
+: It is the commonest cause of bacterial diarrhea in many countries, and a small number of cases are followed by Guillain-Barré syndrome.
+
+mi3 A child has bloody diarrhea and failing kidneys, and the stool grows a sorbitol-negative *E. coli*. What is it, and what should not be given?
+= *E. coli* O157:H7, and antibiotics should not be given
+- *Shigella*, and antibiotics are essential
+- *Salmonella*, and antibiotics are essential
+- *Campylobacter*, and antibiotics should be given
+: Antibiotics can make the Shiga toxin release worse and raise the risk of hemolytic uremic syndrome.
+
+@fast
+
+mi2 An organism grows only on chocolate agar, or on blood agar beside a streak of *Staphylococcus*. What is it, and what does it need?
+= *Haemophilus influenzae*, which needs X and V factors
+- *Neisseria meningitidis*, which needs carbon dioxide
+- *Legionella*, which needs cysteine
+- *Bordetella*, which needs charcoal
+: The staph streak releases V factor from the red cells, which is why colonies cluster beside it. This is called satellitism.
+
+mi2 An oxidase-positive gram-negative diplococcus uses glucose and maltose, grown from the spinal fluid of a college student. What is it?
+= *Neisseria meningitidis*
+- *Neisseria gonorrhoeae*
+- *Moraxella catarrhalis*
+- *Haemophilus influenzae*
+: Gonorrhoeae uses glucose only. MeninGitis: Glucose and Maltose.
+
+mi2 Gram-negative diplococci are seen inside neutrophils in a genital sample. What should be reported, and what is the usual test today?
+= *N. gonorrhoeae*, and a nucleic acid test is usual
+- *N. meningitidis*, and a blood culture is usual
+- *M. catarrhalis*, and no other test is needed
+- Normal flora, and no other test is needed
+: In a man with urethral discharge the stain alone is good enough to treat on.
+
+mi2 Which organism needs BCYE agar with cysteine and iron, and has a urine antigen test?
+= *Legionella pneumophila*
+- *Mycoplasma pneumoniae*
+- *Chlamydia pneumoniae*
+- *Bordetella pertussis*
+: It lives in water systems, cooling towers and shower heads.
+
+mi2 Which organism has no cell wall, makes fried-egg colonies and produces cold agglutinins?
+= *Mycoplasma pneumoniae*
+- *Legionella*
+- *Chlamydia trachomatis*
+- *Ureaplasma*
+: Beta-lactams cannot work on it, because there is no wall for them to attack.
+
+@ast
+
+mi2 What is the turbidity standard used for disk diffusion, and how many organisms is that?
+= 0.5 McFarland, about 1.5 × 10⁸ per mL
+- 1.0 McFarland, about 3 × 10⁸ per mL
+- 0.5 McFarland, about 1.5 × 10⁶ per mL
+- 2.0 McFarland, about 6 × 10⁸ per mL
+: A heavier suspension makes zones smaller, so the organism looks falsely resistant. This is the commonest error at the bench.
+
+mi2 A Mueller-Hinton plate is poured too thick. What happens to the zones?
+= They become smaller
+- They become larger
+- They stay the same
+- They disappear
+: Four millimeters is the standard depth. Too thin and the zones grow.
+
+mi2 The erythromycin zone is flattened on the side facing the clindamycin disk. What is this, and what is reported?
+= A positive D-zone test: clindamycin is reported as resistant
+- A negative D-zone test: clindamycin is reported as sensitive
+- Contamination: repeat the plate
+- A normal finding
+: The resistance is inducible, so it only appears when erythromycin is nearby. Treating with clindamycin would fail.
+
+mi2 Cefoxitin is resistant on a *Staphylococcus aureus*, but penicillin reads sensitive. What do you report?
+= Penicillin as resistant
+- Penicillin as sensitive
+- Penicillin as intermediate
+- Penicillin as not tested
+: Cefoxitin resistance means MRSA, and the reporting rules override the individual zone.
+
+mi2 What is the MIC?
+= The lowest concentration of a drug that stops visible growth
+- The highest concentration the patient can tolerate
+- The concentration in the blood after one dose
+- The zone diameter in millimeters
+: Breakpoints from CLSI turn an MIC into sensitive, intermediate or resistant, and they already take the dose and the site into account.
+
+mi2 Which gene makes MRSA resistant, and what does it make?
+= mecA, which makes an altered penicillin binding protein
+- vanA, which changes the cell wall target
+- blaZ, which makes a beta-lactamase
+- ermC, which changes the ribosome
+: The altered protein still builds the wall but binds beta-lactams poorly.
+
+@mycf
+
+mi2 Why is a sputum treated with NALC-NaOH before it is cultured for mycobacteria?
+= To thin mucus and kill the other bacteria
+- To color the organisms before the stain
+- To feed the organisms so that they grow
+- To remove antibiotics from the sample
+: Mycobacteria survive the alkali because of their waxy wall, and they grow far too slowly to outrun anything else.
+
+mi2 Which stain is used to screen many slides quickly for acid-fast bacilli, and what is done with a positive one?
+= Auramine, then Ziehl-Neelsen
+- Ziehl-Neelsen, then auramine
+- Gram stain, then India ink
+- Giemsa stain, then KOH
+: The fluorescent stain can be read at low power, which is much faster for a large load of slides.
+
+mi2 Which mycobacterium is niacin positive and nitrate positive, with rough buff slow-growing colonies?
+= *Mycobacterium tuberculosis*
+- *Mycobacterium avium* complex
+- *Mycobacterium kansasii*
+- *Mycobacterium gordonae*
+: Molecular tests now give the answer in hours rather than weeks.
+
+mi2 A germ tube test is positive after three hours in serum at 37 °C. Which yeast is it?
+= *Candida albicans*
+- *Cryptococcus neoformans*
+- *Candida glabrata*
+- *Saccharomyces*
+: Read it at three hours, because other species can make pseudohyphae if left longer.
+
+mi2 An India ink preparation of spinal fluid shows a wide clear halo around a yeast, and the urease is positive. What is it?
+= *Cryptococcus neoformans*
+- *Candida albicans*
+- *Histoplasma*
+- *Blastomyces*
+: The halo is the capsule pushing the ink away. An antigen test is more sensitive than the ink.
+
+mi2 Wide ribbon-like hyphae with no septa branch at right angles, from the sinus of a patient with diabetic ketoacidosis. What is it, and how urgent is it?
+= *Rhizopus* or a relative: surgery today
+- *Aspergillus*: tablets for some months
+- *Candida*: a mouthwash is enough
+- A dermatophyte: a cream is enough
+: *Aspergillus* has septate hyphae branching at 45 degrees, and a very different outlook.
+
+@para
+
+mi2 A blood smear shows many rings in one red cell and banana-shaped gametocytes. Which parasite, and what must be reported?
+= *P. falciparum*, and the percentage of infected cells
+- *P. vivax*, and the number of dots in each cell
+- *P. malariae*, and the number of bands in each field
+- *Babesia*, and the number of crosses in each field
+: It is the species that kills, and the percentage guides treatment.
+
+mi2 A blood smear shows enlarged red cells with Schüffner dots. Which species, and what must be treated as well?
+= *P. vivax* or *ovale*, and the stage in the liver
+- *P. falciparum*, and the stage in the brain
+- *P. malariae*, and the stage in the kidney
+- *Babesia*, and the stage in the spleen
+: Hypnozoites hide in the liver and cause relapses months later.
+
+mi2 A Maltese cross of four organisms with no pigment is seen after a tick bite in New England. What is it?
+= *Babesia*
+- *Plasmodium falciparum*
+- *Trypanosoma*
+- *Leishmania*
+: Malaria makes pigment and *Babesia* does not, which helps when the ring forms look alike.
+
+mi2 Which stain is used for malaria, and which smear is used to find and to name the parasite?
+= Giemsa: thick smear to find it, thin to name it
+- Giemsa: thin smear to find it, thick to name it
+- Trichrome: thick smear to find it, thin to name it
+- Acid-fast: thin smear to find it, thick to name it
+: The thick smear concentrates the parasites, and the thin one keeps the cell intact so species can be read.
+
+mi2 A pear-shaped organism with two nuclei like eyes moves like a falling leaf, after drinking from a mountain stream. What is it?
+= *Giardia lamblia*
+- *Entamoeba histolytica*
+- *Trichomonas vaginalis*
+- *Cryptosporidium*
+: Stool antigen tests are often used now. Three stools on different days are collected when the microscope is used.
+
+mi2 An ameba is seen with red cells inside it. Which species is it, and why does that matter?
+= *Entamoeba histolytica*, because it invades tissue
+- *Entamoeba coli*, because it spreads in hospitals
+- *Endolimax nana*, because it takes up vitamin B12
+- *Iodamoeba bütschlii*, because it blocks the gut
+: Ingested red cells are the one feature that separates the invasive species from the commensals.
+
+mi2 Small round organisms stain red with a modified acid-fast stain in a patient with AIDS and watery diarrhea. What is it?
+= *Cryptosporidium*
+- *Giardia*
+- *Entamoeba histolytica*
+- *Strongyloides stercoralis*
+: It also spreads through drinking water and resists chlorine.
+
+mi2 Which parasite is found with a tape test taken in the morning, in a child who itches at night?
+= *Enterobius vermicularis*, the pinworm
+- *Ascaris*
+- *Trichuris*
+- Hookworm
+: The eggs are D-shaped with one flat side, laid on the skin around the anus rather than passed in the stool.
+
+mi2 Sort each parasite by how it is best found.
+[A stool for ova and parasites] *Entamoeba histolytica*|*Ascaris*|Hookworm
+[A tape test] *Enterobius vermicularis*
+[A blood smear with Giemsa] *Plasmodium*|*Babesia*|*Trypanosoma*
+[A modified acid-fast stain] *Cryptosporidium*|*Cyclospora*
+: Choosing the wrong test is the commonest reason a parasite is missed.

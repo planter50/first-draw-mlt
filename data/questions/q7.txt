@@ -1,0 +1,342 @@
+@hdfn
+
+bb2 Which cause of hemolytic disease of the newborn can affect a first baby?
+= Anti-A,B from a type O mother
+- Anti-D from a D negative mother
+- Anti-K from a K negative mother
+- Anti-c from an R1R1 mother
+: Group O people make an IgG anti-A,B without ever having been exposed to blood, and IgG crosses the placenta.
+
+bb2 Why does anti-K cause anemia with less hemolysis than you would expect?
+= It also stops young red cells in the marrow
+- It is too large to pass through the placenta
+- It is always IgM and works only in the cold
+- It is neutralized by the fluid around the baby
+: The Kell antigen appears very early on red cell precursors, so the antibody hits them before they mature.
+
+bb2 When is RhIG given in a normal pregnancy?
+= At 28 weeks and within 72 hours of birth
+- At 12 weeks and within 72 hours of birth
+- At 28 weeks and at 6 weeks after birth
+- Only once, on the day before the birth
+: It is also given after amniocentesis, a miscarriage, an ectopic pregnancy or abdominal trauma.
+
+bb3 A rosette screen is positive after a delivery. What does that mean, and what comes next?
+= A large bleed is possible: measure it with Kleihauer-Betke
+- The mother has made anti-D: no RhIG is needed any more
+- The baby is D negative: no RhIG is needed at all
+- The test always reacts after birth: one vial is enough
+: The rosette screen only says yes or no. The quantitative test says how many vials of RhIG are needed.
+
+bb3 A Kleihauer-Betke test shows 1.5% fetal cells. How many 300 µg vials of RhIG are needed?
+= 4
+- 2
+- 3
+- 8
+: 1.5% × 5,000 mL = 75 mL. 75 ÷ 30 = 2.5, which rounds to 3 because the first decimal is 5 or more, and then one more vial is added for safety.
+
+bb2 Which test is done on the mother to see whether RhIG is even needed?
+= Her ABO, Rh and antibody screen
+- A direct antiglobulin test on her cells
+- A Kleihauer-Betke test alone
+- An eluate
+: If she already has immune anti-D, RhIG will not help. A passive anti-D from an earlier dose must be told apart from a real one.
+
+bb2 Which blood is selected for an exchange transfusion in a baby with anti-D disease?
+= Type O, D negative, that fits the mother's plasma
+- Type O, D positive, that fits the baby's plasma
+- The baby's own type, and D positive like the baby
+- The mother's own type, whatever the baby's is
+: The mother's antibody is what is attacking the cells, so the unit must be compatible with her, not only with the baby.
+
+@comp
+
+bb1 At what temperature are red cells stored, and for how long?
+= 1 to 6 °C, for 42 days
+- 20 to 24 °C, for 5 days
+- -18 °C, for one year
+- 1 to 6 °C, for 5 days
+: Frozen glycerolized cells keep for ten years, and are used for rare units.
+
+bb1 At what temperature are platelets stored, and why do they expire so soon?
+= 20 to 24 °C, and bacteria can grow in them
+- 1 to 6 °C, and the platelets soon clump
+- -18 °C, and they cannot be thawed twice
+- 37 °C, and the platelets use up their fuel
+: Five days, or seven with a bacterial test or a pathogen reduction step.
+
+bb2 Which component holds the most fibrinogen in the smallest volume?
+= Cryoprecipitate
+- Fresh frozen plasma
+- Platelets
+- Whole blood
+: It also holds factor VIII, von Willebrand factor and factor XIII. Once thawed, it must be used within four to six hours.
+
+bb2 How much does one unit of red cells raise the hemoglobin in an average adult?
+= About 1 g/dL
+- About 3 g/dL
+- About 0.2 g/dL
+- About 5 g/dL
+: If the rise is much less, think of bleeding or destruction.
+
+bb2 Which product prevents transfusion-associated graft-versus-host disease, and which prevents CMV?
+= Irradiated for the first, leukoreduced for the second
+- Leukoreduced for the first, irradiated for the second
+- Washed for the first, and irradiated for the second
+- Irradiated for the first, and washed for the second
+: Irradiation stops the donor lymphocytes from dividing. It does not remove the virus.
+
+bb2 Which product is needed for a patient with IgA deficiency who had anaphylaxis during a transfusion?
+= Washed red cells
+- Irradiated red cells
+- Leukoreduced red cells
+- CMV negative red cells
+: Washing removes the donor plasma that holds the IgA.
+
+bb2 Why is leukoreduction used?
+= To prevent fevers, CMV and HLA antibodies
+- To prevent hives and other plasma allergies
+- To prevent graft-versus-host disease
+- To keep the unit fresh for two more weeks
+: It is now standard for most products in many services.
+
+bb1 What is the lowest hemoglobin allowed for a female whole blood donor?
+= 12.5 g/dL
+- 11.0 g/dL
+- 13.0 g/dL
+- 14.0 g/dL
+: It is 13.0 g/dL for men. The weight minimum is 110 lb, or 50 kg.
+
+bb1 How long must a whole blood donor wait before giving again?
+= 56 days
+- 28 days
+- 112 days
+- 7 days
+: A double red cell donation needs 112 days, and plateletpheresis can be as often as every two days, up to 24 times a year.
+
+@rxn
+
+bb2 Ten minutes into a transfusion the patient has a fever, back pain and red urine. What is this, and what do you do first?
+= Acute hemolytic: stop, and keep the vein open
+- Febrile nonhemolytic: slow down, and give a pill
+- Allergic: go on, and give an antihistamine
+- TACO: slow down, and sit the patient up
+: Then do a clerical check, look at the plasma for hemolysis, and run a DAT. An ABO error is the first suspicion.
+
+bb2 A patient's temperature rises 1.5 °C with chills and nothing else during a transfusion. What is the most likely reaction?
+= A febrile nonhemolytic reaction
+- An acute hemolytic reaction
+- An allergic reaction
+- A septic reaction
+: It is caused by cytokines or by antibodies against donor white cells. Leukoreduction makes it less likely.
+
+bb2 Hives and itching appear, with no fever and a stable blood pressure. What is this, and may the transfusion continue?
+= Allergic: it may go on once the hives have settled
+- Anaphylactic: it may go on once the pulse is normal
+- Febrile: it may go on once the fever has gone down
+- TRALI: it may go on once oxygen has been given
+: This is the one reaction that is allowed to restart. Everything else means stop.
+
+bb2 Breathlessness begins four hours in, with a fever and a **low** blood pressure, and the chest film is white on both sides. What is this?
+= TRALI
+- TACO
+- An allergic reaction
+- A septic reaction
+: Donor antibodies against the patient's white cells flood the lung. TACO has a high blood pressure and a raised BNP instead.
+
+bb2 Breathlessness begins with a **high** blood pressure and a raised BNP in an elderly patient given three units quickly. What is this?
+= TACO
+- TRALI
+- Anaphylaxis
+- A delayed hemolytic reaction
+: Too much, too fast. Slow the rate and consider a diuretic.
+
+bb2 A high fever and shock begin during a platelet transfusion. What should be done with the bag?
+= Culture it, together with the patient's blood
+- Throw it away, together with the tubing
+- Put it back into the platelet incubator
+- Spin it, and look at the color of the plasma
+: Platelets are stored at room temperature, so bacterial contamination is the danger that stands out.
+
+bb2 The hemoglobin falls nine days after a transfusion, with a newly positive DAT and a mildly raised bilirubin. What is this?
+= A delayed hemolytic reaction
+- An acute hemolytic reaction
+- Bleeding
+- A febrile reaction
+: Anti-Jk(a) is the classic cause, because it fades and then returns. The antibody screen may now be positive when it was negative before.
+
+bb3 Put the first steps after a suspected transfusion reaction in order.
++ Stop the transfusion
++ Keep the line open with normal saline
++ Check the labels on the unit and the patient
++ Tell the physician and the blood bank
++ Send the unit, the tubing and a new sample to the blood bank
++ Perform a clerical check, a visual check for hemolysis and a direct antiglobulin test
+: The clerical check comes first in the laboratory, because the commonest fatal cause is the wrong unit to the wrong patient.
+
+@imm
+
+im1 Which antibody class crosses the placenta?
+= IgG
+- IgM
+- IgA
+- IgE
+: This is why IgG antibodies cause hemolytic disease of the newborn, and why a newborn's IgM means the baby was infected itself.
+
+im1 Which antibody class is made first and is best at clumping cells?
+= IgM
+- IgG
+- IgA
+- IgD
+: Five units joined together give it ten binding sites, which is why it agglutinates so well at room temperature.
+
+im1 Which antibody class is found in tears, saliva and breast milk?
+= IgA
+- IgG
+- IgM
+- IgE
+: It travels as a dimer with a secretory piece that protects it from enzymes.
+
+im2 Which cell kills a target that has lost its MHC class I, with no prior exposure?
+= The natural killer cell
+- The cytotoxic T cell
+- The B cell
+- The neutrophil
+: Viruses and tumors hide by taking MHC class I off the surface, which is exactly what the natural killer cell looks for.
+
+im2 Where do T cells mature, and where do B cells mature?
+= T cells in the thymus, B cells in the bone marrow
+- Both in the thymus
+- Both in the bone marrow
+- T cells in the spleen, B cells in the thymus
+: The lymph nodes and spleen are where they meet antigen, not where they are made.
+
+im2 Which complement pathway does an antibody bound to its antigen start, and which component does C1 need to bind?
+= The classical one, with one IgM or two IgG
+- The alternative one, with one IgG or IgA
+- The lectin one, with one IgM or two IgG
+- The classical one, with one IgA or one IgE
+: A single IgG is not enough, because C1q must bridge two Fc pieces.
+
+im2 Where do all three complement pathways meet?
+= At C3
+- At C1
+- At C5
+- At the membrane attack complex
+: C3 is the hub, which is why a low C3 is such a useful sign that complement is being used up.
+
+im2 Which complement pieces call in white cells and cause histamine release?
+= C3a and C5a
+- C1q and C4
+- C5b to C9
+- C2a and C4b
+: They are the anaphylatoxins. C5a is also the strongest chemotaxin for neutrophils.
+
+im2 Low C3 and low C4 in a patient with lupus and kidney disease mean what?
+= Immune complexes are using complement up
+- The liver has stopped making complement
+- The sample stood at room temperature
+- Lupus is not active at the moment
+: Complement levels follow disease activity, so they fall in a flare and rise again with treatment.
+
+@sero
+
+im2 A titer is 8 at the start of an illness and 64 three weeks later. What does this show?
+= A recent infection
+- An error of the method
+- An infection years ago
+- A lifelong immunity
+: Both samples must be run in the same batch, because one tube of difference is within the error.
+
+im2 A patient's RPR falls from 1:64 to 1:4 after treatment, and the FTA-ABS stays positive. What does this mean?
+= The treatment has worked
+- The treatment has failed
+- The first test was false
+- He was infected again
+: This is why the RPR is used to follow treatment and the treponemal test is used to confirm the diagnosis.
+
+im2 An RPR is reactive at 1:2 and the treponemal test is negative, in a pregnant woman. What is this?
+= A false positive
+- Early syphilis
+- Late syphilis
+- A cured infection
+: Pregnancy, lupus, old age, and some infections can all do it. The treponemal test settles it.
+
+im3 A test for an antibody is negative, but the patient is clearly infected and the level is very high. What is the cause?
+= Too much antibody: a prozone
+- Too little antibody: a window
+- A cross-reaction with a drug
+- A reagent that is too strong
+: Dilute the sample and repeat. The same thing happens to a very high hCG on a urine pregnancy test.
+
+im2 What does a control line on a lateral flow test prove?
+= That the sample ran along the strip
+- That the patient has the infection
+- That the reagents are in date
+- That the swab reached the right spot
+: With no control line the test is invalid, whatever the test line shows.
+
+im2 What is the main weakness of a rapid antigen test compared with a molecular test?
+= It is less sensitive
+- It is less specific
+- It takes much longer
+- It needs more sample
+: A positive rapid antigen test is usually believed. A negative one in a patient with symptoms often needs a molecular test.
+
+@auto
+
+im2 Which hypersensitivity type is a hemolytic transfusion reaction?
+= Type II
+- Type I
+- Type III
+- Type IV
+: Antibody against an antigen on a cell surface. Type I is IgE and immediate, type III is immune complexes, and type IV is T cells and delayed.
+
+im2 Which hypersensitivity type is the tuberculin skin test, and when is it read?
+= Type IV, read at 48 to 72 hours
+- Type I, read at 20 minutes
+- Type II, read at 24 hours
+- Type III, read at one week
+: It is delayed because T cells and macrophages have to gather, which takes days.
+
+im2 Which antibody is the most specific for lupus and tracks the kidney disease?
+= Anti-dsDNA
+- ANA
+- Anti-CCP
+- Rheumatoid factor
+: ANA is sensitive but not specific, so it is the screen. Anti-Sm is also specific but does not follow activity.
+
+im2 Which antibody is more specific than rheumatoid factor for rheumatoid arthritis?
+= Anti-CCP
+- ANA
+- Anti-dsDNA
+- Anti-mitochondrial
+: Rheumatoid factor appears in many other conditions, including hepatitis C and old age.
+
+im2 Which autoantibody goes with primary biliary cholangitis?
+= Anti-mitochondrial
+- Anti-smooth muscle
+- Anti-TPO
+- c-ANCA
+: Anti-smooth muscle goes with autoimmune hepatitis instead.
+
+im2 Which test is used for celiac disease, and what must be checked alongside it?
+= Tissue transglutaminase IgA, with a total IgA
+- Tissue transglutaminase IgE, with a total IgE
+- Anti-mitochondrial antibody, with a total IgM
+- Antinuclear antibody, with a total IgG
+: IgA deficiency is common in celiac disease, and it would make the usual test falsely negative.
+
+im2 A nucleolar ANA pattern points to which group of diseases?
+= Scleroderma
+- Lupus
+- Rheumatoid arthritis
+- Hashimoto thyroiditis
+: A rim or peripheral pattern points to double stranded DNA and lupus, and a centromere pattern to limited scleroderma.
+
+im2 Sort each finding into the kind of immune reaction it belongs to.
+[Type I, IgE] Hay fever|Anaphylaxis|Asthma from allergy
+[Type II, antibody against a cell] A hemolytic transfusion reaction|Hemolytic disease of the newborn|Autoimmune hemolysis
+[Type III, immune complexes] Serum sickness|Lupus kidney disease
+[Type IV, T cells] The tuberculin skin test|Poison ivy rash|Graft rejection
+: ACID is the mnemonic: anaphylactic, cytotoxic, immune complex, delayed.

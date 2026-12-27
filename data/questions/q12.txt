@@ -1,0 +1,432 @@
+@imm
+
+im1 Which part of an antibody binds the antigen?
+= The Fab part
+- The Fc part
+- The hinge
+- The J chain
+: The Fc part talks to cells and complement.
+
+im1 Which kind of immunity does a vaccine give?
+= Active, artificial
+- Passive, natural
+- Passive, artificial
+- Innate
+: The body makes its own antibodies. RhIG and antitoxins are passive and artificial, and a mother's IgG is passive and natural.
+
+im3 A second contact with the same antigen gives which response, compared with the first?
+= Faster and stronger, mostly IgG
+- Slower and weaker, mostly IgM
+- Faster but weaker, mostly IgM
+- The same, mostly IgA
+: Memory cells are the reason. The first response takes about a week and starts with IgM.
+
+im3 A boy has had repeated bacterial infections since he was six months old. He has no B cells and almost no IgG, IgA or IgM. What is this?
+= X-linked agammaglobulinemia
+- DiGeorge syndrome
+- Chronic granulomatous disease
+- Selective IgA deficiency
+: He was protected at first by his mother's IgG. DiGeorge is a lack of T cells, and chronic granulomatous disease is a fault of neutrophils.
+
+@sero
+
+im1 What is a titer?
+= The highest dilution that still reacts
+- The lowest dilution that still reacts
+- The first tube that does not react
+- The amount of antigen in the tube
+: If the last positive tube is 1:64, the titer is 64.
+
+im1 Which test confirms a reactive RPR?
+= A treponemal test
+- A second RPR
+- A blood culture
+- A Gram stain
+: FTA-ABS or TP-PA. Many labs now work the other way round and start with an automated treponemal test.
+
+im3 In a competitive immunoassay, a strong signal means what?
+= Little analyte in the sample
+- Much analyte in the sample
+- No reagent in the well
+- A hook effect
+: Analyte from the patient pushes the labeled analyte away. In a sandwich assay, more signal means more analyte.
+
+im3 A syphilis screen is done in the reverse order: the treponemal immunoassay is reactive, and the RPR is not. What is next?
+= A second, different treponemal test
+- A report of a biological false positive
+- The same RPR in one year
+- Treatment without more testing
+: If the second treponemal test is also reactive, it is an old, treated or very early or late infection. If not, the first result was probably false.
+
+@auto
+
+im1 What does ANA stand for?
+= Antinuclear antibody
+- Antineutrophil antibody
+- Antibody to native albumin
+- Acute nonspecific antigen
+: It is the screening test for lupus. Up to one healthy person in five has a low titer.
+
+im1 Which type of allergy is caused by IgE?
+= Type I
+- Type II
+- Type III
+- Type IV
+: Mast cells release histamine within minutes.
+
+im3 An ANA is positive at 1:640 with a centromere pattern. The patient has cold, white fingers and tight skin on the hands. What fits best?
+= Limited scleroderma
+- Drug-induced lupus
+- Sjögren syndrome
+- Rheumatoid arthritis
+: Drug-induced lupus gives a homogeneous pattern with antihistone, and Sjögren a speckled one with SS-A and SS-B.
+
+@infser
+
+im1 Which antibody class shows a recent infection?
+= IgM
+- IgG
+- IgA
+- IgE
+: It comes first and is usually gone after some months.
+
+im1 How is hepatitis A spread?
+= By food and water
+- By blood transfusion
+- By mosquito bites
+- By coughing
+: Hepatitis E travels the same way. B, C and D travel by blood and body fluids.
+
+im3 A fourth-generation HIV screen is reactive twice. The HIV-1/HIV-2 differentiation test is negative. What is next?
+= An HIV-1 RNA test
+- A Western blot
+- A new screen in two years
+- A report of "HIV positive"
+: The screen also finds p24 antigen, which comes before antibodies. A positive RNA with a negative antibody test means a very early infection.
+
+im3 A person has these results. What do you conclude?
+` HBsAg          negative
+` Anti-HBc, total  positive
+` Anti-HBs       positive
+` Anti-HAV IgM   negative
+` Anti-HCV       positive
+` HCV RNA        not detected
+= Past hepatitis B and past hepatitis C
+- Acute hepatitis B and past hepatitis C
+- Vaccine for hepatitis B, active hepatitis C
+- Chronic hepatitis B, active hepatitis C
+: Core antibody shows a real infection with B. With no RNA, hepatitis C has cleared or was treated.
+
+@uachem
+
+ua1 What is the normal color of urine?
+= Yellow
+- Red
+- Green
+- White
+: The pigment is urochrome. The more concentrated, the darker.
+
+ua1 Which test on the strip points to diabetes?
+= Glucose
+- Nitrite
+- Blood
+- Leukocyte esterase
+: Glucose appears once the blood level goes above about 160 to 180 mg/dL.
+
+ua1 Within how long should a urine without preservative be tested at room temperature?
+= 2 hours
+- 6 hours
+- 12 hours
+- 24 hours
+: Otherwise put it into the refrigerator.
+
+ua3 A urine is left on the bench overnight. Which change do you expect?
+= pH up, glucose down, nitrite up
+- pH down, glucose up, nitrite down
+- pH down, glucose down, nitrite up
+- pH up, glucose up, nitrite down
+: Bacteria split urea, eat glucose and make nitrite. Cells and casts also fall apart, and bilirubin fades in the light.
+
+ua3 A newborn's urine is negative for glucose on the strip and positive with a copper reduction tablet. What does this suggest?
+= Another reducing sugar, such as galactose
+- A strip that was read a minute too late
+- A high level of glucose in the urine
+- Ketones from a long time without milk
+: The strip uses glucose oxidase, which reacts with glucose alone. Galactosemia needs treatment at once.
+
+@uamic
+
+ua1 What is the only place where a cast can form?
+= The kidney tubule
+- The bladder
+- The ureter
+- The urethra
+: That is why casts always point to the kidney.
+
+ua1 Which protein forms the base of every cast?
+= Uromodulin
+- Albumin
+- Hemoglobin
+- Bence Jones protein
+: The tubules make it all the time. It sets into a gel when urine is slow, acid or concentrated.
+
+ua1 Which crystal looks like an envelope?
+= Calcium oxalate
+- Triple phosphate
+- Uric acid
+- Cystine
+: Triple phosphate looks like a coffin lid, and cystine is a hexagon.
+
+ua3 The sediment has round, smooth cells that could be red cells or yeast. What do you do?
+= Add dilute acetic acid and look again
+- Report them as red cells and move on
+- Spin the sample a second time at high speed
+- Put the slide in the refrigerator for an hour
+: Acid breaks red cells and leaves yeast. Yeast also has buds, and the blood pad on the strip will help you.
+
+ua3 Which picture fits nephrotic syndrome best?
+= Protein 4+, fatty casts, oval fat bodies
+- Protein 1+, red cell casts, much blood
+- Protein negative, many bacteria, white cells
+- Protein 1+, white cell casts, nitrite positive
+: The others fit glomerulonephritis, cystitis and pyelonephritis. Fat shows a Maltese cross under polarized light.
+
+@fluid
+
+ua1 What does normal spinal fluid look like?
+= Clear and colorless
+- Clear and yellow
+- Cloudy and white
+- Pink and thin
+: Cloudy fluid means many cells, protein or bacteria.
+
+ua1 Where is spinal fluid collected in an adult?
+= Between the lower lumbar vertebrae
+- Between the upper neck vertebrae
+- From the side of the chest
+- From the hip joint
+: The needle goes in at L3-L4 or L4-L5, below the end of the spinal cord.
+
+ua3 Which protein proves that a clear fluid from the nose is spinal fluid?
+= Beta-2 transferrin
+- C-reactive protein
+- Haptoglobin
+- Lysozyme
+: It is found in spinal fluid and hardly anywhere else.
+
+ua3 200 cells are counted in all 9 large squares of a hemocytometer with undiluted spinal fluid. How many cells are there per µL?
+= 222
+- 200
+- 1,800
+- 2,220
+: 200 × 1 ÷ (9 × 0.1) = 222.
+
+@mspec
+
+mi1 Which color do gram-negative organisms have after a Gram stain?
+= Pink to red
+- Purple
+- Green
+- Yellow
+: The thin wall loses the crystal violet, and safranin colors it.
+
+mi1 Which agar grows only gram-negative rods and shows lactose use?
+= MacConkey agar
+- Blood agar
+- Chocolate agar
+- Sabouraud agar
+: Bile salts and crystal violet hold back gram positives. Lactose users turn pink.
+
+mi1 At which temperature are most routine cultures grown?
+= 35 °C
+- 25 °C
+- 42 °C
+- 4 °C
+: 35 to 37 °C is body temperature. Fungi like 30 °C, and *Campylobacter* 42 °C.
+
+mi3 A clean catch urine is plated with a 0.001 mL loop and grows 85 colonies of one gram-negative rod. How is it reported?
+= 85,000 CFU/mL
+- 8,500 CFU/mL
+- 850 CFU/mL
+- 850,000 CFU/mL
+: Multiply colonies by 1,000 for a 0.001 mL loop, and by 100 for a 0.01 mL loop.
+
+@gpc
+
+mi1 Which test separates staphylococci from streptococci?
+= Catalase
+- Oxidase
+- Coagulase
+- Urease
+: Bubbles mean *Staphylococcus*.
+
+mi1 What does beta hemolysis look like?
+= A clear zone around the colony
+- A green zone around the colony
+- No change around the colony
+- A black zone around the colony
+: Green is alpha, and no change is gamma.
+
+mi3 A blood culture grows gram-positive cocci in clusters, catalase positive. The slide coagulase is negative. What do you do next?
+= Do a tube coagulase, read at 4 and 24 hours
+- Report *Staphylococcus epidermidis* right away
+- Report a contaminated culture right away
+- Do an optochin test on blood agar
+: The slide test finds only bound coagulase, and some *S. aureus* lack it. The tube test finds the free enzyme. Many labs now go straight to MALDI-TOF.
+
+@gpr
+
+mi1 Which organism causes tetanus?
+= *Clostridium tetani*
+- *Clostridium perfringens*
+- *Bacillus cereus*
+- *Listeria monocytogenes*
+: The spore at its end makes the rod look like a tennis racket.
+
+mi1 What do *Bacillus* and *Clostridium* both make?
+= Spores
+- Capsules of sugar
+- Acid-fast walls
+- Green pigment
+: *Bacillus* grows in air, and *Clostridium* does not.
+
+mi3 A gram-positive rod grows on blood agar with a narrow zone of beta hemolysis. It is catalase positive and CAMP positive, and hydrolyzes esculin. Which test proves that it is not group B strep?
+= The catalase test
+- The CAMP test
+- The hemolysis
+- The hippurate test
+: *Listeria* and group B strep share CAMP, hippurate and hemolysis. Strep is catalase negative.
+
+@gnr
+
+mi1 What is the most common cause of a urinary tract infection?
+= *Escherichia coli*
+- *Staphylococcus aureus*
+- *Pseudomonas aeruginosa*
+- *Candida albicans*
+: It causes about three out of four.
+
+mi1 What color does *E. coli* have on MacConkey agar?
+= Pink
+- Colorless
+- Black
+- Green
+: It uses lactose, and the acid turns the indicator pink.
+
+mi3 A lactose-negative rod from stool gives these results. What is it?
+` Oxidase          negative
+` TSI              K/A, H2S positive, gas
+` Urease           negative
+` Motility         positive
+` Lysine decarboxylase  positive
+= *Salmonella*
+- *Proteus*
+- *Shigella*
+- *Citrobacter*
+: *Proteus* is urease positive, *Shigella* makes no H2S and does not move, and *Citrobacter* is lysine negative.
+
+mi3 Which IMViC pattern belongs to *Klebsiella pneumoniae*?
+= - - + +
+- + + - -
+- + - - +
+- - + - +
+: Indole, methyl red, Voges-Proskauer, citrate. *E. coli* is the mirror image: + + - -.
+
+@fast
+
+mi1 Which sexually transmitted bacterium is a gram-negative diplococcus?
+= *Neisseria gonorrhoeae*
+- *Treponema pallidum*
+- *Chlamydia trachomatis*
+- *Haemophilus ducreyi*
+: It looks like two coffee beans, often inside neutrophils.
+
+mi3 A small gram-negative rod grows around discs with both X and V factor, but not around X or V alone. What is it?
+= *Haemophilus influenzae*
+- *Haemophilus parainfluenzae*
+- *Haemophilus ducreyi*
+- *Bordetella pertussis*
+: *H. parainfluenzae* needs V only, and *H. ducreyi* needs X only.
+
+mi3 A dog bit a man yesterday. The wound grows a small gram-negative rod that is oxidase positive, grows on blood agar, but not on MacConkey, and is sensitive to penicillin. What is it?
+= *Pasteurella multocida*
+- *Pseudomonas aeruginosa*
+- *Eikenella corrodens*
+- *Francisella tularensis*
+: *Eikenella* smells of bleach and comes from human bites.
+
+@ast
+
+mi1 What does "R" mean on a susceptibility report?
+= The drug is not likely to work
+- The drug is the right choice
+- The drug should be repeated
+- The drug was not tested
+: S means that it should work at the usual dose.
+
+mi1 Which agar is used for disk diffusion?
+= Mueller-Hinton
+- MacConkey
+- Chocolate
+- Sabouraud
+: Blood is added for streptococci.
+
+mi3 The quality control strain *E. coli* ATCC 25922 has zones that are too large for all drugs. What is a likely reason?
+= The inoculum was too light
+- The inoculum was too heavy
+- The disks had lost their strength
+- The agar was poured too deep
+: The three others make zones smaller.
+
+mi3 *Klebsiella pneumoniae* is resistant to ceftriaxone and ceftazidime. The zones grow by 7 mm when clavulanate is added. What is this?
+= An ESBL
+- A carbapenemase
+- An AmpC enzyme
+- MRSA
+: Clavulanate blocks ESBLs. A growth of 5 mm or more is a positive test. AmpC is not blocked by it.
+
+@mycf
+
+mi1 Which stain is used for *Mycobacterium tuberculosis*?
+= An acid-fast stain
+- An India ink stain
+- A Wright stain
+- A spore stain
+: Its waxy wall holds the red dye even when acid and alcohol are poured over it.
+
+mi1 Which yeast makes thrush and most vaginal yeast infections?
+= *Candida albicans*
+- *Cryptococcus neoformans*
+- *Aspergillus fumigatus*
+- *Histoplasma capsulatum*
+: A positive germ tube is the quick test.
+
+mi3 A mold from a lung sample grows slowly at 25 °C. At 37 °C it is a large yeast with a single bud on a broad base. What is it?
+= *Blastomyces dermatitidis*
+- *Histoplasma capsulatum*
+- *Coccidioides immitis*
+- *Cryptococcus neoformans*
+: Broad-based bud: Blasto. *Histoplasma* is tiny and lives in macrophages, and *Coccidioides* makes spherules in tissue.
+
+@para
+
+mi1 Which insect carries malaria?
+= The mosquito
+- The tick
+- The flea
+- The sand fly
+: Only the female *Anopheles*. Ticks carry *Babesia*, and sand flies carry *Leishmania*.
+
+mi1 Which stool stain is used for permanent slides of protozoa?
+= Trichrome
+- Gram
+- India ink
+- Wright
+: It shows the nuclei well, and nuclei are how you name amebas.
+
+mi3 A patient ate raw freshwater fish and now has a B12 deficiency. The stool has eggs with a lid (operculum) and a small knob at the other end. What is it?
+= *Diphyllobothrium latum*
+- *Taenia saginata*
+- *Hymenolepis nana*
+- *Ascaris lumbricoides*
+: The fish tapeworm takes up the B12. It is now also called *Dibothriocephalus latus*.

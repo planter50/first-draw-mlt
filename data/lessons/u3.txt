@@ -1,0 +1,267 @@
+# wbc | White cells and the diff
+> Five kinds of cells, each with its own job. Learn to tell them apart in a second.
+## The five
+| Cell | Percent | Absolute (×10³/µL) | Job |
+| **Neutrophil** | 50 to 70 | 1.8 to 7.8 | Bacteria |
+| **Lymphocyte** | 20 to 40 | 1.0 to 4.8 | Viruses, antibodies |
+| **Monocyte** | 3 to 10 | 0.1 to 0.8 | Cleans up. Becomes a macrophage |
+| **Eosinophil** | 1 to 4 | 0 to 0.45 | Allergy, parasites |
+| **Basophil** | 0 to 1 | 0 to 0.2 | Histamine |
+Children up to about 4 years have **more lymphocytes** than neutrophils. That is normal.
+[widget:wbcgal]
+## The neutrophil family
+[order] Neutrophil stages, youngest first
+Myeloblast
+Promyelocyte
+Myelocyte
+Metamyelocyte
+Band
+Segmented neutrophil
+: Myeloblast: no granules, nucleoli. Promyelocyte: **primary** (dark) granules. Myelocyte: **secondary** granules appear, and it is the **last that can divide**. Metamyelocyte: kidney-shaped nucleus.
+## Relative and absolute
+**Absolute count = WBC × percent.** The absolute number tells the truth.
+[widget:absolute]
+! WBC 2.0 with 80% lymphocytes looks like "lymphocytosis," but the absolute count is 1.6, which is normal. The real problem is that neutrophils are missing.
+**ANC** = WBC × (segs + bands). Under **1.0** the risk of infection rises, and under **0.5** it is severe.
+## Doing a differential
+Count 100 cells where red cells barely touch, moving in a battlement pattern. Report immature cells and nucleated red cells. Large cells collect at the **feathered edge**.
+[widget:diffdrill]
+## Lymphocytes in more detail
+| Type | Markers | Job |
+| **B cell** | CD19, CD20 | Becomes a plasma cell and makes antibodies |
+| **Helper T** | CD3, **CD4** | Directs. HIV destroys it |
+| **Cytotoxic T** | CD3, **CD8** | Kills infected cells |
+| **NK cell** | CD16, CD56 | Kills without training |
+Normal CD4 to CD8 ratio is about **2 to 1**.
+~ Before you call a cell a blast, look for nucleoli, fine chromatin and a thin blue rim, and ask a colleague.
+?q WBC is 15.0, with 60% segs and 12% bands. What is the absolute neutrophil count?
+= 10.8
+* 9.0
+* 1.8
+* 15.0
+: 15.0 × 0.72 = 10.8.
+
+# wben | Reactive white cells
+> Most strange white cells are not cancer. They are cells at work.
+## Left shift
+More **bands** and younger cells mean that the marrow sends reserves. With **toxic granules**, **Döhle bodies** and **vacuoles**, think of a serious **bacterial infection**.
+| Finding | Looks like | Means |
+| **Toxic granulation** | Dark, coarse granules | Infection, burns, G-CSF |
+| **Döhle bodies** | Pale blue patches at the edge (RNA) | The same |
+| **Vacuoles** | Holes | Sepsis, if the smear is fresh |
+| **Hypersegmented** | 6 or more lobes | B12 or folate deficiency |
+## Leukemoid reaction or CML?
+A **leukemoid reaction** is a very high count (often over 50) from infection.
+| | Leukemoid | CML |
+| **LAP score** | **High** | **Low** |
+| **Basophils** | Few | **Many** |
+| **BCR-ABL1** | No | **Yes** |
+| **Toxic changes** | Yes | No |
+[widget:shiftpick]
+## Who is high, and why?
+| High | Think of |
+| **Neutrophils** | Bacteria, stress, steroids, after a heart attack |
+| **Lymphocytes** | Viruses, whooping cough |
+| **Monocytes** | Tuberculosis, recovery, endocarditis |
+| **Eosinophils** | **N**eoplasm, **A**llergy, **A**ddison, **C**onnective tissue, **P**arasites (NAACP) |
+| **Basophils** | CML and related diseases |
+## Reactive lymphocytes
+In **infectious mononucleosis** (EBV) they are large, with much light blue cytoplasm that **hugs** the red cells. They are mostly **T cells** that fight infected **B cells**. The same cells appear with CMV and hepatitis.
+## Inherited oddities
+| Name | Finding | Problem? |
+| **Pelger-Huët** | Two lobes, "pince-nez" | No. Do not take them for bands |
+| **May-Hegglin** | Döhle-like bodies, **giant platelets**, low count | Some bleeding |
+| **Chédiak-Higashi** | Giant granules | Severe infections |
+| **Alder-Reilly** | Dark granules everywhere | Mucopolysaccharide disease |
+| **Chronic granulomatous disease** | Normal looks, cannot kill. **NBT or DHR test** abnormal | Severe infections |
+[widget:wbcquiz]
+~ Two-lobed neutrophils in a healthy person who has always had them: Pelger-Huët. Two-lobed neutrophils that are new, in an old person with anemia: think of myelodysplasia.
+?q WBC 62 with bands, metamyelocytes, toxic granules and Döhle bodies. The LAP score is 190. What is it?
+= A leukemoid reaction
+* Chronic myeloid leukemia
+* Acute lymphoblastic leukemia
+* Pelger-Huët anomaly
+: The high LAP score and the toxic changes point to infection.
+
+# leuk | Leukemia and lymphoma
+> Acute means young cells and little time. Chronic means older cells and more time.
+## Acute or chronic?
+**Acute leukemia:** **20% or more blasts** in the marrow or blood (WHO). Sudden anemia, bleeding and infection.
+**Chronic leukemia:** too many **mature-looking** cells, often found by chance.
+| | AML | ALL |
+| **Who** | Adults | **Children** |
+| **Clue** | **Auer rods** | Small blasts, little cytoplasm |
+| **MPO, Sudan black** | **Positive** | Negative |
+| **TdT** | Negative | **Positive** |
+| **Markers** | CD13, CD33, CD117 | CD10, CD19 (B). CD3, CD7 (T) |
+! **Auer rods** are found only in myeloid cells. One Auer rod proves that it is **not** ALL.
+## Special stains
+| Stain | Positive in |
+| **Myeloperoxidase (MPO)** | Myeloid |
+| **Specific esterase** (chloroacetate) | Granulocytes |
+| **Nonspecific esterase** (acetate, butyrate) | **Monocytes**, blocked by **fluoride** |
+| **PAS** | Lymphoblasts in blocks, erythroleukemia |
+| **TRAP** | **Hairy cell leukemia** |
+| **LAP** | High in infection, low in CML |
+[widget:leukpick]
+**Acute promyelocytic leukemia (APL):** many Auer rods, often in bundles, **t(15;17)**, and danger of **DIC**. Treated with vitamin A acid (ATRA).
+## Myeloproliferative neoplasms
+| Disease | Too many | Gene |
+| **CML** | Granulocytes of all ages, basophils | **BCR-ABL1**, t(9;22), Philadelphia chromosome |
+| **Polycythemia vera** | Red cells. **EPO low** | **JAK2** in over 95% |
+| **Essential thrombocythemia** | Platelets, over 450 and often over 1,000 | JAK2, CALR, MPL |
+| **Primary myelofibrosis** | Scar in the marrow. **Teardrops**, dry tap | JAK2, CALR, MPL |
+Lack of oxygen, high altitude or a kidney tumor also raises red cells, but then EPO is **high**.
+**Myelodysplastic neoplasms:** old age, low counts, odd-looking cells, under 20% blasts. May turn into AML.
+## Lymphoid neoplasms
+| Disease | Clue |
+| **CLL** | Old adults, small mature lymphocytes, **smudge cells**. **CD5 with CD19 and CD23** |
+| **Hairy cell** | Hairs, dry tap, **TRAP** positive, CD103 |
+| **Hodgkin lymphoma** | **Reed-Sternberg cell**: two nuclei like owl's eyes |
+| **Burkitt lymphoma** | Dark blue cells with vacuoles, t(8;14), EBV |
+| **Sézary** | T cell with a folded nucleus like a brain, red skin |
+| **Myeloma** | Plasma cells in the marrow, **rouleaux**, M-spike, bone holes, Bence Jones protein |
+[sort] Which one is it?
+CML: Philadelphia chromosome | Many basophils
+CLL: Smudge cells | CD5 with CD19
+APL: t(15;17) | DIC
+: One hallmark each is enough for most questions.
+~ Any new blast is a critical finding. A pathologist looks at it today and not tomorrow.
+?q A 4-year-old has 85% blasts. MPO is negative, TdT and CD10 are positive. Which leukemia?
+= Acute lymphoblastic leukemia
+* Acute myeloid leukemia
+* Chronic myeloid leukemia
+* Hairy cell leukemia
+: A child, no MPO, and TdT: lymphoid.
+
+# plts | Platelets
+> Small pieces of a giant cell. They plug the first hole.
+## Basics
+Platelets are pieces of **megakaryocytes**. They live **8 to 10 days**, and a third is stored in the spleen. Normal count: **150 to 450** ×10³/µL. On a smear, each platelet per oil field is about **20,000**.
+[order] How a platelet plug forms
+The vessel wall is damaged
+Adhesion: platelets stick by GP Ib and von Willebrand factor
+Release: ADP and thromboxane A2 call others
+Aggregation: they link by GP IIb/IIIa and fibrinogen
+Fibrin makes the plug strong
+: **Ib** for sticking to the wall, **IIb/IIIa** for sticking to each other.
+**Aspirin** blocks thromboxane for the life of the platelet, about 10 days.
+## Low count
+| Cause | Clues |
+| **Clumping in EDTA** | False. Clumps at the feathered edge. Redraw in citrate × 1.1 |
+| **ITP** | Antibody. Healthy person, large platelets, all else normal |
+| **TTP** | **ADAMTS13** missing. Schistocytes, fever, confusion, kidney. **PT and aPTT normal** |
+| **HUS** | Children after **E. coli O157**, kidney failure, schistocytes |
+| **DIC** | Schistocytes, **PT and aPTT long**, fibrinogen low, D-dimer high |
+| **HIT** | Drop of half, 5 to 10 days after **heparin**. Antibody against PF4. **Clots**, not bleeding |
+| **Marrow** | Leukemia, chemotherapy, B12 |
+! **TTP or DIC?** Both have schistocytes and few platelets. In **TTP**, PT and aPTT are **normal**.
+[widget:pltpick]
+## Normal count, bad function
+| Disease | Missing | Platelets | Aggregation |
+| **Bernard-Soulier** | **GP Ib** | **Giant**, low | No answer to **ristocetin**, all else normal |
+| **Glanzmann** | **GP IIb/IIIa** | Normal looks | **Only** ristocetin works |
+| **von Willebrand disease** | vWF | Normal | Ristocetin weak. Corrected by normal plasma |
+| **Storage pool** | Granules | Normal | No second wave |
+| **Aspirin** | Thromboxane | Normal | No answer to arachidonic acid |
+[widget:aggreg]
+**PFA-100** screens platelet function: long with **epinephrine** but normal with **ADP** means **aspirin**.
+## High count
+Reactive (bleeding, iron deficiency, infection, no spleen) or a neoplasm. Over **1,000** think of essential thrombocythemia. A very high count raises **serum** potassium falsely, because platelets release it when they clot. Use **plasma**.
+~ Low platelets and a well patient? Look for clumps before you call the floor.
+?q Platelets fell from 240 to 95 on day 7 of heparin, and a vein in the leg is blocked. What is it?
+= Heparin-induced thrombocytopenia
+* ITP
+* Bernard-Soulier syndrome
+* Hemophilia A
+: Timing, a drop by half, and a clot.
+
+# coag | Clotting tests
+> Two pathways, two tests. Know which factor belongs where, and the rest is logic.
+## The cascade
+| Pathway | Factors | Test | Normal |
+| **Extrinsic** | **VII** (with tissue factor) | **PT** | 11 to 13 s |
+| **Intrinsic** | **XII, XI, IX, VIII** | **aPTT** | 25 to 35 s |
+| **Common** | **X, V, II, I** | **Both** | |
+| **Last step** | **I** (fibrinogen) | **Thrombin time**, fibrinogen | 200 to 400 mg/dL |
+XIII makes the clot stable. **None of these tests sees XIII.** Test it with the clot in **5 M urea**.
+[widget:cascade]
+! Remember: **PT** plays **T**ennis **outside** (extrinsic), and **PTT** plays **T**able **T**ennis **inside** (intrinsic).
+## Factors by group
+- **Vitamin K factors:** **II, VII, IX, X**, and proteins **C and S**. **Warfarin** blocks them. **VII** has the shortest life (6 hours), so the **PT** gets long first.
+- **Used up in clotting** (not in serum): I, V, VIII, XIII.
+- **Labile:** V and VIII. They go bad on storage.
+- **Not made in the liver alone:** VIII comes from vessel walls and travels with **von Willebrand factor**.
+## What the reagents are
+| Test | Add to plasma |
+| **PT** | Thromboplastin and calcium |
+| **aPTT** | Phospholipid, an activator (silica, kaolin), then calcium |
+| **Thrombin time** | Thrombin |
+**INR** = (patient PT ÷ mean normal PT) to the power of **ISI**. It makes the results of all labs comparable. Target with warfarin: usually **2 to 3**.
+[widget:inr]
+## Which drug, which test?
+| Drug | Test |
+| **Warfarin** | PT/INR |
+| **Unfractionated heparin** | aPTT or anti-Xa |
+| **Low-molecular-weight heparin** | **Anti-Xa** |
+| **Thrombin time very long, reptilase time normal** | Heparin in the sample |
+## A good sample
+Light blue, **9 to 1**, full. Spin until the plasma has **fewer than 10,000 platelets per µL**. Test aPTT within **4 hours**, and PT within 24 hours at room temperature. Hematocrit **over 55%:** take out some citrate, or the times are falsely long.
+!! A clotted sample can give times that are too short **or** too long. Check for clots and redraw.
+~ When the aPTT is very long and the patient has a heparin line, ask first how the blood was drawn.
+?q PT is normal, and aPTT is long. Which factor could be missing?
+= VIII
+* VII
+* X
+* Fibrinogen
+: VIII belongs to the intrinsic pathway. VII would lengthen the PT, and X and fibrinogen both.
+
+# bleed | Bleeding and clotting disease
+> Is a factor missing, or is something blocking it? One simple mix gives the answer.
+## Mixing study
+Mix the patient's plasma **1 to 1** with normal plasma, and repeat the test.
+- **Corrected** (normal): a factor was **missing**.
+- **Not corrected:** an **inhibitor** is there.
+[widget:mixing]
+| Kind of inhibitor | Behavior |
+| **Lupus anticoagulant** | Not corrected at once. In the patient it causes **clots**. Confirm with **dRVVT** and extra phospholipid |
+| **Factor VIII inhibitor** | May correct at first, then becomes long after **1 to 2 hours at 37 °C** |
+| **Heparin** | Long thrombin time |
+## Inherited bleeding
+| Disease | Missing | PT | aPTT | Platelets |
+| **Hemophilia A** | **VIII** | Normal | **Long** | Normal |
+| **Hemophilia B** | **IX** | Normal | **Long** | Normal |
+| **Factor XI** (hemophilia C) | XI | Normal | **Long** | Normal |
+| **von Willebrand disease** | vWF | Normal | Normal or long | Normal, but do not stick |
+| **Factor VII** | VII | **Long** | Normal | Normal |
+| **Factor XII** | XII | Normal | **Long** | **No bleeding** |
+| **Factor XIII** | XIII | Normal | Normal | Late bleeding, urea test |
+Hemophilia A and B are **X-linked**: boys, bleeding into **joints**. Von Willebrand disease is the **most common** inherited one: nose, gums, heavy periods.
+## Acquired bleeding
+| Cause | PT | aPTT | Fibrinogen | D-dimer | Platelets |
+| **Vitamin K lack, warfarin** | Long | Normal, later long | Normal | Normal | Normal |
+| **Liver disease** | Long | Long | Low late | May rise | Often low |
+| **DIC** | Long | Long | **Low** | **High** | **Low** |
+| **Primary fibrinolysis** | Long | Long | Low | **Normal** | **Normal** |
+! Factor **V** tells vitamin K lack (V normal) from liver disease (V low).
+[widget:bleedpick]
+## DIC
+Clots everywhere use up factors and platelets, and then the patient bleeds. Causes: sepsis, childbirth, cancer, APL, injury. **Schistocytes** on the smear.
+## Too much clotting
+| Cause | Test |
+| **Factor V Leiden** | Most common inherited. Activated protein C resistance, DNA test |
+| **Prothrombin 20210** | DNA test |
+| **Antithrombin, protein C, protein S deficiency** | Activity. Do not test C and S during warfarin |
+| **Antiphospholipid syndrome** | Lupus anticoagulant, anticardiolipin |
+**D-dimer** shows that fibrin was made and then cut. A **normal D-dimer** helps to rule out a clot in the lung or leg.
+[sort] Bleeding or clotting?
+Bleeding: Hemophilia B | Factor XIII deficiency
+Clotting: Factor V Leiden | Lupus anticoagulant | Antithrombin deficiency
+: The lupus anticoagulant lengthens the aPTT in the tube and yet causes clots in the patient.
+~ Long aPTT before surgery, no bleeding history: think of factor XII or a lupus anticoagulant.
+?q A boy bleeds into his knee. PT normal, aPTT long, corrected by normal plasma, factor VIII normal. What next?
+= Measure factor IX
+* Measure factor VII
+* Look for a lupus anticoagulant
+* Measure factor XIII
+: Corrected, so a factor is missing. With VIII normal, IX is next: hemophilia B.

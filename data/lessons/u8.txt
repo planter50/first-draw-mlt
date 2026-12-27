@@ -1,0 +1,324 @@
+# infser | Infection serology
+> The germ may be gone. The antibodies tell the story of what happened.
+## Hepatitis B: five markers
+| Marker | Means |
+| **HBsAg** | The virus is **there** now |
+| **Anti-HBs** | **Immune**: recovered or vaccinated |
+| **Anti-HBc IgM** | **Recent** infection. The only marker in the window |
+| **Anti-HBc total** | Was infected at some time. **Never from a vaccine** |
+| **HBeAg** | Very **infectious** |
+
+| Situation | HBsAg | Anti-HBc | Anti-HBs |
+| **Not infected** | - | - | - |
+| **Vaccinated** | - | **-** | **+** |
+| **Acute** | + | IgM + | - |
+| **Window** | - | **IgM +** | - |
+| **Recovered** | - | + | **+** |
+| **Chronic** | **+ over 6 months** | + | - |
+[widget:hbv]
+! **Vaccinated or recovered?** Only **anti-HBc** separates them. The vaccine holds only surface antigen.
+## The other hepatitis viruses
+| Virus | Spread | Course |
+| **A** | Food and water | Never chronic. Anti-HAV **IgM** is a new infection |
+| **B** | Blood, sex, birth | Chronic in about 5% of adults, but in 90% of babies |
+| **C** | **Blood**, needles | **Most become chronic**. Antibody, then **RNA** to confirm |
+| **D** | Needs B | Worse |
+| **E** | Water | Dangerous in pregnancy |
+## HIV
+Today's test is an **antigen and antibody** combination (fourth generation) that finds **p24 antigen** and antibodies. Positive: a test that tells HIV-1 from HIV-2. If that is unclear: **HIV-1 RNA**.
+Follow the patient with the **viral load** and the **CD4 count**. AIDS: CD4 under **200** per µL.
+## Mononucleosis
+**EBV** infects B cells. Many **reactive lymphocytes**.
+**Monospot:** heterophile antibodies that clump **horse** cells. Often negative in **children** and in the first week. Then test EBV antibodies:
+| Antibody | Means |
+| **VCA IgM** | **Now** |
+| **VCA IgG** | Now or earlier |
+| **EBNA** | Appears **after months**. Old infection |
+A mono-like picture with a negative Monospot can be **CMV** or **toxoplasmosis**.
+## Syphilis
+| Kind | Tests | Behavior |
+| **Nontreponemal** | **RPR, VDRL** | **Screen** or follow treatment. The **titer falls** after treatment |
+| **Treponemal** | **FTA-ABS, TP-PA**, immunoassay | **Positive for life** |
+**Reverse algorithm:** an automated treponemal test first, then RPR, and a second treponemal test if they disagree.
+!! **Biological false positive** RPR: pregnancy, lupus, mononucleosis, old age, drug use. Always confirm.
+VDRL is the test used on **spinal fluid**.
+## Others
+| Disease | Test |
+| **Strep throat, later** | **ASO**, anti-DNase B |
+| **Lyme** | Screen, then Western blot or a second antibody test |
+| **Rubella** | IgG shows immunity. Important in pregnancy |
+| **TB** | Skin test or **interferon-gamma release** |
+| **COVID-19** | Antigen or PCR. Antibodies only for later questions |
+[widget:serotime]
+[sort] New or old infection?
+New: Anti-HBc IgM | VCA IgM | Rising titer
+Old or immune: Anti-HBs alone | EBNA | Anti-HAV IgG alone
+: IgM is the alarm. IgG is the archive.
+~ A single IgG titer rarely proves a current illness. Ask for a second sample in two weeks.
+?q HBsAg negative, anti-HBc positive, anti-HBs positive. What is this?
+= Recovered from an earlier infection
+* Vaccinated
+* Acute infection
+* Chronic infection
+: A vaccine would not give anti-HBc.
+
+# uachem | Urine: look and strip
+> Ten pads on a plastic strip. Each one has its own trap.
+## The sample
+| Kind | For |
+| **Random** | Screening |
+| **First morning** | **Best**: most concentrated. Protein, nitrite |
+| **Clean catch midstream** | **Culture** |
+| **24-hour** | Protein, creatinine clearance, hormones |
+Test within **2 hours**, or keep it in the refrigerator. In an old sample at room temperature: bacteria grow, **glucose falls**, pH and nitrite **rise**, ketones and bilirubin disappear, and casts fall apart.
+## Color and clarity
+| Color | Think of |
+| **Pale yellow to amber** | Normal (urochrome) |
+| **Dark yellow or brown-orange** | Bilirubin. Foam is yellow |
+| **Red, cloudy** | **Red cells** |
+| **Red, clear** | **Hemoglobin or myoglobin** |
+| **Dark brown or black** | Methemoglobin, melanin, homogentisic acid |
+| **Orange** | **Phenazopyridine**. It also ruins the strip colors |
+| **Blue or green** | *Pseudomonas*, methylene blue |
+| **Milky** | Fat, pus, lymph |
+Cloudy: cells, bacteria, crystals, mucus. In a cold sample, **amorphous** crystals.
+## Specific gravity
+Normal **1.003 to 1.035**. The strip measures **ions**, so it **misses glucose and protein** reads high with much protein, and low in very alkaline urine. A **refractometer** sees everything that is dissolved. **1.010** is the same as plasma (isosthenuric), which means that the kidney can no longer concentrate.
+## The pads
+| Pad | Finds | Falsely **high** | Falsely **low** |
+| **pH** | 4.5 to 8.0 | Old sample (bacteria) | |
+| **Protein** | Mostly **albumin** | Very alkaline urine, quaternary detergents | **Misses Bence Jones** |
+| **Glucose** | **Glucose only** (glucose oxidase) | Bleach | **Vitamin C**, ketones |
+| **Ketones** | **Acetoacetate**, a little acetone | Levodopa, very colored urine | **Misses beta-hydroxybutyrate** |
+| **Blood** | Heme (cells, hemoglobin, **myoglobin**) | Bleach, bacterial peroxidase | **Vitamin C**, high gravity |
+| **Bilirubin** | **Conjugated** bilirubin | Phenazopyridine | Light, vitamin C |
+| **Urobilinogen** | Urobilinogen | Porphobilinogen | **Cannot show absence** |
+| **Nitrite** | Bacteria that turn nitrate into nitrite | Old sample | Too short in the bladder, no nitrate, organisms that do not do it |
+| **Leukocyte esterase** | **Granulocytes**, also broken ones | | Glucose, protein, vitamin C |
+[widget:dipstick]
+!! **Vitamin C** is the great liar: it lowers the pads for **blood, glucose, bilirubin, nitrite** and leukocyte esterase.
+**Blood pad positive, no cells seen:** hemoglobin or **myoglobin**. Myoglobin comes from crushed muscle, and the plasma stays clear.
+## Confirming
+| Test | Confirms |
+| **Sulfosalicylic acid (SSA)** | **All** proteins, including Bence Jones |
+| **Ictotest** | Bilirubin |
+| **Clinitest** (copper reduction) | **Any** reducing sugar. For babies: **galactose** |
+| **Acetest** | Ketones |
+! A **negative** glucose pad with a **positive** Clinitest in a baby points to **galactosemia**.
+## Kidneys in one paragraph
+Blood is **filtered** in the glomerulus, and small things pass. The tubules **take back** water, glucose, sodium and amino acids, and **give off** acid and potassium. **ADH** saves water, and **aldosterone** saves sodium. The glucose threshold is about **180 mg/dL**.
+~ Read the strip on time. Leukocyte esterase needs about 2 minutes. Reading too late invents results.
+?q A strip shows blood 3+, and the microscope finds no red cells. The plasma is clear, and the patient was in a car accident. What is it?
+= Myoglobin
+* Hemoglobin
+* Vitamin C
+* Bacteria
+: Crushed muscle. Free hemoglobin would make the plasma pink.
+
+# uamic | Urine under the microscope
+> Twelve things you must recognize, and one rule: casts come from the kidney itself.
+## How it is done
+Spin **10 to 12 mL** for 5 minutes, pour off, and keep a fixed volume. Look at **low power** for casts, and at **high power** for cells. Report casts per **low** field, and cells per **high** field.
+[widget:uased]
+## Cells
+| Cell | Normal | Means |
+| **Red cells** | 0 to 2 | Stones, infection, inflammation. **Dysmorphic**: from the glomerulus |
+| **White cells** | 0 to 5 | Infection, inflammation. **Glitter cells** in dilute urine |
+| **Squamous** | Few | Skin. **Many means a poor sample** |
+| **Transitional** | Few | Bladder |
+| **Renal tubular** | **0** | Damage to the kidney. The most important cell |
+| **Oval fat body** | 0 | A tubular cell full of fat. **Nephrotic syndrome**, **Maltese cross** in polarized light |
+Red cells shrink in concentrated urine and swell and burst (ghosts) in dilute urine.
+## Casts
+Casts form in the tubule from **Tamm-Horsfall protein**. They are **proof that it comes from the kidney**.
+| Cast | Means |
+| **Hyaline** | Clear. A few are normal, more after exercise |
+| **Red cell** | **Glomerulonephritis** |
+| **White cell** | **Pyelonephritis**, inflammation |
+| **Renal tubular cell** | Tubular damage |
+| **Granular** | Old cells. Common and unspecific |
+| **Waxy** | Sharp edges. **Long-standing kidney failure** |
+| **Fatty** | **Nephrotic syndrome** |
+| **Broad** | "Renal failure cast." A very wide tubule |
+[widget:castpick]
+! Red cell casts mean the **glomerulus**. White cell casts mean the **kidney**, not the bladder. A bladder infection has white cells and **no casts**.
+## Crystals
+| Acid urine | Looks like |
+| **Uric acid** | Yellow, many shapes. **Gout** |
+| **Calcium oxalate** | **Envelopes** (dihydrate) or **dumbbells** (monohydrate, ethylene glycol) |
+| **Amorphous urates** | Pink sand |
+| **Cystine** | **Hexagons**. Always abnormal |
+| Alkaline urine | Looks like |
+| **Triple phosphate** | **Coffin lids**. Often with *Proteus* |
+| **Ammonium biurate** | **Thorn apples**. Old urine |
+| **Calcium carbonate** | Small, bubbles with acid |
+| **Amorphous phosphates** | White sand |
+**Always abnormal:** cystine, **tyrosine** and **leucine** (liver), cholesterol, bilirubin, and crystals from drugs such as sulfa and acyclovir.
+[widget:crystals]
+## What else you see
+Bacteria (only count them in a fresh sample), yeast (**buds**, in diabetes), ***Trichomonas*** (**moves**), mucus, sperm. Artifacts: starch (a Maltese cross too, but with a dent), fibers, hair, air bubbles.
+[sort] Where does the problem sit?
+Glomerulus: Red cell casts | Dysmorphic red cells | Much protein
+Tubule: Renal tubular cells | Waxy casts
+Bladder: White cells without casts | Many bacteria
+: Casts always mean the kidney.
+~ One hexagonal crystal changes a patient's life: cystinuria means stones for ever. Report it.
+?q Red cell casts, dysmorphic red cells and 3+ protein. Where is the problem?
+= In the glomerulus
+* In the bladder
+* In the urethra
+* In the prostate
+: Only a damaged filter lets cells and protein through together.
+
+# fluid | Body fluids
+> Every fluid has one count, one chemistry and one question that matters.
+## Spinal fluid (CSF)
+Collected in **three or four tubes**:
+| Tube | For |
+| **1** | Chemistry and serology |
+| **2** | **Microbiology** |
+| **3** | **Cell count** |
+| **4** | Extra, cytology |
+Normal: **clear as water**, 0 to 5 lymphocytes per µL (babies more), protein **15 to 45 mg/dL**, glucose **60% of blood**.
+| Finding | Bacterial | Viral | Fungal or TB |
+| **Cells** | Thousands, **neutrophils** | Tens to hundreds, **lymphocytes** | Hundreds, lymphocytes |
+| **Protein** | Very high | A little high | High |
+| **Glucose** | **Low** | **Normal** | Low |
+| **Lactate** | **High** | Normal | High |
+[widget:csf]
+**A bleed or a bloody tap?** In a true bleed, all three tubes are **equally** red, the fluid after spinning is **yellow (xanthochromic)**, and there is no clot. In a bloody tap, tube 3 is **clearer**.
+**Oligoclonal bands** in CSF but not in serum: **multiple sclerosis**.
+## Serous fluids: chest, belly, heart
+**Transudate or exudate?** A transudate comes from pressure (heart failure, low albumin). An exudate comes from inflammation.
+| | Transudate | Exudate |
+| **Looks** | Clear, pale | Cloudy |
+| **Protein ratio** (fluid to serum) | Under **0.5** | Over 0.5 |
+| **LD ratio** | Under **0.6** | Over 0.6 |
+| **Cells** | Few | Many |
+**Milky:** chylous (lymph, with chylomicrons). In **belly fluid**, the **serum-ascites albumin gradient**: 1.1 or more means high pressure in the liver.
+## Joint fluid
+Normal: clear, yellow, **thick** (hyaluronate), under 200 cells.
+| Group | Cells | Clue |
+| **Normal** | Under 200 | |
+| **Not inflamed** | Under 2,000 | Arthrosis |
+| **Inflamed** | 2,000 to 75,000 | Gout, rheumatoid |
+| **Infected** | Over 50,000, mostly neutrophils | Culture, Gram stain |
+| **Bloody** | Red cells | Injury, bleeding disease |
+**Crystals under polarized light with a red filter:**
+- **Gout:** monosodium urate, **needles**, **strongly negative** birefringence: **yellow when parallel** to the slow axis.
+- **Pseudogout:** calcium pyrophosphate, **rhomboid**, weakly positive: **blue when parallel**.
+! "**ABC:** **A**ligned, **B**lue, **C**alcium pyrophosphate."
+[widget:synovial]
+## Semen
+Collect after 2 to 7 days without sex, in a sterile cup, kept at body temperature, and bring it within an hour. Let it **liquefy** within 30 to 60 minutes.
+Normal: volume **1.5 mL or more**, concentration **15 million/mL or more**, total count 39 million or more, motility **40%**, normal forms 4% or more, pH 7.2 or more. After a vasectomy, the goal is **no sperm at all**.
+## Amniotic fluid
+Lung maturity (**lecithin to sphingomyelin 2 to 1 or more**), bilirubin scan (ΔA450) for HDFN, AFP for an open spine. Protect from **light**, and keep cool.
+## Stool
+**Occult blood:** guaiac needs a diet without red meat and vitamin C. The **immunochemical test (FIT)** sees only human hemoglobin and needs no diet. **Fecal fat** is the reference test for malabsorption. White cells point to an invasive infection.
+~ The cell count tube is tube 3 for a reason. Blood from the needle lands in tube 1.
+?q CSF with 3,000 cells, 92% neutrophils, glucose 18 mg/dL (blood 110), protein 220. What is it?
+= Bacterial meningitis
+* Viral meningitis
+* Multiple sclerosis
+* A bloody tap
+: Bacteria eat glucose. Neutrophils come first.
+
+# mspec | Specimens, media and stains
+> Microbiology begins before the plate. A bad sample gives a confident wrong answer.
+## Good and bad samples
+| Site | Good | Bad |
+| **Urine** | Clean catch midstream, first morning | From the bag of a catheter |
+| **Wound** | Deep, after cleaning, or tissue | A swab of the surface or of pus from the edge |
+| **Sputum** | Deep cough. **Under 10 squamous cells** and over 25 white cells per low field | Saliva |
+| **Blood** | **Two or three sets** from different places, before antibiotics | One set |
+| **Stool** | Fresh, or in transport medium | Urine mixed in |
+| **Throat** | Both tonsils and the back wall | The tongue |
+**Blood culture:** clean the skin with chlorhexidine or iodine, and let it dry. Take **20 to 30 mL** for an adult, split into aerobic and anaerobic bottles. Too little blood is the most common reason for a missed infection. One bottle with a skin organism is usually **contamination**.
+**Anaerobes:** send tissue or fluid, not a swab, and keep out the air.
+!! **Reject:** a dried swab, a leaking container, 24-hour urine for culture, a sample with no name, or stool from a patient who has been in hospital more than 3 days (for ova and parasites).
+[widget:specpick]
+## The stains
+| Stain | Shows | Steps |
+| **Gram** | Positive **purple**, negative **pink** | Crystal violet, iodine, alcohol, safranin |
+| **Acid-fast (Ziehl-Neelsen, Kinyoun)** | **Mycobacteria** red | Carbol fuchsin, acid alcohol, methylene blue |
+| **Modified acid-fast** | *Nocardia*, *Cryptosporidium* | Weaker acid |
+| **Auramine-rhodamine** | Mycobacteria glow | Fluorescent screen |
+| **KOH, calcofluor white** | **Fungi** | Dissolves human cells |
+| **India ink** | ***Cryptococcus*** halo | Negative stain |
+| **Trichrome** | Parasites in stool | |
+| **Giemsa** | Malaria, *Borrelia* | |
+| **Acridine orange** | All bacteria glow | |
+! The most common Gram stain mistake is **decolorizing too long**: gram-positive cells then look pink.
+## The plates
+| Medium | Kind | Grows |
+| **Blood agar** | Enriched | Almost everything. Shows **hemolysis** |
+| **Chocolate** | Enriched, heated blood | ***Haemophilus***, *Neisseria* |
+| **MacConkey** | Selective and differential | Gram **negative**. **Pink = lactose** |
+| **EMB** | The same | *E. coli* has a **green metallic** sheen |
+| **Hektoen, XLD** | Selective | *Salmonella* (**black**), *Shigella* |
+| **CNA, PEA** | Selective | Gram **positive** |
+| **Thayer-Martin (VPN)** | Selective | ***Neisseria gonorrhoeae*** |
+| **Sabouraud** | Selective | **Fungi** |
+| **Löwenstein-Jensen, Middlebrook** | Selective | **Mycobacteria** |
+| **CIN** | Selective | *Yersinia* |
+| **TCBS** | Selective | *Vibrio* |
+| **Campy, CCFA** | Selective | *Campylobacter*, *C. difficile* |
+[widget:mediapick]
+**Enriched** feeds everything. **Selective** holds some back. **Differential** shows a difference by color.
+## Air and warmth
+Most plates: **35 to 37 °C** in **5% CO2**, read at 18 to 24 hours. *Campylobacter* needs 42 °C and little oxygen. Anaerobes go into a jar or bag. Fungi: **25 to 30 °C**, kept for up to 4 weeks.
+~ A sputum with 30 squamous cells is spit. Ask for another one, and say why.
+?q A stool culture plate on MacConkey shows colorless colonies. What does this mean?
+= The organism does not use lactose
+* The organism is gram positive
+* The plate is contaminated
+* The organism makes hydrogen sulfide
+: *Salmonella* and *Shigella* are lactose negative. *E. coli* would be pink.
+
+# gpc | Staph and strep
+> Round, purple and in a chain or a cluster. Three tests sort out almost all of them.
+## First look
+| | *Staphylococcus* | *Streptococcus* |
+| **Arrangement** | **Clusters** | **Chains or pairs** |
+| **Catalase** | **Positive** (bubbles) | **Negative** |
+[widget:gpckey]
+! **Catalase** first: it splits staph from strep. Use a colony from blood agar; red cells also have catalase.
+## Staphylococcus
+| Test | *S. aureus* | *S. epidermidis* | *S. saprophyticus* |
+| **Coagulase** | **Positive** | Negative | Negative |
+| **Novobiocin** | Sensitive | **Sensitive** | **Resistant** |
+| **Looks** | Golden, **beta hemolysis** | White | White |
+| **Causes** | Abscess, food poisoning, toxic shock, endocarditis | Infections of catheters and implants | **Urine infection in young women** |
+**MRSA:** resistance comes from the **mecA** gene (PBP2a). Test with **cefoxitin**. It is resistant to all beta-lactams.
+## Streptococcus: by hemolysis
+| Hemolysis | Looks like | Members |
+| **Beta** | Clear | Group A (*pyogenes*), group B (*agalactiae*) |
+| **Alpha** | Green | *S. pneumoniae*, viridans group |
+| **Gamma** | None | *Enterococcus*, group D |
+| Organism | Key tests | Disease |
+| ***S. pyogenes*** (A) | **Bacitracin S**, **PYR +** | Throat, impetigo, rheumatic fever |
+| ***S. agalactiae*** (B) | **CAMP +**, hippurate + | **Newborn sepsis**. Screen at 36 to 37 weeks |
+| ***S. pneumoniae*** | **Optochin S**, **bile soluble**, lancet-shaped pairs with a capsule | Pneumonia, meningitis, otitis |
+| **Viridans** | Optochin **R**, not bile soluble | Endocarditis, teeth |
+| ***Enterococcus*** | **PYR +**, grows in **6.5% NaCl** and bile esculin | Urine, endocarditis. **VRE** |
+| **Group D** not *Enterococcus* | Bile esculin +, no growth in 6.5% NaCl | |
+[widget:streppick]
+! **PYR** is positive for both group A strep and *Enterococcus*. **Bacitracin** then separates them, and so does the look.
+**ASO** and anti-DNase B rise after a strep infection and help with rheumatic fever and kidney inflammation.
+**A rapid strep test** that is negative in a child is confirmed with a **culture**.
+## Other gram-positive cocci
+***Micrococcus***: catalase positive, coagulase negative, modified oxidase positive. Usually harmless.
+[sort] Which test tells them apart?
+Staph from strep: Catalase
+S. aureus from the others: Coagulase
+Pneumococcus from viridans: Optochin | Bile solubility
+Group A from Enterococcus: Bacitracin
+: Each pair has one cheap test.
+~ A "contaminant" from one of four bottles may be real in a patient with an artificial valve. Look at the whole set.
+?q Gram-positive cocci in clusters, catalase positive, coagulase negative, novobiocin resistant, from the urine of a 22-year-old woman. What is it?
+= *Staphylococcus saprophyticus*
+* *Staphylococcus epidermidis*
+* *Staphylococcus aureus*
+* *Enterococcus faecalis*
+: Novobiocin resistance and a urine infection in a young woman.

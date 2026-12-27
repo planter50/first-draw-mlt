@@ -1,0 +1,283 @@
+# heme | How blood is made
+> From one stem cell to 200 billion red cells a day.
+## Where blood is made
+| Age | Place |
+| **Embryo** | Yolk sac |
+| **Fetus** | Liver, and also the spleen |
+| **From birth** | Bone marrow |
+| **Adult** | Marrow of the hip, breastbone, spine, skull and ribs |
+The usual place for a marrow sample in an adult is the **back of the hip bone** (posterior iliac crest). Blood making outside the marrow in an adult is a bad sign.
+## The signals
+| Hormone | From | Makes |
+| **Erythropoietin** (EPO) | **Kidney**, when oxygen is low | Red cells |
+| **Thrombopoietin** | Liver | Platelets |
+| **G-CSF** | Many cells | Neutrophils |
+| **Interleukin-5** | T cells | Eosinophils |
+! Kidney failure means too little EPO, and that means a **normocytic, normochromic** anemia.
+## Growing up red
+[order] Red cell stages, youngest first
+Pronormoblast
+Basophilic normoblast
+Polychromatic normoblast
+Orthochromic normoblast
+Reticulocyte
+Mature red cell
+: Cells get smaller, the nucleus gets denser and then leaves, and the color goes from blue (RNA) to pink (hemoglobin).
+- Last stage that can **divide**: polychromatic normoblast.
+- Hemoglobin becomes **visible** in the polychromatic stage.
+- The nucleus leaves at the end of the **orthochromic** stage.
+- A **reticulocyte** still has RNA. It matures in the blood in 1 to 2 days.
+## Reticulocytes
+Stain them with **new methylene blue**, a stain for living cells. Normal is **0.5 to 1.5%** in adults. They show how hard the **marrow** works.
+**Corrected count** = retic % × (Hct ÷ 45).
+[widget:retic]
+- **High:** bleeding, hemolysis, or treatment that works.
+- **Low:** the marrow cannot answer. Iron, B12 or folate is missing, or the marrow is failing.
+## Life and death of a red cell
+A red cell lives **120 days**. It has no nucleus, so it cannot repair itself. It gets energy from glucose.
+| Pathway | Gives |
+| **Glycolysis** (Embden-Meyerhof) | ATP, about 90% of the energy |
+| **Hexose monophosphate shunt** | NADPH, which protects against oxidation. Needs **G6PD** |
+| **Rapoport-Luebering** | **2,3-DPG**, which helps to give off oxygen |
+| **Methemoglobin reductase** | Keeps iron as Fe2+ |
+Old cells are removed mostly in the **spleen** (extravascular). Heme becomes bilirubin, and the iron is used again. Cells that burst in the vessels (intravascular) release hemoglobin, which **haptoglobin** catches.
+! Low **haptoglobin** with high **LD** and **indirect bilirubin** means hemolysis.
+## Oxygen
+The dissociation curve moves to the **right** (oxygen is given off more easily) with **more** acid, CO2, temperature and 2,3-DPG. It moves to the **left** with fetal hemoglobin, stored blood and carbon monoxide.
+~ When you see a low hemoglobin, ask for the retic count. It answers the first question: is the marrow trying?
+?q A patient with anemia has a corrected reticulocyte count of 0.3%. What does this mean?
+= The marrow is not making enough cells
+* The patient is bleeding, and the marrow answers well
+* The patient has hemolysis
+* The count is normal
+: A healthy marrow would raise the count.
+
+# cbc | CBC and indices
+> The most ordered test in the lab. Learn to check whether the numbers agree with each other.
+## Normal values (adults)
+| Test | Men | Women |
+| **RBC** (×10⁶/µL) | 4.6 to 6.0 | 4.0 to 5.4 |
+| **Hemoglobin** (g/dL) | 14 to 18 | 12 to 15 |
+| **Hematocrit** (%) | 40 to 54 | 35 to 49 |
+| **WBC** (×10³/µL) | 4.5 to 11.5 | the same |
+| **Platelets** (×10³/µL) | 150 to 450 | the same |
+Ranges differ a little between labs. The exam gives you a list.
+## The rule of three
+**RBC × 3 = hemoglobin. Hemoglobin × 3 = hematocrit** (within 3 points). It works for normal cells. If it fails, look at the sample: lipemia, cold agglutinins, or truly odd cells.
+## The indices
+| Index | Formula | Normal | Tells |
+| **MCV** | Hct × 10 ÷ RBC | 80 to 100 fL | Size |
+| **MCH** | Hgb × 10 ÷ RBC | 26 to 32 pg | Hemoglobin in one cell |
+| **MCHC** | Hgb × 100 ÷ Hct | 32 to 36 g/dL | How full the cells are |
+| **RDW** | From the analyzer | 11.5 to 14.5% | How much the sizes differ (anisocytosis) |
+[widget:indices]
+!! An **MCHC above 36** is almost always a problem: **spherocytes**, **cold agglutinins**, or a **lipemic** sample.
+## How the analyzer counts
+**Impedance:** cells pass a small hole one by one and block the current. Size of the pulse is the cell's volume. **Hemoglobin** is measured by breaking the cells and turning hemoglobin into a colored compound (cyanmethemoglobin at **540 nm**, or a cyanide-free method). Hematocrit is usually **calculated** from MCV × RBC.
+## When the count is wrong
+| Problem | What you see | Fix |
+| **Cold agglutinins** | RBC very low, MCV very high, MCHC very high | Warm to **37 °C** and run again |
+| **Lipemia** | Hgb and MCHC too high | Replace the plasma with saline (plasma blank) |
+| **Nucleated red cells** | WBC too high | Correct the WBC |
+| **Platelet clumps** (EDTA) | Platelets too low | Redraw in **citrate**, and multiply by **1.1** |
+| **Giant platelets** | Platelets too low, RBC a little high | Look at the smear |
+| **Fragments, microcytes** | Platelets too high | Optical count, smear |
+| **Clot** | Everything low, mostly platelets | Redraw |
+[widget:spurious]
+## Counting by hand
+A **hemocytometer** has 9 large squares of 1 mm² each, and is 0.1 mm deep.
+**Cells per µL = cells counted × dilution ÷ (squares × 0.1)**
+[widget:hemocyt]
+## Corrected WBC
+Correct when there are more than **5** (some labs: 10) nucleated red cells per 100 white cells: WBC × 100 ÷ (100 + nRBC).
+## ESR
+The **Westergren** method measures how far red cells fall in **one hour**. **Rouleaux** (more fibrinogen or globulins) makes them fall faster. Sickle cells and spherocytes fall slowly. A tilted tube gives a falsely high result.
+~ Look at MCHC first. If it is impossible, the sample is lying about something else as well.
+?q RBC 1.9, Hgb 11.8, Hct 21, MCV 111, MCHC 56. What do you do?
+= Warm the sample to 37 °C and run it again
+* Report it as macrocytic anemia
+* Dilute the sample with water
+* Redraw in a gray tube
+: Clumped red cells count as one large cell. Hemoglobin is right, because the cells are broken open first.
+
+# rbcm | Red cell shapes
+> Every shape is a clue. Learn the shape together with its disease.
+## The gallery
+[widget:rbcgal]
+## Shape and meaning
+| Shape | Looks like | Think of |
+| **Spherocyte** | Small, dense, no pale center | Hereditary spherocytosis, immune hemolysis |
+| **Target cell** (codocyte) | Bull's eye | Thalassemia, HbC, liver disease |
+| **Sickle cell** (drepanocyte) | Crescent with points | HbSS |
+| **Schistocyte** | Broken pieces, helmets | **DIC, TTP, HUS**, artificial valves |
+| **Teardrop** (dacryocyte) | One tail | **Myelofibrosis** |
+| **Elliptocyte** (ovalocyte) | Oval or cigar | Hereditary elliptocytosis, iron deficiency (thin) |
+| **Burr cell** (echinocyte) | Short, **even** spikes | Uremia, or an old sample |
+| **Acanthocyte** | Few, **uneven** spikes | Severe liver disease, abetalipoproteinemia |
+| **Stomatocyte** | A slit like a mouth | Alcohol, liver disease, Rh null |
+| **Bite cell** | A piece is missing | G6PD deficiency |
+| **Macro-ovalocyte** | Large and oval | B12 or folate deficiency |
+| **Rouleaux** | A stack of coins | Myeloma |
+| **Agglutination** | A clump like grapes | Cold agglutinins |
+! **Rouleaux** breaks up in saline. **Agglutination** does not.
+## Things inside
+| Inclusion | Made of | Stain | Think of |
+| **Howell-Jolly body** | DNA | Wright | No spleen, or a spleen that does not work |
+| **Basophilic stippling** | RNA (ribosomes) | Wright | **Lead**, thalassemia |
+| **Pappenheimer bodies** | Iron | Wright. Confirm with **Prussian blue** | Sideroblastic anemia, after spleen removal |
+| **Cabot ring** | Remains of the spindle | Wright | Megaloblastic anemia, lead |
+| **Heinz body** | Broken hemoglobin | **New methylene blue or crystal violet** only | G6PD deficiency, unstable hemoglobin |
+| **HbH bodies** | Beta chains | Brilliant cresyl blue | Alpha thalassemia: "golf ball" |
+| **Malaria** | Parasite | Giemsa | Travel and fever |
+!! **Heinz bodies** cannot be seen on a Wright stain. This is a favorite question.
+## Color and size
+- **Hypochromic:** the pale center is more than a third of the cell.
+- **Polychromasia:** bluish, large. These are reticulocytes.
+- **Anisocytosis:** different sizes. **Poikilocytosis:** different shapes.
+[widget:rbcquiz]
+## A good smear
+Push at **30 to 45 degrees**. A larger angle or faster push makes it **thicker**. Read where the cells barely touch. Wright stain: too **blue** if the buffer is too basic, the smear is thick, or it was washed too little. Too **pink** if the buffer is too acid.
+~ One schistocyte can be chance. Several, with low platelets, is a phone call.
+?q A smear shows schistocytes, and the platelets are 18. What must you think of first?
+= TTP or DIC
+* Iron deficiency
+* Lead poisoning
+* Hereditary spherocytosis
+: Clots in small vessels cut the red cells and use up the platelets.
+
+# micro | Small-cell anemias
+> MCV under 80. The question is almost always the same: iron, thalassemia, or something else?
+## TAILS
+**T**halassemia, **A**nemia of chronic disease, **I**ron deficiency, **L**ead, **S**ideroblastic. All give small or pale cells, because either heme or globin is missing.
+## The iron tests
+| Test | Measures |
+| **Serum iron** | Iron on its way |
+| **TIBC** | How many seats the carrier (transferrin) has |
+| **Saturation** | Iron ÷ TIBC. Normal 20 to 50% |
+| **Ferritin** | The **store**. It also rises with inflammation |
+
+| **Disease** | Iron | TIBC | Saturation | Ferritin |
+| **Iron deficiency** | Low | **High** | Low | **Low** |
+| **Chronic disease** | Low | **Low** | Low | **Normal or high** |
+| **Sideroblastic** | High | Normal or low | High | High |
+| **Thalassemia minor** | Normal | Normal | Normal | Normal |
+| **Hemochromatosis** | High | Low | **High** | High |
+[widget:ironpick]
+! **Low ferritin** proves iron deficiency. It is the **first** test to fall, long before the hemoglobin.
+## Iron deficiency
+The most common anemia in the world. In adults, look for **bleeding**. Cells are small and pale with thin "pencil" cells, and the **RDW is high**.
+[order] Iron deficiency develops in steps
+Stores are used up: ferritin falls
+Transport suffers: iron falls and TIBC rises
+Hemoglobin falls
+Cells become small and pale
+: Treatment works if the reticulocytes rise after about a week.
+## Thalassemia
+Too few alpha or beta **chains**. The chains themselves are normal.
+| Type | Finding |
+| **Beta minor** (trait) | Mild. **RBC count high** for the hemoglobin, MCV very low, **HbA2 above 3.5%** |
+| **Beta major** (Cooley) | Severe from about 6 months. Little or no HbA, much **HbF** |
+| **Alpha, 1 gene missing** | Silent |
+| **Alpha, 2 missing** | Mild and small. HbA2 normal |
+| **Alpha, 3 missing** | **HbH** disease (4 beta chains) |
+| **Alpha, 4 missing** | **Hb Bart's** (4 gamma chains). The baby cannot live |
+**Mentzer index** = MCV ÷ RBC. Under **13** suggests thalassemia, and over 13 suggests iron deficiency.
+[widget:mentzer]
+## The others
+- **Chronic disease:** hepcidin locks iron away in the stores. Often normocytic at first.
+- **Sideroblastic:** iron is there but does not get into heme. **Ringed sideroblasts** in the marrow (Prussian blue).
+- **Lead:** blocks heme enzymes. Coarse basophilic **stippling**, and raised zinc protoporphyrin.
+~ RBC 6.1 with an MCV of 62 and a normal RDW? That is a family matter and not a lack of iron. Suggest an electrophoresis.
+?q Iron low, TIBC high, ferritin 6. What is it?
+= Iron deficiency
+* Anemia of chronic disease
+* Beta thalassemia minor
+* Sideroblastic anemia
+: Empty stores and many empty seats.
+
+# macro | Large-cell and hemolytic anemias
+> Some cells cannot divide on time. Others are made well and die too early.
+## Megaloblastic anemia
+Without **B12** or **folate**, DNA is made too slowly. The nucleus lags behind the cytoplasm. MCV is often over **110**.
+Look for **macro-ovalocytes**, **hypersegmented neutrophils** (6 or more lobes), Howell-Jolly bodies, and low counts of all cells.
+| | B12 | Folate |
+| **Causes** | **Pernicious anemia**, no stomach, vegan diet, fish tapeworm | Poor diet, alcohol, pregnancy |
+| **Stores last** | Years | Months |
+| **Nerve damage** | **Yes** | No |
+| **Homocysteine** | High | High |
+| **Methylmalonic acid** | **High** | **Normal** |
+**Pernicious anemia:** antibodies against **intrinsic factor** or parietal cells. B12 cannot be absorbed.
+! **Methylmalonic acid** tells B12 from folate deficiency.
+**Large cells without megaloblasts:** liver disease, alcohol, low thyroid, many reticulocytes. These cells are **round**, and the neutrophils are normal.
+## Aplastic anemia
+Marrow failure: **pancytopenia**, normal cells, very few reticulocytes. Causes: unknown, drugs (chloramphenicol), radiation, viruses. **Fanconi** anemia is inherited. **Parvovirus B19** stops red cells only.
+## Hemolysis: the signs
+Reticulocytes, LD and **indirect bilirubin** go up. **Haptoglobin** goes down. If it happens in the vessels: free hemoglobin in plasma and urine, and later **hemosiderin** in urine.
+[sort] Where do the red cells die?
+Mostly inside vessels: ABO transfusion reaction | PNH | Artificial heart valve
+Mostly in the spleen: Hereditary spherocytosis | Warm antibodies
+: Hemoglobin in the urine points to destruction inside the vessels.
+## Born with it
+| Disease | Defect | Clues |
+| **Hereditary spherocytosis** | Membrane (spectrin, ankyrin) | Spherocytes, **MCHC high**, osmotic fragility **increased**, DAT **negative** |
+| **Hereditary elliptocytosis** | Membrane (spectrin) | Many elliptocytes, usually mild |
+| **G6PD deficiency** | Enzyme, X-linked | Attack after fava beans, infection or primaquine. **Heinz bodies, bite cells** |
+| **Pyruvate kinase deficiency** | Enzyme of glycolysis | Chronic, echinocytes |
+!! Do not test G6PD right after an attack. Young cells still have the enzyme, and the result looks **falsely normal**.
+## Got it later
+- **PNH:** the shields **CD55 and CD59** are missing, so complement destroys the cells. Test: **flow cytometry**.
+- **Microangiopathic:** schistocytes. DIC, TTP, HUS.
+- **Immune:** see the DAT lesson.
+[widget:anemiapick]
+~ Spherocytes plus a **positive** DAT is an antibody. Spherocytes plus a **negative** DAT is the family.
+?q MCV 122, oval macrocytes, and neutrophils with 7 lobes. Methylmalonic acid is high. What is missing?
+= Vitamin B12
+* Folate
+* Iron
+* Erythropoietin
+: Methylmalonic acid rises only when B12 is missing.
+
+# hgb | Hemoglobin disorders
+> One wrong amino acid can turn a soft disk into a hard crescent.
+## Normal hemoglobins
+| Hemoglobin | Chains | Adult |
+| **A** | 2 alpha, 2 beta | Over 95% |
+| **A2** | 2 alpha, 2 delta | 1.5 to 3.5% |
+| **F** | 2 alpha, 2 gamma | Under 2%. Newborns 60 to 90% |
+Hemoglobin is 4 globin chains, each with one **heme** (iron as **Fe2+** in protoporphyrin IX). Heme is started and finished in the **mitochondria**.
+## Hemoglobin S
+In the beta chain, **valine** replaces **glutamic acid** at position 6. Without oxygen, HbS forms long rods.
+| | Trait (AS) | Disease (SS) |
+| **HbS** | 35 to 45% | Over 80% |
+| **HbA** | More than HbS | **None** |
+| **Smear** | Normal | Sickle cells, targets, nRBC, Howell-Jolly bodies |
+| **Health** | Usually well | Pain, infections, anemia from about 6 months |
+**Solubility test:** HbS makes the solution **cloudy**, so you cannot read the lines behind it. It is positive in **both** trait and disease. Confirm with electrophoresis or HPLC.
+!! The solubility test can be falsely negative in babies under 6 months, because they have much HbF.
+## Hemoglobin C and others
+**HbC:** **lysine** replaces glutamic acid at position 6. Target cells, and dark **crystals** like a bar of gold or the Washington Monument. **HbSC** is in between.
+**HbE:** common in Southeast Asia. Mild, small cells, targets.
+## Electrophoresis
+**Alkaline (cellulose acetate, pH 8.4):** from the anode: **A, F, S, C**. "**A F**at **S**anta **C**laus."
+- S runs with **D and G**.
+- C runs with **E, O and A2**.
+**Acid (citrate agar, pH 6.2)** separates them: C, S, then A (with D, G, E), then F.
+[widget:hbgel]
+[sort] Which hemoglobin runs in the same place at alkaline pH?
+With S: D | G
+With C: E | A2 | O
+: This is why a second method, at acid pH or HPLC, is needed.
+## Hemoglobin that cannot carry oxygen
+| Kind | Cause | Clue |
+| **Methemoglobin** | Iron is **Fe3+**. Nitrites, drugs | **Chocolate-brown** blood |
+| **Carboxyhemoglobin** | Carbon monoxide, 200 times stronger than oxygen | **Cherry red** |
+| **Sulfhemoglobin** | Sulfur drugs | Greenish, and cannot be reversed |
+All three are measured by **co-oximetry**. A normal pulse oximeter can be fooled.
+[widget:hbpick]
+~ A solubility test alone never tells a patient that he has sickle cell disease. It only tells that HbS is there.
+?q Electrophoresis shows HbA 58%, HbS 38%, HbA2 3%. What is this?
+= Sickle cell trait
+* Sickle cell disease
+* HbSC disease
+* Beta thalassemia major
+: HbA is present, and there is more of it than HbS.

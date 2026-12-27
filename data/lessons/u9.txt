@@ -1,0 +1,279 @@
+# gpr | Gram-positive rods and anaerobes
+> A few of these are harmless neighbors, and a few can kill in a day.
+## The rods
+| Organism | Clue | Disease |
+| ***Bacillus anthracis*** | Large box-shaped chains, **no motility**, **not hemolytic**, "medusa head" | Anthrax. **BSL-3**, send it on |
+| ***Bacillus cereus*** | Motile, **beta hemolysis** | Food poisoning, **rice** |
+| ***Listeria monocytogenes*** | **Tumbling** motility at 25 °C, **umbrella** in motility medium, small beta hemolysis, **cold enrichment** | Meningitis in babies, old people, pregnancy. **Soft cheese, deli meat** |
+| ***Corynebacterium diphtheriae*** | **Chinese letters**, metachromatic granules, **Tinsdale** medium with black colonies | Diphtheria: a gray membrane |
+| ***Nocardia*** | Branching, **modified acid-fast** | Lung and brain, in weak immunity |
+| ***Erysipelothrix*** | **Hydrogen sulfide** in TSI | Fish and meat handlers |
+! ***Listeria*** is the one that likes the **cold**. It grows at 4 °C, which is why it survives in the refrigerator.
+[widget:gprpick]
+## Anaerobes
+They grow **without oxygen**. Send tissue or fluid in a transport tube, not a dry swab.
+| Organism | Clue | Disease |
+| ***Clostridioides difficile*** | **Toxins A and B**, or the gene by PCR | Diarrhea after antibiotics, pseudomembranous colitis |
+| ***Clostridium perfringens*** | **Double zone** of hemolysis, boxcars, **reverse CAMP +**, **stormy fermentation** of milk | **Gas gangrene**, food poisoning |
+| ***Clostridium botulinum*** | Toxin | Limp paralysis. **Honey** in babies |
+| ***Clostridium tetani*** | **Tennis racket** spores | Stiff paralysis, lockjaw |
+| ***Bacteroides fragilis*** | Most common anaerobe in the bowel. **Grows in 20% bile**, resistant to many drugs | Abscess in the belly |
+| ***Actinomyces*** | **Sulfur granules**, branching, **not** acid-fast | Jaw abscess |
+| ***Propionibacterium (Cutibacterium) acnes*** | Skin | Acne, shunt infections, common contaminant |
+!! ***C. difficile***: test only **loose** stool, and do not test to prove a cure. Many people carry the organism without disease.
+[widget:anaerobe]
+## Smell and gas
+A foul smell, gas in the tissue, an abscess, or a wound near the bowel: think of **anaerobes**. They do not grow on a normal plate left in air.
+[sort] Which organism?
+Listeria: Tumbling motility | Grows in the cold
+C. perfringens: Double zone of hemolysis | Gas in the tissue
+C. diphtheriae: Chinese letters | Tinsdale medium
+Nocardia: Branching and modified acid-fast
+: One clue each is usually enough.
+~ A gram-positive rod from a blood culture of a newborn is *Listeria* until proven otherwise. Tell the doctor at once.
+?q Small gram-positive rods from the spinal fluid of a 3-week-old baby, with tumbling motility and beta hemolysis. What is it?
+= *Listeria monocytogenes*
+* *Streptococcus agalactiae*
+* *Corynebacterium diphtheriae*
+* *Bacillus cereus*
+: Group B strep is a coccus. Tumbling motility names *Listeria*.
+
+# gnr | Gram-negative rods
+> Four questions sort out most of them: lactose, oxidase, motility, and what the TSI tube looks like.
+## The first sort
+| Question | Yes | No |
+| **Lactose on MacConkey** (pink) | *E. coli*, *Klebsiella*, *Enterobacter*, *Citrobacter*, *Serratia* (late) | *Salmonella*, *Shigella*, *Proteus*, *Pseudomonas* |
+| **Oxidase** | ***Pseudomonas***, *Vibrio*, *Campylobacter*, *Helicobacter*, *Aeromonas* | All **Enterobacterales** |
+[widget:gnrkey]
+! **All Enterobacterales are oxidase negative.** A positive oxidase takes them off the list at once.
+## The family table
+| Organism | Clue |
+| ***Escherichia coli*** | Lactose +, indole **+**, **green sheen on EMB**. Most urine infections |
+| ***Klebsiella pneumoniae*** | **Sticky** colonies, lactose +, **no motility** |
+| ***Proteus mirabilis*** | **Swarms**, smells of burnt chocolate, **urease +**, **H2S +** |
+| ***Salmonella*** | H2S +, lactose -, motile. **Black** on Hektoen |
+| ***Shigella*** | Lactose -, **no motility**, **no H2S** |
+| ***Yersinia enterocolitica*** | **CIN** medium, bull's eye, grows in the cold |
+| ***Serratia marcescens*** | Red pigment, DNase + |
+| ***Enterobacter*** | Lactose +, motile, ornithine + |
+| ***Citrobacter*** | H2S +, like *Salmonella*, but ONPG + |
+**IMViC:** *E. coli* is **+ + - -**. *Klebsiella* and *Enterobacter* are **- - + +**.
+## The TSI tube
+Slant / butt, with gas and black for H2S.
+| Reading | Means |
+| **K/A** | Only **glucose** used. *Shigella*, *Salmonella* (with H2S) |
+| **A/A** | **Glucose and lactose**. *E. coli*, *Klebsiella* |
+| **K/K** | **Nothing** used. *Pseudomonas* |
+| **Black** | H2S: *Salmonella*, *Proteus*, *Citrobacter* |
+[widget:tsi]
+## Not in the family
+| Organism | Clue |
+| ***Pseudomonas aeruginosa*** | **Oxidase +**, **grape** smell, **green** pigment, grows at 42 °C. Burns, cystic fibrosis, ventilators |
+| ***Stenotrophomonas*** | Oxidase -, resistant to carbapenems |
+| ***Acinetobacter*** | Oxidase -, coccobacilli, resistant |
+| ***Vibrio cholerae*** | Oxidase +, **TCBS yellow**, rice-water stool |
+| ***Vibrio parahaemolyticus*** | TCBS **green**, shellfish |
+| ***Campylobacter jejuni*** | **Gull wings**, 42 °C, little oxygen. Chicken. Can lead to Guillain-Barré |
+| ***Helicobacter pylori*** | **Urease +**, stomach ulcers. Breath or stool antigen test |
+| ***Burkholderia cepacia*** | Cystic fibrosis |
+[widget:gnrpick]
+## Gut infections
+| Organism | Clue |
+| ***E. coli*** **O157:H7** | **Sorbitol negative** on MacConkey sorbitol, Shiga toxin. Can cause **HUS**. Do not give antibiotics |
+| ***Salmonella*** | Eggs, chicken, reptiles |
+| ***Shigella*** | Very few organisms are enough |
+| ***C. difficile*** | After antibiotics |
+~ A urine culture that swarms over the whole plate is *Proteus*. Look for the urease and the smell.
+?q A stool plate: colorless on MacConkey, oxidase negative, no motility, no H2S. What is it?
+= *Shigella*
+* *Salmonella*
+* *Proteus*
+* *Pseudomonas*
+: *Salmonella* moves and makes H2S. *Shigella* does neither.
+
+# fast | Fastidious bacteria
+> Some organisms will not grow unless you give them exactly what they want.
+## Haemophilus
+Needs **X factor (hemin)** and **V factor (NAD)**, which **chocolate** agar offers. In sheep blood agar, V is locked inside the red cells.
+| Organism | X | V |
+| ***H. influenzae*** | **Yes** | **Yes** |
+| ***H. parainfluenzae*** | No | Yes |
+*S. aureus* breaks red cells open and frees V factor, so *Haemophilus* grows in a line beside it: **satellitism** on blood agar.
+! Chocolate agar is **heated** blood agar. The heat opens the cells and frees X and V.
+## Neisseria and friends
+| Organism | Clue |
+| ***N. gonorrhoeae*** | Gram-negative **diplococci inside** neutrophils, **Thayer-Martin**, glucose only |
+| ***N. meningitidis*** | **Capsule**, glucose and **maltose**. Meningitis in young people |
+| ***Moraxella catarrhalis*** | **Hockey puck** colony, DNase + |
+Both *Neisseria* are **oxidase positive**. Gonorrhea today is mostly found by **molecular tests**, not by culture.
+[widget:fastpick]
+## The rest
+| Organism | Clue |
+| ***Bordetella pertussis*** | Whooping cough. **Regan-Lowe** or Bordet-Gengou, **nasopharyngeal** swab, PCR |
+| ***Legionella*** | **BCYE** agar (cysteine and iron), **urine antigen**, water systems |
+| ***Brucella*** | Farm animals, unpasteurized milk. **BSL-3** |
+| ***Francisella tularensis*** | Rabbits, ticks. **BSL-3** |
+| ***Bartonella henselae*** | Cat scratch |
+| ***Mycoplasma pneumoniae*** | **No cell wall**: beta-lactams do not work. **Fried-egg** colonies, **cold agglutinins** |
+| ***Chlamydia trachomatis*** | Lives inside cells. Molecular test |
+| ***Treponema pallidum*** | Cannot be cultured. **Dark field** or serology |
+| ***Borrelia burgdorferi*** | Lyme. Bull's-eye rash, serology |
+| ***Leptospira*** | Water, animal urine |
+| ***Rickettsia*** | Ticks, Rocky Mountain spotted fever. Serology |
+!! ***Brucella***, ***Francisella***, ***Bacillus anthracis*** and ***Yersinia pestis*** are **select agents**. Stop work in the open bench, close the plates, and call a reference lab.
+[widget:select]
+[sort] Which medium?
+Chocolate: Haemophilus influenzae | Neisseria
+Thayer-Martin: Neisseria gonorrhoeae from a genital swab
+BCYE: Legionella
+Regan-Lowe: Bordetella pertussis
+: One organism, one special plate.
+~ A gram-negative diplococcus inside a white cell, from a genital sample, is reported to the doctor at once.
+?q A colony grows on chocolate agar, but not on blood agar, except in a line next to *S. aureus*. What is it?
+= *Haemophilus influenzae*
+* *Neisseria meningitidis*
+* *Legionella pneumophila*
+* *Moraxella catarrhalis*
+: Satellitism: the staph frees V factor.
+
+# ast | Susceptibility testing
+> A number is only useful if the method behind it was done exactly right.
+## The methods
+| Method | Gives | Note |
+| **Disk diffusion (Kirby-Bauer)** | **Zone in mm**, read as S, I or R | Mueller-Hinton agar, **4 mm deep**, pH 7.2 to 7.4 |
+| **Broth dilution** | **MIC** in µg/mL | The lowest amount that stops growth |
+| **Gradient strip (Etest)** | MIC | Read where the ellipse meets the strip |
+| **Automated** | MIC, in hours | Most labs |
+**Inoculum: 0.5 McFarland**, which is about **1.5 × 10⁸** organisms per mL. Incubate 16 to 18 hours at 35 °C in air (not CO2, which lowers the pH).
+| Mistake | Zones become |
+| **Too many organisms** | **Smaller** (looks resistant) |
+| **Too few** | **Larger** |
+| **Agar too thin** | Larger |
+| **Agar too thick** | Smaller |
+| **Plates left out too long before use** | Larger (the disks diffuse early) |
+[widget:kb]
+**S, I, R** come from **CLSI** breakpoints, which also take the dose and the site into account. A low MIC for one drug and a high one for another cannot be compared directly.
+## What to watch for
+| Finding | Means |
+| **mecA, cefoxitin R** | **MRSA**. Call every beta-lactam resistant |
+| **Vancomycin MIC high in *Enterococcus*** | **VRE** |
+| **ESBL** | Resistant to penicillins and cephalosporins. Carbapenem is the usual answer |
+| **Carbapenemase (KPC, NDM)** | **CRE**. Very few drugs left |
+| **D-zone test** | **Inducible clindamycin** resistance in staph: the zone is flattened like a **D** |
+| **Beta-lactamase test** | Fast, for *Haemophilus*, *Neisseria*, *Moraxella* |
+[widget:dzone]
+! A flattened zone beside the erythromycin disk means that clindamycin should be reported as **resistant**, even if its own zone looks fine.
+## Reporting
+**Cascade** reporting shows the narrow drugs first, and holds back the broad ones. A urine isolate gets drugs that reach the urine (nitrofurantoin). A meningitis isolate needs drugs that reach the brain.
+## Quality
+Run QC strains (*E. coli* ATCC 25922, *S. aureus* ATCC 25923, *P. aeruginosa* ATCC 27853) **each day**, or weekly if 30 days in a row were in range.
+**Antibiogram:** a yearly table of what works against what in your hospital. It guides the first treatment before results come back.
+~ Ten colonies touched instead of three change the zone. Use the standard turbidity, every time.
+?q The erythromycin zone is flattened on the side facing the clindamycin disk. What do you report for clindamycin?
+= Resistant
+* Sensitive
+* Intermediate
+* No result
+: A positive D-zone test means inducible resistance.
+
+# mycf | Mycobacteria and fungi
+> Slow growers. Patience, the right plate and the right safety level.
+## Mycobacteria
+A waxy wall with **mycolic acid** makes them **acid-fast**. They grow slowly: *M. tuberculosis* needs **3 to 8 weeks** on solid medium, and 1 to 3 weeks in a liquid system.
+| Step | How |
+| **Digest and decontaminate** | **NALC-NaOH** thins the sputum and kills the other bacteria |
+| **Stain** | Ziehl-Neelsen, Kinyoun, or **auramine** |
+| **Media** | **Löwenstein-Jensen** (egg), Middlebrook (agar), liquid bottles |
+| **Identify** | Molecular probe, **MALDI-TOF**, sequencing |
+| **Safety** | **BSL-3**, biosafety cabinet, N95 or better |
+[widget:afb]
+| Organism | Clue |
+| ***M. tuberculosis*** | Slow, **niacin +**, nitrate +, rough buff colonies |
+| ***M. avium*** complex | In weak immunity, common in AIDS |
+| ***M. marinum*** | Fish tanks, grows at 30 °C |
+| ***M. leprae*** | Cannot be cultured |
+**Screening tests:** the **skin test** (read at 48 to 72 hours, type **IV** hypersensitivity), or an **interferon-gamma release** blood test, which is not affected by the BCG vaccine.
+## Yeasts
+| Organism | Clue |
+| ***Candida albicans*** | **Germ tube +** in serum at 37 °C in 2 to 3 hours, chlamydospores on cornmeal |
+| ***Candida auris*** | Resistant, spreads in hospitals. **Report it** |
+| ***Cryptococcus neoformans*** | **Capsule**, **India ink** halo, **urease +**. Antigen test in CSF. Birds |
+| ***Malassezia*** | Needs oil |
+! The **germ tube** is the cheapest and fastest yeast test. A true germ tube has **no pinch** where it leaves the cell.
+## Molds
+| Organism | Clue |
+| ***Aspergillus*** | Branching at **45 degrees**, septate. Galactomannan antigen |
+| **Mucorales** (*Rhizopus*) | **Wide, ribbon-like, no septa**, right angles. Diabetes |
+| ***Dermatophytes*** | Skin, hair, nails. KOH, **Trichophyton, Microsporum, Epidermophyton** |
+| ***Pneumocystis jirovecii*** | Cannot be cultured. Silver stain, PCR. AIDS |
+[widget:fungi]
+**Dimorphic fungi:** mold in the cold (25 °C), yeast in the body (37 °C). ***Histoplasma*** (bird and bat droppings, Ohio valley, inside cells), ***Blastomyces*** (broad-based bud), ***Coccidioides*** (southwestern US, **spherule**, very infectious in the lab), ***Sporothrix*** (rose thorn).
+!! Work with molds in a **biosafety cabinet**. ***Coccidioides*** spores spread easily, and have infected lab workers.
+[sort] Which one?
+Germ tube positive: Candida albicans
+India ink and urease positive: Cryptococcus neoformans
+No septa, wide hyphae: Rhizopus
+45-degree branching, septate: Aspergillus
+: Each of these has one picture that you will never forget.
+~ A yeast from blood is always called in. Then find out which one.
+?q A yeast from CSF shows a wide halo in India ink and is urease positive. What is it?
+= *Cryptococcus neoformans*
+* *Candida albicans*
+* *Histoplasma capsulatum*
+* *Aspergillus fumigatus*
+: The capsule makes the halo, and there is an antigen test for it.
+
+# para | Parasites and viruses
+> Fewer names than you fear, and each one has a picture or a story.
+## Blood parasites
+| Parasite | Clue |
+| ***Plasmodium falciparum*** | **Rings, several in one cell, banana-shaped gametocyte**, high count. The dangerous one |
+| ***P. vivax*** and ***ovale*** | Enlarged cells, **Schüffner dots**. Hide in the liver |
+| ***P. malariae*** | **Band** form, fever every 72 hours |
+| ***Babesia*** | **Maltese cross**, ticks, no pigment |
+| ***Trypanosoma*** | Sleeping sickness, Chagas disease |
+| **Microfilariae** | Worms in blood, often at night |
+**Thick smear** to find them, **thin smear** to name them and count the percentage. **Giemsa** stain.
+[widget:malaria]
+## In the stool
+| Parasite | Clue |
+| ***Giardia lamblia*** | **Falling leaf** motion, **two nuclei like eyes**. Streams, daycare. Fatty diarrhea |
+| ***Entamoeba histolytica*** | **Red cells inside** it, 1 to 4 nuclei. Liver abscess |
+| ***Cryptosporidium*** | **Modified acid-fast** small circles. Water, AIDS |
+| ***Ascaris*** | Large worm, rough egg |
+| **Hookworm** | Anemia, thin-shelled egg |
+| ***Enterobius*** (pinworm) | **Tape test** in the morning, D-shaped egg. Children |
+| ***Taenia*** | Tapeworm from beef or pork |
+| ***Trichuris*** | Whipworm, **barrel** egg with two plugs |
+| ***Strongyloides*** | **Larvae**, not eggs, in fresh stool |
+Collect **three samples on different days**. Keep them in formalin and PVA.
+[widget:parasite]
+! ***Entamoeba histolytica*** is the one with **red cells inside**. That is what tells it from the harmless *Entamoeba coli*.
+## Other sites
+***Trichomonas vaginalis***: moves with a jerk, seen in a wet mount or by a molecular test. ***Toxoplasma***: cats, dangerous in pregnancy.
+## Viruses
+| Virus | Clue |
+| **Influenza** | Antigen test or PCR, nasopharyngeal swab |
+| **RSV** | Babies |
+| **SARS-CoV-2** | Antigen or PCR |
+| **Norovirus** | Vomiting on cruise ships and in homes |
+| **Rotavirus** | Babies, antigen test |
+| **Herpes** | **Multinucleated** cells (Tzanck), PCR |
+| **CMV** | **Owl's eye** cells, dangerous in transplants |
+| **EBV** | Mononucleosis |
+| **Rabies** | **Negri bodies**, DFA on brain |
+| **HPV** | Molecular test with cervical cytology |
+Most viruses are found today by **molecular tests** and not by culture. Transport: **viral transport medium**, cool.
+[sort] How is it found?
+Microscope: Malaria | Giardia | Trichomonas
+Modified acid-fast stain: Cryptosporidium
+Molecular test: Chlamydia | Influenza | HPV
+Tape test: Pinworm
+: Choose the method by the organism, not by the site.
+~ A malaria smear is read by hand, even at 3 a.m. Count the percentage of infected cells, because it changes the treatment.
+?q A stool shows small round bodies that stain red with the modified acid-fast stain, in a patient with AIDS and watery diarrhea. What is it?
+= *Cryptosporidium*
+* *Giardia lamblia*
+* *Entamoeba histolytica*
+* *Taenia saginata*
+: The modified acid-fast stain names it.

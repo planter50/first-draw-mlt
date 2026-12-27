@@ -1,0 +1,274 @@
+# abo | ABO
+> The one blood group where a mistake can kill within minutes. Learn it until it is boring.
+## Antigens and antibodies
+**Landsteiner's rule:** you have antibodies against the A or B antigen that you do **not** have, without ever getting blood. They appear at 3 to 6 months.
+| Type | Antigens on cells | Antibodies in plasma | US donors, about |
+| **O** | None (only H) | **Anti-A, anti-B, anti-A,B** | 45% |
+| **A** | A | Anti-B | 40% |
+| **B** | B | Anti-A | 11% |
+| **AB** | A and B | **None** | 4% |
+ABO antibodies are mostly **IgM**. They work at **room temperature** and start **complement**.
+## Two tests that must agree
+| Test | You mix | Reagents |
+| **Forward** (front) | The patient's **cells** | Anti-A, anti-B |
+| **Reverse** (back) | The patient's **plasma** | A1 cells, B cells |
+[widget:abogrid]
+! In a normal type, front and back are **mirror images**.
+Grade the clumps: **4+** is one solid button, **1+** is many small clumps, and **0** is smooth. **Mixed field** means two kinds of cells, for example after a transfusion.
+## Genes
+A and B are **codominant**, and O is silent. The **H gene** builds the base, and A and B add one sugar:
+- **A:** N-acetylgalactosamine. **B:** galactose. **H:** fucose.
+- Most H is left on type **O**, and least on **A1B**.
+- **Bombay (Oh):** no H at all. The cells look like O, but the plasma has **anti-H** and reacts with every normal cell, also with O.
+**Se gene** (secretor): puts A, B and H into saliva. About 80% of people have it.
+**A1 and A2:** 80% of type A are A1. ***Dolichos biflorus*** lectin clumps A1. Some A2 people make **anti-A1**. ***Ulex europaeus*** finds H.
+[widget:punnett]
+## When front and back disagree
+| What you see | Likely cause | What to do |
+| **Reverse weak or missing** | **Newborn**, old age, low antibodies | Longer time, 4 °C. Do not reverse-type babies |
+| **Extra reaction in reverse** | Cold antibody, **anti-A1**, rouleaux | Warm, saline replacement, A2 cells |
+| **Forward weak or missing** | Subgroup of A, leukemia | Longer time, molecular test |
+| **Extra reaction in forward** | **Acquired B** (bowel disease), Wharton's jelly, cold antibody | Wash the cells, other anti-B |
+| **Mixed field** | Transfusion, transplant, A3 | Look at the history |
+[widget:abodisc]
+!! Until it is solved, give **type O red cells**.
+[sort] Which lectin or sugar?
+A1: Dolichos biflorus | N-acetylgalactosamine
+H: Ulex europaeus | Fucose
+B: Galactose
+: "Dolly likes A1."
+~ Any ABO mismatch with the record means a new sample first, and theories second.
+?q Anti-A 4+, anti-B 0, A1 cells 1+, B cells 4+. What is the most likely reason?
+= An A2 person with anti-A1
+* Type AB
+* Bombay phenotype
+* Acquired B
+: The front says A. The extra reaction is with A1 cells. Test with Dolichos and A2 cells.
+
+# rh | Rh
+> "Positive" means one antigen, D. The system has many more.
+## D and its family
+**D** is the strongest after A and B. About 85% of white people are D positive. A D-negative person makes **anti-D** easily, but only **after contact**: transfusion or pregnancy.
+The antibodies are **IgG**, react at **37 °C and in the antiglobulin phase**, cross the **placenta**, and usually do **not** bind complement.
+The five main antigens: **D, C, E, c, e**. There is **no** "d" antigen.
+## Two languages
+| Fisher-Race | Wiener | Note |
+| **DCe** | **R1** | Most common in white people |
+| **DcE** | **R2** | |
+| **Dce** | **R0** | Most common in Black people |
+| **DCE** | Rz | Rare |
+| **dce** | **r** | D negative |
+| **dCe** | r' | |
+| **dcE** | r'' | |
+R means D is there. **1** or ' means C, **2** or '' means E. No number means only c and e.
+[widget:rhnotation]
+! **R1R1** (DCe/DCe) people lack c and E. They can make **anti-c** and **anti-E** together.
+## Strong, weak and partial
+**Weak D:** few D antigens. Reagent anti-D may be negative at once and positive only with **antiglobulin**.
+**Partial D:** a piece is missing. These people can make **anti-D**.
+| Person | Weak D test? | Treat as |
+| **Donor** | **Required** | D **positive** |
+| **Baby of a D-negative mother** | **Yes** | D positive: the mother needs RhIG |
+| **Patient** | Not required | Usually D negative, or decided by DNA test |
+**Control:** if the Rh control is positive, the test is **not valid**. Often the DAT is positive.
+**Rh null:** no Rh at all. **Stomatocytes** and mild hemolysis.
+**G antigen:** is on every cell with C or D. Anti-G looks like anti-C plus anti-D.
+## Which antibodies come next?
+How strongly an antigen provokes antibodies: **D, then K, c, E**.
+[sort] Which antigen does it have?
+R1: D | C | e
+r: c
+: R1 is DCe, and r is dce. Both have e, and only r has c.
+[widget:rhpick]
+~ A D-negative woman who could still have children gets D-negative red cells. In an emergency with no time, type O negative.
+?q What is the Wiener name for a person who is D+ C+ E- c+ e+?
+= R1r
+* R1R1
+* R2r
+* rr
+: DCe with dce is the most likely pair.
+
+# bgs | Other blood groups
+> Seven names, three questions: warm or cold, dangerous or not, and what enzymes do to it.
+## The table to learn
+| System | Antigens | Antibody | Phase | Dangerous? | Enzymes |
+| **Lewis** | Le(a), Le(b) | IgM | Cold | Rarely | Stronger |
+| **I** | I, i | IgM | Cold | Rarely | Stronger |
+| **P1PK** | P1 | IgM | Cold | Rarely | Stronger |
+| **MNS** | **M, N** | IgM, some IgG | Cold | Rarely | **Destroyed** |
+| **MNS** | **S, s, U** | IgG | AHG | **Yes** | S and s vary |
+| **Rh** | D, C, E, c, e | IgG | 37 °C, AHG | **Yes** | **Stronger** |
+| **Kell** | **K, k** | IgG | AHG | **Yes** | No change |
+| **Kidd** | **Jk(a), Jk(b)** | IgG | AHG | **Yes, delayed** | **Stronger** |
+| **Duffy** | **Fy(a), Fy(b)** | IgG | AHG | **Yes** | **Destroyed** |
+| **Lutheran** | Lu(a), Lu(b) | Varies | Varies | Rarely | Varies |
+[widget:bgspick]
+! **Enzymes (ficin, papain) destroy** **M, N, S and Duffy**. They make **ABO, Rh, Kidd, Lewis, I and P1** stronger.
+## Stories that help
+- **Lewis** is not made by red cells. It floats in plasma and sticks to them. In pregnancy it can disappear. A person with both Lewis and Se genes is **Le(a-b+)**.
+- **I and i:** babies have **i**, adults have **I**. **Anti-I:** *Mycoplasma* pneumonia. **Anti-i:** mononucleosis.
+- **P:** the **Donath-Landsteiner** antibody is anti-P (paroxysmal cold hemoglobinuria). Hydatid cyst fluid neutralizes anti-P1.
+- **Kell:** second only to D in provoking antibodies. Destroyed by **DTT**. **McLeod:** weak Kell, **acanthocytes**, chronic granulomatous disease.
+- **Kidd** antibodies **fade away** and come back fast. The classic cause of **delayed** hemolytic reactions. They show **dosage** and bind complement.
+- **Duffy:** Fy(a-b-) cells resist ***Plasmodium vivax***. Common in people from West Africa.
+- **U:** missing only in some Black people, who can then make anti-U.
+**Dosage:** cells from a homozygous person (two doses) react more strongly. Seen with **Rh (not D), MNS, Kidd and Duffy**. "**R**emember **M**y **K**id **D**uffy."
+## Neutralization
+| Antibody | Substance |
+| **Lewis** | Saliva of a secretor |
+| **P1** | Hydatid cyst fluid, pigeon eggs |
+| **Sd(a)** | Human urine |
+| **Chido, Rodgers** | Plasma (complement C4) |
+[sort] What do enzymes do?
+Destroy: Fy(a) | M | N
+Strengthen: Jk(a) | E | Le(a)
+No change: K
+: This is the most useful fact for solving a panel.
+~ An old record says "anti-Jk(a)," and today's screen is negative. Believe the record. Give Jk(a)-negative blood.
+?q An antibody reacts in the AHG phase and disappears after the cells are treated with ficin. Which one is it?
+= Anti-Fy(a)
+* Anti-Jk(a)
+* Anti-K
+* Anti-E
+: Enzymes destroy Duffy antigens.
+
+# absc | Antibody screen and panel
+> A small detective story: eleven cells, one unknown antibody, and a method that always works.
+## The screen
+Mix the patient's plasma with **2 or 3 type O cells** that carry all important antigens. Type O, so that anti-A and anti-B cannot disturb.
+| Phase | Finds |
+| **Immediate spin**, room temperature | Cold **IgM** |
+| **37 °C** with LISS, PEG or albumin | Some IgG (D, E, K) |
+| **AHG** (Coombs) | Most dangerous **IgG** |
+[order] The indirect antiglobulin test
+Mix plasma and reagent red cells
+Incubate at 37 °C
+Wash with saline
+Add antihuman globulin
+Spin and read
+Add check cells to every negative tube
+: Washing removes free antibodies, which would otherwise use up the reagent.
+!! **Check cells** (red cells coated with IgG) must **react** in every negative tube. If they do not, the test is not valid: poor washing, no AHG, or old AHG. Repeat.
+## Helpers
+| Reagent | Does |
+| **LISS** | Speeds up binding. 10 to 15 minutes |
+| **PEG** | Takes away water. Use **anti-IgG** only |
+| **Albumin 22%** | Brings cells closer |
+| **Enzymes** | See the last lesson |
+**Gel cards** and **solid phase** are easier to read, and gel needs no washing step of its own.
+## Read a panel
+**1. Rule out.** Look at each cell that did **not** react. Cross out every antigen that it carries, best only when the cell has a **double dose** (homozygous).
+**2. Match.** What is left must fit the pattern.
+**3. Prove it.** **Rule of three:** 3 cells with the antigen react, and 3 without it do not (95% sure).
+**4. Check the patient.** The patient's own cells must **lack** the antigen (if not transfused in the last 3 months).
+[widget:panel]
+| Pattern | Think of |
+| **All cells react the same, autocontrol negative** | Antibody to a high-prevalence antigen |
+| **All cells react, autocontrol positive** | Warm **autoantibody**, or daratumumab |
+| **Different strengths** | Dosage, or more than one antibody |
+| **Different phases** | More than one antibody |
+| **Only cold** | M, N, Le, P1, I |
+! **Daratumumab** (for myeloma) binds CD38 on all cells. Treat the reagent cells with **DTT**. That destroys Kell too, so give K-negative blood.
+**Autocontrol:** the patient's plasma with the patient's cells. Positive: autoantibody, or transfused cells with a new antibody.
+[widget:reagentpick]
+~ Never skip the history. A nurse's note about a transfusion in March can save you an hour.
+?q The AHG phase is negative, and the check cells do not react. What does this mean?
+= The test is not valid and must be repeated
+* The patient has no antibody
+* The patient has a cold antibody
+* Check cells are always negative
+: Perhaps the washing was poor, and the AHG was used up.
+
+# xm | Crossmatch
+> The last look before the blood leaves the lab.
+## What must be done before red cells
+[order] From order to bag
+Check the two names on the tube and the order
+ABO and Rh of the patient
+Antibody screen
+Compare with old records
+Crossmatch
+Label the unit, and check it again at the bedside
+: The patient's sample is good for **3 days** if there was a transfusion or pregnancy in the last 3 months. The day of the draw is day 0.
+## Two kinds
+| Kind | When | Finds |
+| **Immediate spin** or **computer** | No antibody now or ever | **ABO mistakes** only |
+| **Full (AHG)** | Antibody now **or in the past** | IgG antibodies too |
+The crossmatch uses the **patient's plasma** and the **donor's cells**.
+**Computer crossmatch:** two ABO types on file, no antibodies, and a tested computer system.
+!! A crossmatch does **not** find a wrong Rh type, does not promise that the cells will live, and cannot prevent a first antibody.
+## Who can get what?
+| Patient | Red cells | Plasma |
+| **O** | O | O, A, B, AB |
+| **A** | A, O | A, AB |
+| **B** | B, O | B, AB |
+| **AB** | AB, A, B, O | **AB** |
+! For **red cells**, type **O** is the universal donor. For **plasma**, it is type **AB**. Plasma needs no Rh match.
+[widget:compat]
+## Finding enough units
+**Units to test = units needed ÷ the part of donors without the antigen.** For anti-K, 91% are K negative. For 2 units: 2 ÷ 0.91 = 2.2, so 3.
+For two antibodies, **multiply**: Jk(a) negative 23%, K negative 91%, so 0.23 × 0.91 = 0.21.
+[widget:unitcalc]
+## Emergency
+No time: **type O red cells**, D negative for women who could have children. The doctor signs. Then do the tests as fast as you can, with a sample drawn **before** the blood is given.
+**Massive transfusion:** one blood volume in 24 hours. Red cells, plasma and platelets about 1 to 1 to 1. Watch **calcium** (citrate), temperature and clotting.
+## When the crossmatch is positive
+| Screen | Crossmatch | Think of |
+| Negative | One unit positive | The unit has a positive DAT, a rare antigen, or the wrong ABO |
+| Positive | Several positive | Alloantibody |
+| Positive, autocontrol positive | All positive | Autoantibody |
+| Negative | All positive at once | Rouleaux, wrong ABO |
+**Saline replacement** makes rouleaux disappear, and leaves real clumps.
+Keep the patient's sample and a piece of each unit for **7 days** after the transfusion.
+~ The most common cause of a deadly reaction is not a rare antibody. It is the wrong name on the tube, or the wrong bag at the bed.
+?q A patient had anti-Jk(a) in 2019. Today the screen is negative. What do you do?
+= Give Jk(a)-negative units, and do a full AHG crossmatch
+* An immediate spin crossmatch with any unit
+* A computer crossmatch
+* Give no blood at all
+: The antibody can come back within days.
+
+# dat | DAT and hemolysis
+> The question here is simple: is something already sitting on the patient's own cells?
+## Direct and indirect
+| Test | The antibody is | Sample | For |
+| **DAT** (direct) | **On the cells** in the body | EDTA cells | HDFN, transfusion reaction, autoimmune hemolysis, drugs |
+| **IAT** (indirect) | **In the plasma** | Plasma | Screen, panel, crossmatch, weak D |
+[widget:datiat]
+**EDTA** is needed, because it stops complement in the tube.
+**Polyspecific AHG** holds anti-IgG and anti-C3d. If it is positive, test each alone.
+| DAT | Think of |
+| **IgG, or IgG and C3** | Warm autoantibody, HDFN (IgG only), drug, transfusion reaction |
+| **C3 only** | Cold agglutinin disease, cold hemoglobinuria |
+## Autoimmune hemolysis
+| | Warm (70%) | Cold agglutinin | Cold hemoglobinuria |
+| **Antibody** | **IgG** | **IgM** | **IgG, two-phase** |
+| **Against** | Often Rh-like | **I** | **P** |
+| **Smear** | **Spherocytes** | Clumps | |
+| **After** | Lupus, CLL | *Mycoplasma*, lymphoma | Children, after a virus |
+| **Place** | Spleen | Liver, vessels | Vessels |
+| **Test** | Elution reacts with all cells | Titer over 64 at 4 °C | **Donath-Landsteiner** |
+[widget:aihapick]
+## Elution and adsorption
+- **Elution** takes the antibody **off** the cells, so that you can name it. Acid or heat.
+- **Adsorption** removes an autoantibody **from the plasma** with cells, so that you can see hidden alloantibodies. Use the patient's own cells only if there was **no** transfusion in 3 months.
+- **EDTA-glycine acid** or **chloroquine** cleans coated cells, so that you can type them.
+## Drugs
+| Way | Example | DAT |
+| **The drug sticks to the cell** | **Penicillin** in high doses | IgG |
+| **Complex** | Quinidine, some cephalosporins | **C3** |
+| **Autoantibody** | **Methyldopa** | IgG. Looks like a warm one |
+| **Changes the membrane** | Cephalosporins | Positive without hemolysis |
+Today the most common causes are **cefotetan, ceftriaxone** and **piperacillin**.
+!! A positive DAT alone is not a disease. Many hospital patients have one without hemolysis. Look for a low haptoglobin and a high retic count.
+[sort] DAT or IAT?
+DAT: Baby with jaundice | Suspected transfusion reaction
+IAT: Antibody screen | Weak D test | Crossmatch
+: Direct: already on the cell. Indirect: you add the antibody in the tube.
+~ With a warm autoantibody, every unit will look incompatible. Rule out alloantibodies, and give the best one slowly.
+?q The DAT shows IgG negative and C3 positive. The patient had Mycoplasma pneumonia, and blue fingers in the cold. What is it?
+= Cold agglutinin disease
+* Warm autoimmune hemolytic anemia
+* A drug effect of methyldopa
+* HDFN
+: IgM binds in the cold and leaves in the warm, but complement stays.

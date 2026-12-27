@@ -1,0 +1,370 @@
+// More question makers, and the ones that work from the glossary.
+import { rng } from './rng.js';
+import { domOf } from './topics.js';
+import { ask } from './ask.js';
+const mc = (good, bad) => [{ text: good, ok: true }, ...bad.map(t => ({ text: t, ok: false }))];
+const table = (stem, rows) => r => { const [q, a, why] = r.pick(rows); return { stem: ask(stem, q), opts: mc(a, r.shuffle([...new Set(rows.map(x => x[1]))].filter(x => x !== a)).slice(0, 3)), why }; };
+// Questions with their own wrong answers: [question, right, wrong, wrong, wrong, why]
+const asks = rows => r => { const [q, a, b, c, d, why] = r.pick(rows); return { stem: q, opts: mc(a, [b, c, d]), why }; };
+const G = (topic, diff, name, make) => ({ topic, dom: domOf(topic), diff, name, make });
+const nf = (v, d = 1) => { const x = +(+v).toFixed(d); return Math.abs(x) >= 1000 ? x.toLocaleString('en-US') : String(x); };
+
+export const EXTRA = {
+  spin: G('draw', 2, "Handling the sample", asks([
+    ["How long must a gold tube clot before you spin it?", "30 minutes", "2 minutes", "2 hours", "5 minutes", "Spin it early, and fibrin strands block the probe of the analyzer."],
+    ["How soon should most chemistry tubes be spun?", "Within 2 hours", "Within 5 minutes", "Within 8 hours", "Within a day", "Cells go on using glucose and leaking potassium."],
+    ["Which test must travel on ice?", "Ammonia", "Sodium", "Cholesterol", "Hemoglobin A1c", "Cells make ammonia in the tube at room temperature."],
+    ["Which test must be kept warm at 37 °C?", "Cold agglutinins", "Lactate", "Ammonia", "Bilirubin", "In the cold, the antibody would stick to the red cells and be lost."],
+    ["Which sample must be protected from light?", "Bilirubin", "Potassium", "Creatinine", "Glucose", "Light breaks it down."],
+    ["How often do you invert a lavender tube?", "8 to 10 times", "Not at all", "Once", "50 times", "Gently. Shaking breaks cells, and too little mixing gives clots."],
+  ])),
+  idpt: G('draw', 1, 'Patient identification', table('# What do you do?', [
+    ['The wristband name does not match the requisition', 'Do not draw. Sort it out first', 'Never correct a band yourself.'],
+    ['An outpatient has no wristband', 'Ask them to say their name and date of birth', 'Never ask "are you Mr Smith?"'],
+    ['The patient is asleep', 'Wake them and confirm who they are', ''],
+    ['A tube arrives with no label', 'Reject it', 'Never label a tube away from the patient.'],
+    ['A child is to be drawn and the parent gives the name', 'Confirm with the band and the parent', ''],
+  ])),
+  vein: G('draw', 1, "The draw itself", asks([
+    ["Which vein is the first choice in the arm?", "Median cubital", "Basilic", "Cephalic", "Femoral", "It is large, does not roll, and lies away from nerves."],
+    ["Which arm vein lies close to a nerve and an artery?", "Basilic", "Median cubital", "Cephalic", "Great saphenous", "That is why it is the last choice."],
+    ["How long may the tourniquet stay on?", "1 minute", "5 minutes", "10 seconds", "3 minutes", "Longer, and proteins and cells get more concentrated."],
+    ["The patient feels a shooting pain down the arm. What do you do?", "Take the needle out", "Move the needle", "Tighten the band", "Finish quickly", "You may have touched a nerve."],
+    ["At which angle does the needle go in?", "15 to 30 degrees", "45 to 60 degrees", "75 to 90 degrees", "0 to 5 degrees", "With the bevel up."],
+    ["How deep may a heel stick go in a newborn?", "2 mm", "5 mm", "1 cm", "8 mm", "The bone is close."],
+    ["You have missed the vein twice. What is next?", "Ask someone else to try", "Try a third time", "Use an artery", "Draw above the drip", "Two tries for each person is the usual rule."],
+  ])),
+  calib: G('qc', 2, "Calibration and control", asks([
+    ["What does a calibrator do?", "It sets the scale of the test", "It checks the scale of the test", "It cleans the probe of the analyzer", "It replaces a missing control", "A control checks it afterward."],
+    ["What is accuracy?", "Closeness to the true value", "Closeness of repeated results", "The smallest amount found", "The time to a result", "Closeness of repeated results is precision."],
+    ["Which number describes precision best?", "Coefficient of variation", "Mean of the controls", "Reference range", "Dilution factor", "SD ÷ mean × 100."],
+    ["What does proficiency testing compare?", "Your laboratory with others", "Today with yesterday", "Two technicians", "Two patients", "Unknown samples come from outside, usually three times a year."],
+    ["What does a delta check compare?", "A patient's result with the last one", "A control with its mean", "Two lots of reagent", "Two analyzers", "A big jump may mean the wrong sample."],
+    ["A new lot of reagent arrives. What must you do before you use it for patients?", "Test it against the old lot", "Mix it with the old lot", "Wait for one week", "Change the reference range", "And run controls."],
+  ])),
+  clia: G('stats', 2, "Rules and oversight", asks([
+    ["Which US law sets the rules for testing human samples?", "CLIA", "HIPAA", "OSHA", "FERPA", "HIPAA protects health information, and OSHA protects workers."],
+    ["Which agency sets the bloodborne pathogens standard?", "OSHA", "CLSI", "NAACLS", "AABB", "It covers gloves, sharps, hepatitis B vaccine and training."],
+    ["Which law protects the privacy of a patient's results?", "HIPAA", "CLIA", "RACE", "NFPA", "Share results only with people who need them for care."],
+    ["What is a waived test?", "A simple test with little risk of error", "A test that costs nothing", "A test without any controls", "A test that needs a pathologist", "Glucose meters and urine strips are examples. Follow the instructions exactly."],
+    ["How long are blood bank records of donors and recipients kept, at least?", "10 years", "2 years", "6 months", "1 year", "Most other test records are kept for 2 years."],
+    ["Which body accredits blood banks?", "AABB", "NAACLS", "CLSI", "NFPA", "NAACLS accredits schools, and CLSI writes standards."],
+  ])),
+  lis: G('stats', 1, 'Words of the laboratory computer', table('# What is it called?', [
+    ['The time from the order, or from the arrival of the sample, to the result.', 'Turnaround time', 'Emergency departments watch it closely.'],
+    ['A result so far from normal that somebody must be phoned.', 'A critical value', 'Read it back, and record who you told.'],
+    ['Results that fit the rules go out without a person looking at them.', 'Autoverification', 'All others wait for a technologist.'],
+    ['Today\u2019s result is compared with the last one of the same patient.', 'A delta check', 'A big jump may mean the wrong sample.'],
+    ['Further tests are added by a rule, such as a free T4 when the TSH is abnormal.', 'Reflex testing', ''],
+    ['The computer program that holds orders, samples and results.', 'The LIS', 'Laboratory information system.'],
+  ])),
+  unitconv: G('math', 2, "Change the units", asks([
+    ["A glucose is 90 mg/dL. What is that in mmol/L?", "5.0", "1,620", "0.9", "50", "Divide by 18."],
+    ["A creatinine is 1.0 mg/dL. What is that in µmol/L?", "88.4", "18", "10", "0.113", "Multiply by 88.4."],
+    ["What is 37 °C in Fahrenheit?", "98.6 °F", "66.6 °F", "69 °F", "101.4 °F", "37 × 1.8 + 32."],
+    ["What is 101.3 °F in Celsius?", "38.5 °C", "39.5 °C", "37.5 °C", "56.3 °C", "(101.3 - 32) ÷ 1.8."],
+    ["How many milligrams per deciliter are 2 g/L?", "200", "20", "2,000", "0.2", "2,000 mg in 10 dL."],
+    ["How many microliters are 0.25 mL?", "250", "25", "2,500", "2.5", "1 mL is 1,000 µL."],
+    ["A calcium is 10 mg/dL (atomic weight 40, charge 2). What is that in mEq/L?", "5", "2.5", "10", "20", "10 mg/dL is 100 mg/L. 100 ÷ 40 × 2 = 5."],
+    ["How many nanograms are 3 µg?", "3,000", "300", "0.003", "30", "Each step from micro to nano is 1,000."],
+  ])),
+  molar: G('math', 3, 'Molarity', r => { const mw = r.pick([58.4, 40, 36.5, 180, 74.5]), m = r.pick([0.1, 0.5, 1, 2]), v = r.pick([250, 500, 1000]); const g = mw * m * v / 1000;
+    return { stem: `A compound has a molecular weight of ${nf(mw, 1)}. How many grams make ${v} mL of a ${nf(m, 1)} M solution?`, opts: mc(nf(g, 2) + ' g', [nf(g * 1000, 0) + ' g', nf(g * v / 100, 2) + ' g', nf(g / 4, 2) + ' g']), why: `Grams = molecular weight \u00d7 molarity \u00d7 liters = ${nf(mw, 1)} \u00d7 ${nf(m, 1)} \u00d7 ${nf(v / 1000, 3)} = ${nf(g, 2)} g.` }; }),
+  prot: G('prot', 2, 'Proteins', table('# What does it mean?', [
+    ['Albumin low, globulins high, a bridge between beta and gamma', 'Cirrhosis', ''],
+    ['A sharp tall spike in the gamma region', 'A monoclonal protein: myeloma', 'Follow with immunofixation.'],
+    ['A broad rise through the whole gamma region', 'Chronic inflammation', 'Polyclonal.'],
+    ['Almost no alpha-1 band', 'Alpha-1 antitrypsin deficiency', 'Lung and liver disease.'],
+    ['Albumin very low with heavy proteinuria', 'Nephrotic syndrome', ''],
+    ['A raised C-reactive protein within hours', 'Acute inflammation', 'An acute phase reactant.'],
+  ])),
+  aag: G('prot', 2, 'Albumin and the gap', r => { const tp = +(r.int(55, 95) / 10).toFixed(1), alb = +(r.int(20, 48) / 10).toFixed(1); const g = tp - alb;
+    return { stem: `Total protein ${nf(tp, 1)} g/dL with an albumin of ${nf(alb, 1)} g/dL. What is the globulin, and what does it suggest?`, opts: mc(`${nf(g, 1)} g/dL, ${g > 3.5 ? 'high: inflammation or a monoclonal protein' : g < 2 ? 'low: look at the immune system' : 'normal'}`, [`${nf(tp + alb, 1)} g/dL, high`, `${nf(alb / tp, 2)} g/dL, low`, `${nf(alb, 1)} g/dL, the same as the albumin`]), why: `Globulin = total protein - albumin = ${nf(tp, 1)} - ${nf(alb, 1)} = ${nf(g, 1)}. Normal is 2.0 to 3.5, and the A/G ratio is normally over 1.` }; }),
+  hormone: G('endo', 2, "Hormones", asks([
+    ["Cortisol is high and ACTH is low. Where is the problem?", "In the adrenal gland", "In the pituitary", "In the lung", "In the hypothalamus", "The gland works on its own and switches ACTH off."],
+    ["Cortisol and ACTH are both high, and a high dose of dexamethasone lowers cortisol by half. What is it?", "A pituitary tumor", "An adrenal tumor", "A lung tumor", "Addison disease", "Cushing disease. A tumor elsewhere that makes ACTH does not listen."],
+    ["Cortisol is low and ACTH is very high. What is it?", "Addison disease", "Cushing disease", "Conn syndrome", "Pituitary failure", "The adrenal gland itself has failed."],
+    ["When is cortisol normally highest?", "Early morning", "Midnight", "After dinner", "Afternoon", "It is lowest around midnight."],
+    ["Which test is first when acromegaly is suspected?", "IGF-1", "Cortisol", "TSH", "Prolactin", "Growth hormone itself jumps up and down all day."],
+    ["Which hormone is high in primary hypothyroidism?", "TSH", "Free T4", "Calcitonin", "Cortisol", "The pituitary shouts at a gland that does not answer."],
+    ["Metanephrines in plasma are high. Which tumor do you think of?", "Pheochromocytoma", "Insulinoma", "Prolactinoma", "Thyroid cancer", "It makes adrenaline and causes attacks of high blood pressure."],
+  ])),
+  preg: G('endo', 2, "Pregnancy tests", asks([
+    ["Which part of hCG do pregnancy tests look for?", "The beta subunit", "The alpha subunit", "The sugar chain", "The whole placenta", "The alpha subunit is the same in LH, FSH and TSH."],
+    ["How fast does hCG rise in early pregnancy?", "It doubles in about 2 days", "It doubles in about 2 weeks", "It triples in 1 hour", "It stays level", "A slow rise can mean a pregnancy outside the womb."],
+    ["hCG is extremely high and the ultrasound shows no baby. What do you think of?", "A molar pregnancy", "Twins", "A false negative", "Menopause", "It is also a tumor marker."],
+    ["A urine test is negative in a woman who is clearly pregnant with a very high hCG. Why?", "Hook effect", "Low temperature", "Vitamin C", "Old antibodies", "Too much antigen for the two antibodies. Dilute and repeat."],
+    ["Which marker is high in the mother's blood when the baby has an open spine?", "AFP", "CEA", "PSA", "CA 125", "Alpha-fetoprotein leaks into the fluid and then into her blood."],
+  ])),
+  absc: G('absc', 2, 'The antibody screen', table('# What do you do or think?', [
+    ['The screen is negative and the patient has no history', 'An immediate spin or electronic crossmatch is enough', ''],
+    ['The screen is positive in all three cells at every phase, and the autocontrol is positive', 'An autoantibody: think warm autoimmune hemolysis', ''],
+    ['The screen is positive only in the cold, and the autocontrol is positive', 'A cold autoantibody, often harmless', 'Prewarm, or use a cold panel.'],
+    ['One screen cell reacts at antiglobulin only', 'A single alloantibody: run a panel', ''],
+    ['The panel shows no clear pattern and many cells react', 'Several antibodies, or a high-frequency antigen', 'Use selected cells.'],
+    ['The crossmatch is incompatible but the screen is negative', 'An antibody against a low-frequency antigen on the donor cell', ''],
+  ])),
+  ruleout: G('absc', 3, 'Rule out', r => { const AB = ['K', 'Jk(a)', 'Fy(a)', 'E', 'M', 'S'], a = r.pick(AB);
+    return { stem: `On a panel, a cell that is positive for ${a} does **not** react. What may you conclude?`, opts: mc(`Anti-${a} can be ruled out`, [`Anti-${a} must be the antibody`, 'The panel must be repeated', 'Nothing can be ruled out from one cell']), why: `A **non-reacting** cell rules out every antigen it carries. Reacting cells narrow it down, and three positive and three negative cells are needed before an antibody can be named.` }; }),
+  dose: G('bgs', 2, "Dosage", asks([
+    ["Cells that are Jk(a+b-) react 2+, and cells that are Jk(a+b+) react 1+. What is this called?", "Dosage", "Prozone", "Rouleaux", "Neutralization", "A double dose of the antigen reacts more strongly."],
+    ["Which system does **not** usually show dosage?", "ABO", "Kidd", "Duffy", "MNS", "Rh antigens, except D, show it as well."],
+    ["Which cell is best for ruling out anti-Fy(a)?", "Fy(a+b-)", "Fy(a+b+)", "Fy(a-b+)", "Fy(a-b-)", "A double dose. A weak antibody could miss the single dose."],
+    ["A weak anti-Jk(a) was missed on the screen. What is the most likely reason?", "The screen cell was Jk(a+b+)", "The screen cell was Jk(a+b-)", "The screen cell was type O", "The screen was read with AHG", "It had only a single dose."],
+  ])),
+  weakd: G('rh', 2, 'Weak D', table('#: what is right?', [
+    ['A donor unit types D negative at immediate spin', 'Test for weak D before calling it D negative', 'Donors must be weak D tested.'],
+    ['A patient types D negative at immediate spin', 'Report D negative and give D negative blood', 'Patients need no weak D test.'],
+    ['A pregnant woman types weak D', 'Follow the laboratory\u2019s policy, and the RHD genotype if available', ''],
+    ['A newborn of an Rh negative mother types weak D', 'The baby is D positive: the mother needs RhIG', ''],
+  ])),
+  hdfnq: G('hdfn', 2, "Disease of the newborn", asks([
+    ["Which is the most common cause of mild disease in a first baby?", "ABO difference", "Anti-D", "Anti-K", "Anti-M", "A type O mother makes IgG anti-A,B without any earlier contact."],
+    ["Which antibody causes the most severe disease?", "Anti-D", "Anti-Le(a)", "Anti-I", "Anti-P1", "The others are IgM, so they do not cross the placenta."],
+    ["Which antibody also stops the baby's marrow?", "Anti-K", "Anti-E", "Anti-Fy(a)", "Anti-c", "So the baby has few reticulocytes for its anemia."],
+    ["When does a D negative mother get RhIG?", "At 28 weeks and after birth", "At 12 weeks and after birth", "Only after the second baby", "Every week from the start", "After birth within 72 hours, if the baby is D positive."],
+    ["Which test do you run on cord blood when the mother is type O?", "ABO, Rh and DAT", "ABO, reverse type", "Antibody panel", "Cold agglutinin titer", "Babies have no own anti-A or anti-B, so a reverse type is of no use."],
+    ["A rosette test is positive. What comes next?", "Kleihauer-Betke or flow cytometry", "A second rosette test", "An antibody panel", "An eluate of the mother's cells", "The rosette test only says yes or no."],
+  ])),
+  qcbb: G('xm', 2, "Blood bank practice", asks([
+    ["Within how long must a unit be transfused once it has been started?", "4 hours", "1 hour", "8 hours", "24 hours", "Bacteria grow in warm blood."],
+    ["Which fluid may run in the same line as blood?", "Normal saline", "Ringer's lactate", "5% dextrose", "Sterile water", "Calcium makes clots, and dextrose and water break red cells."],
+    ["Who checks the patient and the unit at the bedside?", "Two trained people, or one with a scanner", "The patient alone", "The blood bank by phone", "Any visitor", "It is the last barrier against a mix-up."],
+    ["How long is a crossmatch sample good if the patient was transfused last month?", "3 days", "7 days", "14 days", "30 days", "The day of the draw is day 0."],
+    ["How long after a transfusion are the samples of patient and donor kept, at least?", "7 days", "1 day", "1 year", "6 hours", "They are needed if a reaction follows."],
+    ["A unit has clots and a purple color. What do you do?", "Do not issue it", "Issue it at once", "Filter and issue it", "Warm it and issue it", "Think of bacteria. Quarantine it and tell the supplier."],
+  ])),
+  compl: G('imm', 2, 'Complement', table('# Which pathway or piece?', [
+    ['Started by an antibody bound to an antigen', 'The classical pathway', 'C1 binds IgM or two IgG.'],
+    ['Started by the surface of the organism itself', 'The alternative pathway', ''],
+    ['Started by sugars on the organism', 'The lectin pathway', ''],
+    ['The step where all three pathways meet', 'C3', ''],
+    ['The piece that punches the hole', 'The membrane attack complex, C5 to C9', ''],
+    ['The pieces that call white cells in and cause histamine release', 'C3a and C5a, the anaphylatoxins', ''],
+    ['What a low C3 and C4 in lupus mean', 'Complement is being used up', ''],
+  ])),
+  cellimm: G('imm', 2, 'Cells of the immune system', table('# Which cell?', [
+    ['Kills a cell that has lost its MHC class I', 'The natural killer cell', 'No prior exposure needed.'],
+    ['Presents antigen and starts the whole response', 'The dendritic cell', ''],
+    ['Carries CD8 and kills infected cells', 'The cytotoxic T cell', ''],
+    ['Carries CD4 and directs the others', 'The helper T cell', ''],
+    ['Keeps the response from turning on the body', 'The regulatory T cell', ''],
+    ['Matures in the thymus', 'The T cell', 'B cells mature in the marrow.'],
+  ])),
+  flow: G('imm', 2, "Flow cytometry", asks([
+    ["Which marker is on all mature T cells?", "CD3", "CD19", "CD34", "CD14", "CD19 is for B cells, CD34 for blasts, and CD14 for monocytes."],
+    ["Which marker is on B cells?", "CD19", "CD3", "CD4", "CD61", "CD20 as well."],
+    ["Which marker is on stem cells and many blasts?", "CD34", "CD8", "CD16", "CD41", "It is also counted before a stem cell collection."],
+    ["What does forward scatter tell you about a cell?", "Its size", "Its granules", "Its DNA", "Its age", "Side scatter tells you about the granules."],
+    ["Which CD4 count, or lower, defines AIDS?", "200 per µL", "500 per µL", "1,000 per µL", "50 per µL", "Without treatment, infections of weak people begin here."],
+    ["All B cells of a patient make kappa and none make lambda. What does it suggest?", "A clone of B cells", "A viral infection", "An allergy", "A normal result", "Normally about two in three make kappa."],
+    ["Which two markers are missing on the cells in PNH?", "CD55 and CD59", "CD3 and CD4", "CD19 and CD20", "CD10 and CD34", "They protect cells from complement."],
+  ])),
+  wbenq: G('wben', 2, 'Reactive or malignant?', table('# Reactive or malignant?', [
+    ['Large lymphocytes that hug the red cells, in a teenager with a sore throat', 'Reactive', 'Infectious mononucleosis.'],
+    ['Blasts with Auer rods', 'Malignant', ''],
+    ['Many bands and metamyelocytes with toxic granulation, in sepsis', 'Reactive', 'A left shift, not leukemia.'],
+    ['Smudge cells with small mature lymphocytes in an older patient', 'Malignant', 'CLL.'],
+    ['Plasma cells with a flame-red edge in the marrow', 'Malignant', 'Myeloma.'],
+    ['A WBC of 40 with mostly mature neutrophils and a **high** LAP', 'Reactive', 'A leukemoid reaction. CML has a low LAP.'],
+    ['Clumped platelets counted as white cells by the analyzer', 'Neither: an artifact', 'Look at the smear.'],
+    ['Nucleated red cells counted as white cells', 'Neither: an artifact, so correct the count', 'The analyzer cannot tell them apart.'],
+  ])),
+  stainq: G('wben', 2, 'Special stains', table('What does # stain?', [
+    ['myeloperoxidase', 'Myeloid blasts', 'Positive in AML, negative in ALL.'],
+    ['Sudan black B', 'Myeloid blasts, like peroxidase', ''],
+    ['periodic acid-Schiff', 'Lymphoblasts, in blocks', ''],
+    ['nonspecific esterase', 'Monocytes', 'Blocked by fluoride.'],
+    ['leukocyte alkaline phosphatase', 'Mature neutrophils', 'Low in CML, high in a leukemoid reaction.'],
+    ['Prussian blue', 'Iron, and ringed sideroblasts', ''],
+  ])),
+  esrq: G('heme', 2, "The ESR and the marrow", asks([
+    ["What makes red cells sink fastest in an ESR tube?", "High fibrinogen", "High hemoglobin", "Sickle cells", "Low temperature", "It makes them stack. Sickle cells and many red cells slow it down."],
+    ["The ESR tube leaned to one side. What happens?", "The ESR is falsely high", "The ESR is falsely low", "The ESR is unchanged", "The blood clots", "Even 3 degrees can add 30%."],
+    ["What is a normal myeloid to erythroid ratio?", "3 to 1", "1 to 3", "10 to 1", "1 to 10", "Three white precursors to one red."],
+    ["No marrow comes out of the needle. What do you call this, and what is a common cause?", "Dry tap: fibrosis", "Dry tap: iron deficiency", "Wet tap: infection", "Wet tap: dehydration", "Hairy cell leukemia and a packed marrow do it too."],
+    ["In which disease is the ESR close to zero?", "Polycythemia vera", "Multiple myeloma", "Rheumatoid arthritis", "Severe infection", "So many red cells get in each other's way."],
+    ["Where is a marrow sample usually taken in an adult?", "Back of the hip bone", "Thigh bone", "Shin bone", "Forearm", "The posterior iliac crest."],
+  ])),
+  hemolq: G('heme', 2, 'Signs of hemolysis', table('# What does it show?', [
+    ['A low haptoglobin', 'Hemolysis inside the vessels', 'It mops up free hemoglobin and is used up.'],
+    ['A high indirect bilirubin with a high LD', 'Red cells breaking down', ''],
+    ['Hemoglobin in the urine with no red cells', 'Hemolysis inside the vessels', ''],
+    ['A positive direct antiglobulin test', 'An immune cause', ''],
+    ['A high reticulocyte count', 'The marrow is answering', ''],
+    ['Hemosiderin in the urine a week later', 'Hemolysis that has been going on for days', ''],
+  ])),
+  pnhq: G('macro', 2, 'Membrane and enzyme defects', table('# Which disorder?', [
+    ['Spherocytes with a negative DAT and a raised MCHC', 'Hereditary spherocytosis', 'Spectrin and ankyrin.'],
+    ['Bite cells and Heinz bodies after an antimalarial', 'G6PD deficiency', 'X-linked.'],
+    ['A chronic hemolysis with no spherocytes and 2,3-DPG raised', 'Pyruvate kinase deficiency', ''],
+    ['Hemoglobin in the urine first thing in the morning, with clots', 'Paroxysmal nocturnal hemoglobinuria', 'CD55 and CD59 are missing. Flow cytometry tells.'],
+    ['Target cells with HbC crystals in people of West African descent', 'HbC disease', ''],
+  ])),
+  thalq: G('hgb', 3, 'Thalassemia', table('# What is it?', [
+    ['One alpha gene missing', 'A silent carrier', 'No signs at all.'],
+    ['Two alpha genes missing', 'Alpha thalassemia trait', 'A mild microcytic anemia.'],
+    ['Three alpha genes missing', 'HbH disease', 'Beta-4 tetramers.'],
+    ['All four alpha genes missing', 'Hydrops fetalis', 'Hb Bart, and the baby does not survive.'],
+    ['A raised HbA2 with a very low MCV and a normal ferritin', 'Beta thalassemia minor', ''],
+    ['A transfusion-dependent child with HbF over 90%', 'Beta thalassemia major', ''],
+  ])),
+  pltfn: G('plts', 2, 'Platelet counts', table('# What is it?', [
+    ['A count under 150', 'Thrombocytopenia', 'Bleeding usually starts under 50, and badly under 20.'],
+    ['A count over 450 after surgery or in iron deficiency', 'A reactive thrombocytosis', ''],
+    ['A count over 450 with JAK2 and large clumped platelets', 'Essential thrombocythemia', ''],
+    ['A count that rises after the spleen is removed', 'Normal: the spleen holds a third of them', ''],
+    ['Platelet antibodies after a transfusion, a week later', 'Post-transfusion purpura', ''],
+    ['A low count with a normal smear and a well child after a virus', 'Immune thrombocytopenia', ''],
+  ])),
+  antico: G('coag', 2, 'Anticoagulants', table('# Which drug and which test?', [
+    ['Followed with the INR', 'Warfarin', 'It blocks factors II, VII, IX and X.'],
+    ['Followed with the aPTT or anti-Xa', 'Unfractionated heparin', ''],
+    ['Needs no routine monitoring, and anti-Xa if any', 'Low molecular weight heparin', ''],
+    ['A direct oral anti-Xa drug that most tests do not see', 'Apixaban or rivaroxaban', 'It can still make the PT look long.'],
+    ['A direct thrombin inhibitor', 'Dabigatran or argatroban', 'It lengthens the thrombin time.'],
+    ['Reverses warfarin', 'Vitamin K and prothrombin complex', ''],
+  ])),
+  thromb: G('bleed', 2, 'Clotting too much', table('# Which cause?', [
+    ['The commonest inherited cause in people of European descent', 'Factor V Leiden', 'Activated protein C cannot cut factor V.'],
+    ['A long aPTT that does not correct, with clots, not bleeding', 'Lupus anticoagulant', ''],
+    ['A clot after starting warfarin, with skin necrosis', 'Protein C deficiency', ''],
+    ['A mutation in the prothrombin gene', 'Prothrombin G20210A', ''],
+    ['A high homocysteine', 'A risk for clots, often from folate or B12 lack', ''],
+    ['A falling platelet count on heparin, with a new clot', 'Heparin-induced thrombocytopenia', ''],
+  ])),
+  carbmet: G('carb', 2, "Glucose at the bench", asks([
+    ["Which tube keeps glucose stable for hours?", "Gray", "Lavender", "Light blue", "Red", "Fluoride stops glycolysis."],
+    ["How much glucose is lost each hour in an unspun tube at room temperature?", "5 to 7%", "0.5 to 1%", "20 to 25%", "50%", "More if there are many white cells or bacteria."],
+    ["Which time does HbA1c reflect?", "2 to 3 months", "2 to 3 weeks", "2 to 3 days", "2 to 3 years", "The life of a red cell is 120 days."],
+    ["Which time does fructosamine reflect?", "2 to 3 weeks", "2 to 3 months", "2 to 3 days", "2 to 3 hours", "It is sugar on albumin, which lives about 20 days."],
+    ["Which test shows how much insulin the body still makes?", "C-peptide", "HbA1c", "Fructosamine", "Glucagon", "Injected insulin has no C-peptide."],
+    ["Compared with venous plasma, what is the glucose in whole blood?", "10 to 15% lower", "10 to 15% higher", "Half", "The same", "Red cells hold less water. Most meters correct for it."],
+    ["Which enzyme is the most specific for glucose in the hexokinase method?", "G6PD", "Amylase", "Lipase", "Urease", "The second step uses G6PD and measures NADPH at 340 nm."],
+  ])),
+  lipidq: G('lipid', 2, "Lipids", asks([
+    ["Which lipoprotein takes cholesterol back to the liver?", "HDL", "LDL", "VLDL", "Chylomicron", "The higher it is, the better."],
+    ["Which lipoprotein carries fat from a meal?", "Chylomicron", "HDL", "LDL", "Lp(a)", "It floats on top of a tube after a night in the cold."],
+    ["Which protein belongs to LDL?", "Apo B-100", "Apo A-I", "Apo E only", "Albumin", "Apo A-I belongs to HDL."],
+    ["Above which triglyceride is the Friedewald formula wrong?", "400 mg/dL", "150 mg/dL", "200 mg/dL", "1,000 mg/dL", "Then measure LDL directly."],
+    ["Which result changes most after a meal?", "Triglycerides", "HDL", "Total cholesterol", "LDL, measured directly", "That is why some panels need 9 to 12 hours of fasting."],
+    ["Which enzyme starts the usual cholesterol test?", "Cholesterol esterase", "Urease", "Hexokinase", "Lactate dehydrogenase", "It frees cholesterol from its fatty acid. Cholesterol oxidase follows."],
+  ])),
+  enzkin: G('enz', 3, "Enzyme methods", asks([
+    ["At which wavelength do you follow NADH?", "340 nm", "540 nm", "280 nm", "650 nm", "NAD does not absorb there."],
+    ["What is one international unit of an enzyme?", "1 µmol of substrate per minute", "1 mg of enzyme per liter", "1 mL of serum per minute", "1 mmol of substrate per hour", "Activity, not weight."],
+    ["Which hemolyzed result is changed the most?", "LD", "ALP", "GGT", "Amylase", "Red cells hold about 150 times more than plasma."],
+    ["The absorbance falls very fast and then stays flat from the first reading. What do you do?", "Dilute the sample and repeat", "Report the low result", "Warm the sample", "Add more serum", "The substrate ran out, so the enzyme is far too high for the test."],
+    ["CK is high for years in a healthy woman, and troponin is normal. What could it be?", "Macro-CK", "A heart attack", "A stroke", "Hemolysis", "CK bound to an antibody. It is harmless."],
+    ["Why does EDTA plasma give a falsely low ALP?", "It binds zinc and magnesium", "It binds the substrate", "It breaks red cells", "It adds potassium", "ALP needs both metals."],
+    ["In zero-order kinetics, on what does the rate depend?", "The enzyme alone", "The substrate alone", "The color of the dye", "The age of the patient", "There is so much substrate that every enzyme is busy."],
+  ])),
+  tumor: G('card', 2, 'Tumor markers', table('Which marker goes with #?', [
+    ['prostate cancer', 'PSA', 'Rises with age and with any handling of the gland.'],
+    ['ovarian cancer', 'CA-125', ''],
+    ['pancreatic cancer', 'CA 19-9', ''],
+    ['colon cancer, followed after surgery', 'CEA', ''],
+    ['liver cancer, and some testicular tumors', 'AFP', ''],
+    ['medullary thyroid cancer', 'Calcitonin', ''],
+    ['a pheochromocytoma', 'Metanephrines', ''],
+  ])),
+  renal: G('nitro', 2, "Kidney tests", asks([
+    ["Which marker does not depend on muscle?", "Cystatin C", "Creatinine", "Creatine", "Myoglobin", "Useful in very thin or very muscular people."],
+    ["What goes into the 2021 formula for eGFR?", "Creatinine, age and sex", "Urea, height and weight", "Creatinine, race and age", "Albumin, sex and height", "Race was taken out."],
+    ["Which is an early sign of kidney damage from diabetes?", "Albumin in urine", "High potassium", "High BUN", "Waxy casts", "Use the albumin to creatinine ratio."],
+    ["Which urine does **not** belong in a 24-hour collection?", "The first one on day 1", "The first one on day 2", "The one at noon", "The one at midnight", "It was made before the clock started."],
+    ["What raises BUN but not creatinine?", "Bleeding into the gut", "A blocked ureter", "Loss of both kidneys", "Muscle injury", "The blood is digested like a large meal of protein."],
+    ["Which reaction is the classic test for creatinine?", "Jaffe", "Biuret", "Trinder", "Jendrassik-Grof", "With alkaline picrate. Biuret is for protein, and Jendrassik-Grof for bilirubin."],
+  ])),
+  dipmic: G('uachem', 2, 'Urine chemistry', table('# What does it mean?', [
+    ['A specific gravity fixed at 1.010 in every sample', 'The kidney cannot concentrate or dilute', 'Isosthenuria.'],
+    ['A specific gravity over 1.035', 'Radiographic dye or dextran', 'Higher than the kidney can make.'],
+    ['Urine that turns black on standing', 'Alkaptonuria, or melanin', ''],
+    ['Urine that smells of maple syrup', 'Maple syrup urine disease', ''],
+    ['A dark yellow foam that will not settle', 'Bilirubin', 'Protein foams white.'],
+    ['Red urine with a clear plasma and no cells', 'Myoglobin', 'Hemoglobin makes the plasma pink.'],
+  ])),
+  uasq: G('uamic', 2, "Counting the sediment", asks([
+    ["Under which lens do you count casts?", "Low power (10×)", "High power (40×)", "Oil (100×)", "No lens", "Look near the edges, in dim light."],
+    ["Under which lens do you count red and white cells?", "High power (40×)", "Low power (10×)", "Oil (100×)", "No lens", "Average ten fields."],
+    ["How many red cells in a high power field are still normal?", "0 to 3", "5 to 10", "10 to 20", "Over 20", "For white cells, up to 5."],
+    ["What happens to casts in old, alkaline urine?", "They dissolve", "They grow", "They turn red", "They become crystals", "Look within two hours."],
+    ["White sand in an alkaline urine goes away with acetic acid. What was it?", "Amorphous phosphates", "Amorphous urates", "Bacteria", "Mucus", "Urates go away when you warm them."],
+    ["Which sample is best for a routine urinalysis?", "First morning", "After lunch", "After a liter of water", "24-hour", "It is the most concentrated."],
+    ["Many squamous cells are seen. What do they tell you?", "The sample was not a clean catch", "The kidney is damaged", "The bladder has a tumor", "The urine is too old", "They come from the skin."],
+  ])),
+  fluidq: G('fluid', 2, "Other fluids", asks([
+    ["A pleural fluid has much triglyceride and looks like milk. What is it?", "Chylous effusion", "Pus", "Transudate", "Old blood", "A lymph vessel leaks."],
+    ["Which count in belly fluid, or more, points to infection in cirrhosis?", "250 neutrophils per µL", "10 lymphocytes per µL", "50 red cells per µL", "25 neutrophils per µL", "Spontaneous bacterial peritonitis."],
+    ["How soon after collection should semen be examined?", "Within 1 hour", "Within 1 day", "Within 6 hours", "Within 5 minutes", "Let it turn liquid first, at 37 °C or room temperature."],
+    ["What is the lower limit of normal for sperm, per mL?", "15 million", "1 million", "150 million", "500,000", "The newest WHO manual says 16 million."],
+    ["Pleural fluid has a very high amylase. What do you think of?", "Pancreatitis", "Heart failure", "Cirrhosis", "Asthma", "A torn esophagus can do it too."],
+    ["Which test on amniotic fluid shows if the lungs are ready?", "L/S ratio", "Glucose", "AFP", "Fern test", "Lecithin to sphingomyelin, 2 or more. The fern test shows a broken sac."],
+    ["What makes healthy joint fluid stringy?", "Hyaluronic acid", "Fibrinogen", "Uric acid", "Mucus", "It gets thin in arthritis."],
+  ])),
+  gramq: G('mspec', 2, "The Gram stain", asks([
+    ["Which step is the most critical?", "Decolorizer", "Crystal violet", "Iodine", "Safranin", "A few seconds too long, and gram positives look pink."],
+    ["What does iodine do?", "It fixes the violet dye in the wall", "It washes the slide", "It colors gram negatives", "It kills spores", "It is the mordant."],
+    ["Why do gram positives stay violet?", "Thick peptidoglycan", "Outer membrane", "Waxy lipids", "No wall", "The wall shrinks in alcohol and traps the dye."],
+    ["Which germ does **not** show up on a Gram stain?", "*Mycoplasma pneumoniae*", "*Escherichia coli*", "*Staphylococcus aureus*", "*Clostridium perfringens*", "It has no wall at all."],
+    ["Known *E. coli* on the control slide looks violet. What went wrong?", "Too little decolorizer", "Too much decolorizer", "No crystal violet", "Too much safranin", "Repeat it, and do not report patients."],
+    ["Known *S. aureus* on the control slide looks pink. What went wrong?", "Too much decolorizer", "Too little decolorizer", "No safranin", "Too much iodine", "An old culture or a slide that was too hot can do it too."],
+  ])),
+  colony: G('gpc', 2, 'Colonies and smells', table('# Which organism?', [
+    ['Green pigment and a grape smell', '*Pseudomonas aeruginosa*', ''],
+    ['Swarming over the plate with a burnt chocolate smell', '*Proteus*', ''],
+    ['Sticky, stringy colonies on MacConkey', '*Klebsiella*', ''],
+    ['A green metallic sheen on EMB', '*E. coli*', ''],
+    ['Golden colonies with clear hemolysis', '*S. aureus*', ''],
+    ['Colonies with a dip in the middle, alpha hemolytic', '*S. pneumoniae*', 'They autolyse.'],
+  ])),
+  bldcx: G('mspec', 2, "Blood cultures", asks([
+    ["How much blood does an adult give for one set?", "20 mL", "2 mL", "5 mL", "100 mL", "Too little blood is the main reason for a missed infection."],
+    ["How many sets are usual?", "2 to 3", "1", "6 to 8", "10", "From different veins."],
+    ["When do you draw them?", "Before the antibiotic", "After the antibiotic", "Once the fever is gone", "At noon", "Even one dose can hide the germ."],
+    ["What cleans the skin best?", "Chlorhexidine in alcohol", "Soap alone", "Saline", "Hydrogen peroxide", "Let it dry for 30 seconds."],
+    ["One of four bottles grows a coagulase-negative staph after 40 hours. What is likely?", "Skin contamination", "Endocarditis", "Meningitis", "A mix-up of patients", "The same germ in several bottles would be different."],
+    ["A bottle flags positive. What is the first step?", "Gram stain and phone call", "Wait for the culture", "Discard it", "Put it back", "It is a critical result."],
+    ["How long are bottles usually kept?", "5 days", "1 day", "14 days", "30 days", "Automated systems find most germs in two."],
+  ])),
+  resist: G('ast', 3, 'Resistance', table('# Which mechanism or term?', [
+    ['The gene behind MRSA', 'mecA, making PBP2a', ''],
+    ['An enzyme that breaks many beta-lactams, found in *Klebsiella*', 'ESBL', ''],
+    ['An enzyme that breaks even the carbapenems', 'Carbapenemase, such as KPC', ''],
+    ['Resistance to vancomycin in *Enterococcus*', 'VRE, from vanA or vanB', ''],
+    ['Resistance that appears only when the drug is present', 'Inducible, as with the D-zone test', ''],
+    ['A gradient strip that gives an MIC', 'The Etest', ''],
+  ])),
+  virq: G('infser', 2, "Viruses and molecular tests", asks([
+    ["Which test shows if HIV treatment works?", "Viral load", "Antibody screen", "Western blot", "CD8 count", "The goal is \"not detected\"."],
+    ["Why is antibody testing no use for HIV in a newborn?", "It finds the mother's IgG", "Babies have no blood type", "The virus is too small", "The test needs 10 mL", "Test the baby for HIV RNA or DNA."],
+    ["What does PCR do?", "Copies a piece of DNA", "Cuts proteins", "Counts cells", "Grows a virus", "Each cycle doubles it."],
+    ["Which test is now usual for *Chlamydia trachomatis*?", "NAAT", "Culture on blood agar", "Gram stain", "Latex test", "Urine or a swab will do."],
+    ["Which control shows that a PCR was not blocked by the sample?", "Internal control", "Negative control", "Blank", "Calibrator", "If it fails, the result is not valid."],
+    ["Why can PCR stay positive after a cure?", "It finds dead germs too", "It makes new germs", "The virus hides in the tube", "The test wears out", "Do not use it as a test of cure too early."],
+    ["What are the three steps of a PCR cycle?", "Denature, anneal, extend", "Digest, stain, count", "Lyse, wash, elute", "Bind, block, detect", "Hot, cooler, and then about 72 °C."],
+  ])),
+  covid: G('sero', 2, "Rapid and point-of-care tests", asks([
+    ["Neither line shows up on a cassette test. What is the result?", "Invalid", "Negative", "Positive", "Weak positive", "No control line, no result."],
+    ["What is the main weakness of a rapid antigen test?", "It misses low amounts", "It is often falsely positive", "It takes a day", "It needs plasma", "So a negative does not rule it out."],
+    ["You read a cassette after an hour, and a faint line is there. What do you do?", "Repeat, and read in time", "Report positive", "Report negative", "Add more drops", "Late lines come from drying."],
+    ["The control of a glucose meter fails. What do you do?", "Stop using it for patients", "Use it and note it", "Take the average of two", "Use it for adults alone", "Find the reason first."],
+    ["Why can a glucose meter read wrong in a very anemic patient?", "A low hematocrit reads high", "A low hematocrit reads low", "Anemia lowers glucose", "The strip cannot fill", "Less space is taken up by cells, so more plasma reaches the strip."],
+  ])),
+};
+let TERMS = [];
+export const setTerms = t => { TERMS = t; };
+const plain = s => s.replace(/[*`]/g, ''), words = s => plain(s).toLowerCase().match(/[a-z]{4,}/g) || [];
+const COMMON = new Set('with from that this than also called into over under after before when where which often such like each more most have does part about between very cannot other through your only must used uses using them they then what will would there their been being some same both than many much even make makes made while because should could these those first next last long high level levels test tests testing result results normal'.split(' '));
+const stems = s => new Set(words(s).filter(w => !COMMON.has(w)).map(w => w.slice(0, 5)));
+const clash = (a, b) => { const A = stems(a.def + ' ' + a.term), B = stems(b.def + ' ' + b.term); for (const x of A) if (B.has(x)) return true; return false; };
+export const seedFor = i => i + TERMS.length * Math.floor(Math.random() * 1e5);
+EXTRA.vocab = G('draw', 1, 'Glossary words', (r, seed) => {
+  if (TERMS.length < 10) return { stem: 'What is the glossary for?', opts: mc('Looking up words', ['Drawing blood', 'Spinning samples', 'Staining slides']), why: 'The glossary has not loaded.' };
+  const t = TERMS[seed % TERMS.length], pool = r.shuffle(TERMS.filter(x => x.cat === t.cat && x !== t && !clash(x, t))), pick = [];
+  for (const x of [...pool, ...r.shuffle(TERMS.filter(x => x.cat !== t.cat && !clash(x, t)))]) { if (pick.length === 3) break; if (!pick.some(y => clash(x, y))) pick.push(x); }
+  const first = x => { const p = plain(x.def), m = p.match(/^.*?[.?!](?=\s|$)/); return m && m[0].length > 12 ? m[0] : p; };
+  const why = `${t.term}: ${plain(t.def)}`, known = [...stems(t.term)].some(w => stems(t.def).has(w));
+  if (r.chance(.5) || known || t.cat === 'Abbreviations') return { stem: `What does "${t.term}" mean?`, opts: mc(first(t), pick.map(first)), why };
+  return { stem: `Which word fits this? ${plain(t.def)}`, opts: mc(t.term, pick.map(x => x.term)), why };
+});

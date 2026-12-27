@@ -1,0 +1,668 @@
+# band | The wrong wristband | draw | easy
+> 06:10, medical floor. You have an order for Rosa Ortiz, born 03/14/1958. The woman in the bed smiles and nods when you say the name.
+## Order CBC, BMP | Bed 412-B | Time 06:10
+What do you do first?
++ Ask her to say her full name and birth date, and compare them with the band :: The patient speaks, and you compare. Two identifiers, every time.
+~ Read the wristband and compare it with the order :: Needed as well, but the patient should also say it if she can.
+- Draw, because she nodded when you said the name :: Tired and sick people nod at anything.
+- Ask the woman in the next bed who she is :: Other patients are not a source.
+## Says "Rosa Ortega, 1961" | Band Rosa Ortega | Order Rosa Ortiz
+The band and the patient agree with each other, but not with the order. What now?
++ Do not draw. Ask the nurse where Rosa Ortiz is :: Patients move, and lists get old.
+~ Look at the door sign and the next room :: It may help you, but the nurse must confirm.
+- Draw, and correct the name on the label :: Now one patient has the blood of another.
+- Draw, and let the laboratory sort it out by the old results :: A delta check misses many mix-ups.
+## Found Rosa Ortiz in 414-A | Band matches | Veins good
+You draw a gold and a lavender tube for the right patient. In which order, and when do you label them?
++ Gold, then lavender. Label at the bedside, after the draw :: Order of draw, and never leave the patient with a blank tube.
+~ Gold, then lavender. Label at the bedside, before the draw :: Right order. But a tube labeled early can end up with someone else's blood.
+- Lavender, then gold. Label at the bedside :: EDTA could get into the gold tube and raise potassium.
+- Gold, then lavender. Label at the nurses' station with the others :: This is how two patients get swapped.
+## Tubes 2, labeled | Next patient 415-A | Error none
+You nearly drew the wrong patient. What do you do about it?
++ Report it as a near miss :: Next time the list may be wrong for a crossmatch.
+~ Tell the nurse to update the list :: Good, and a report helps the whole hospital.
+- Nothing, since nobody was harmed and the draw went well :: The same trap waits for the next person.
+- Tell your colleagues never to trust the nurses on this floor :: Fix the system. Do not blame people.
+## end
+Most dangerous errors happen before the tube reaches the laboratory. Two identifiers, spoken by the patient, and a label at the bedside.
+
+# potassium | Seven point four | lytes | easy
+> 14:30. The analyzer flags a potassium of 7.4 mmol/L in a 34-year-old at a clinic checkup.
+## K 7.4 | Na 139 | Creatinine 0.9 | Serum pink
+What do you look at first?
++ The hemolysis index and the color of the serum :: Pink serum means that red cells have opened.
+~ The last results of the patient :: Useful next. Last month it was 4.1.
+- The phone number of the clinic, to call it right away :: You would alarm them with a false number.
+- The calibration of the sodium electrode :: Sodium is fine.
+## Hemolysis 4+ | K last month 4.1 | Controls in range
+What do you do with the result?
++ Do not report the potassium. Ask for a new sample :: At 4+ no correction is safe.
+~ Report it with the comment "hemolyzed" :: Some would only read the number.
+- Subtract 3 and report 4.4 :: There is no fixed amount to take away.
+- Run the same tube a second time, and report the average of both :: The tube is the problem, not the analyzer.
+## Asked which other tests | Panel BMP, LD, AST | Serum pink
+Which other results from this tube are not safe?
++ LD and AST :: Red cells are full of both.
+~ Only LD :: LD is the worst, but AST rises too.
+- Sodium and chloride :: They hardly change.
+- Glucose and creatinine, since red cells hold large amounts of both of them :: They change little.
+## New K 4.2 | Serum clear | Cause small needle, hard pull
+The new sample is fine. What helps to prevent this?
++ A larger needle, no hard pull on a syringe, and gentle mixing :: Most hemolysis is made during the draw.
+~ Send samples by hand rather than by tube :: A rough tube system can do it as well.
+- Colder storage before the spin :: Cold makes potassium leak out of the cells.
+- A longer time with the tourniquet, so that the vein is full :: That makes it worse.
+## end
+Look at the sample before you believe the number. A hemolyzed potassium belongs to the tube, not to the patient.
+
+# drift | Two weeks uphill | qc | medium
+> Monday, 07:00. You plot the glucose controls. Something about the chart bothers you.
+## Level1 mean 90, SD 2 | Level2 mean 250, SD 5 | Lot unchanged
+Look at the last eight days of level 1. What is it?
+` Day    1     2     3     4     5     6     7     8
+` mg/dL  90.4  91.0  91.3  91.9  92.4  93.1  93.6  94.2
++ A trend upward :: Each day a little more, in one direction.
+~ A shift upward :: A shift is a sudden step, and then flat.
+- Random error :: Random values jump up and down.
+- Normal scatter around the mean, since no single value is beyond 3 SD yet :: Eight days in a row on one side is not chance.
+## Today +2.1 SD | Level2 +2.2 SD | Patients 60 waiting
+Both levels are over 2 SD today. Which rule, and what do you do with the patients?
++ 2-2s. Hold the patient results until it is solved :: Both on one side is systematic error, so patients are too high as well.
+~ 1-2s twice. Repeat the controls, and hold the results meanwhile :: You hold them, which is good, but the rule is already broken.
+- 1-2s. Release them, since 2 SD is only a warning :: Two at once is more than a warning.
+- R-4s. Release only the low ones :: They are not on opposite sides.
+## Reagent opened 26 days ago | Stable 28 days | Lamp 1,900 of 2,000 hours
+What do you check first?
++ Reagent and lamp, since both are near their end :: A slow change needs a slow cause.
+~ Fresh vials of control :: Worth a try. An old control vial can also drift.
+- The barcode reader :: It does not change slowly.
+- The sample probe, because a bubble would explain a steady rise over eight days :: A bubble gives random error.
+## Lamp changed | Calibrated | Controls +0.2, -0.1 SD
+What must happen before the 60 results go out?
++ Run the patients again, and look back at the results since the last good control :: Some that already went out may have to be corrected.
+~ Run the 60 patients again :: Right for them, but the days before count as well.
+- Release the first run, since the controls are good now :: Those values came from the old lamp.
+- Subtract 2 SD from every result by hand, write it down, and release them all :: Never correct patients by hand.
+## end
+A trend is a slow walk, and a shift is a step. Controls protect the patients only if somebody reads the chart.
+
+# coldday | The impossible MCHC | cbc | medium
+> January, 08:15. The hematology analyzer flags a CBC from a 66-year-old who came in from the cold.
+## RBC 1.86 | Hgb 11.4 | Hct 20.8 | MCHC 54.8
+What does the MCHC tell you?
++ The numbers cannot be true :: A cell has no room for more than about 37 g/dL.
+~ Something is wrong with the hemoglobin :: Something is wrong, but the hemoglobin is the right one here.
+- The patient has a severe iron deficiency :: That gives a low MCHC.
+- The patient has very healthy cells, full of hemoglobin :: Physics does not allow it.
+## MCV 112 | Smear red cells in clumps | Tube cool to the touch
+What is the cause?
++ Cold agglutinins :: Clumps are counted as one large cell. So RBC is low and MCV is high.
+~ Rouleaux :: Stacks of coins also disturb the count, but these are irregular clumps.
+- Lipemia :: Fat would make the hemoglobin too high, and leave the RBC alone.
+- An old sample whose cells have swollen :: Swelling does not take away red cells.
+## Plan warm the sample | Heat block 37 °C | Time 15 minutes
+What do you do?
++ Warm the tube to 37 °C, mix it, and run it at once :: The antibody lets go when it is warm.
+~ Replace the plasma with warm saline :: The next step if warming is not enough.
+- Put it into the refrigerator and try again tomorrow :: Cold makes it worse.
+- Report hemoglobin only, and delete the rest without a comment :: Try to get a right answer first.
+## RBC 3.81 | Hct 34.3 | MCV 90 | MCHC 33.2
+The rule of three holds now. Who else must know?
++ The blood bank, and the doctor by a comment :: Cold antibodies disturb typing and crossmatch, and a blood warmer may be needed.
+~ The doctor, by a comment on the report :: Good, and the blood bank will meet the same antibody.
+- Nobody, because the corrected numbers are normal :: The antibody is still there.
+- The patient, by phone, to tell him that he has leukemia :: You do not diagnose, and nothing points there.
+## end
+When MCHC is over 37, stop. Think of cold agglutinins, lipemia or hemolysis, in that order, and fix the sample before you report.
+
+# ironwoman | Tired since spring | micro | easy
+> A 29-year-old student is tired and chews ice all day.
+## Hgb 8.6 | MCV 69 | RDW 19.8 | Platelets 480
+Which group of anemias is this?
++ Microcytic :: MCV under 80.
+~ Hypochromic :: Probably as well, but MCHC tells you that.
+- Macrocytic :: MCV would be over 100.
+- Normocytic with small platelets :: The MCV is far under 80.
+## Smear small pale cells, pencil cells | RBC 3.7 | Mentzer 18.6
+Iron deficiency or thalassemia trait?
++ Iron deficiency: high RDW, low RBC and an index over 13 :: In the trait, RBC is high and the cells are all alike.
+~ Iron deficiency, because it is more common :: True, and the numbers prove it better.
+- Thalassemia trait, because the MCV is under 70 :: Both can do that.
+- Thalassemia trait, because the Mentzer index is over 13 and the RDW is high :: It is the other way round.
+## Ferritin 4 ng/mL | Iron 18 | TIBC 510 | Saturation 3.5%
+Which value is the strongest proof?
++ Ferritin 4 :: The store is empty. Almost nothing else does that.
+~ Saturation 3.5% :: Very typical, but inflammation lowers it as well.
+- Iron 18 :: It changes from hour to hour.
+- TIBC 510 :: It is high in pregnancy and with the pill too.
+## Treatment iron tablets | Day 9 | Retics 7.8%
+What does the reticulocyte count show?
++ The marrow answers, so the diagnosis was right :: Reticulocytes peak after 7 to 10 days.
+~ She takes her tablets :: Also true, and good to know.
+- She is bleeding again :: It could, but nine days into iron this is what you hope for.
+- She has a hemolytic anemia that was hidden behind the lack of iron all the time :: Nothing else points there.
+## end
+Small, pale and uneven cells with an empty ferritin mean iron deficiency. In a young woman, think of periods. In a man, look for bleeding in the gut.
+
+# sickle | Pain in the cold | hgb | medium
+> A 19-year-old has severe pain in the legs and back after a night outside. He says: "I have sickle cell."
+## Hgb 7.4 | Retics 12% | WBC 16.1 | Bilirubin 4.2
+What do you expect on the smear?
++ Sickle cells, target cells, polychromasia and Howell-Jolly bodies :: His spleen has scarred away, so the DNA dots stay.
+~ Sickle cells :: Yes, and there is more to see.
+- Spherocytes and nothing else :: That fits immune hemolysis.
+- Teardrop cells and many blasts, since his WBC is higher than normal :: Pain and stress raise the WBC.
+## WBC 16.1 | nRBC 24 per 100 | Analyzer no correction
+Correct the white count. What is it?
++ 13.0 :: 16.1 × 100 ÷ 124.
+~ 12.2 :: That is minus 24%. Divide by 124 instead.
+- 20.0 :: Correction can only lower it.
+- 16.1 :: Nucleated red cells were counted as white cells.
+## Alkaline S 89%, F 8%, A2 3% | HbA none | Transfused never
+What is the diagnosis?
++ Sickle cell disease, SS :: No HbA at all, and he was never transfused.
+~ Sickle cell disease of some type :: Yes. No C, no A and a normal A2 make it SS.
+- Sickle cell trait :: Then he would have more A than S.
+- HbSC disease :: Then half would be at the C position.
+## Order 2 units red cells | Type O positive | Antibodies none
+What do you look for when you choose the units?
++ Matched for C, E and K, and negative for sickle hemoglobin :: He will need blood for life. Fewer foreign antigens mean fewer antibodies.
+~ ABO and Rh D matched :: The minimum for everybody. For him you do more.
+- The oldest units, so that nothing is wasted :: Fresh cells last longer in him.
+- Any unit, because he has no antibodies yet :: You want it to stay that way.
+## end
+Sickle patients need many transfusions. Matching C, E and K from the start keeps them easy to transfuse.
+
+# kissing | A sore throat for ten days | wben | easy
+> A 17-year-old has a fever, a sore throat and swollen glands. The analyzer flags "atypical lymphocytes".
+## WBC 14.8 | Lymphocytes 68% | Platelets 160 | Hgb 14.1
+What is the absolute lymphocyte count?
++ 10.1 ×10³/µL :: 14.8 × 0.68. Over 4 is raised.
+~ About 10 :: Good enough to think. Report the exact number.
+- 4.7 ×10³/µL :: That is what is left for the other cells.
+- 68 ×10³/µL :: That is the percent.
+## Smear large cells with much blue cytoplasm | Edges hug the red cells | Sizes many
+Reactive or malignant?
++ Reactive: many shapes and sizes side by side :: Blasts look like copies of each other.
+~ Probably reactive, because he is young :: Right answer, weak reason. ALL also affects young people.
+- Malignant, because the cells are large :: Size alone proves nothing.
+- Malignant, because the count of lymphocytes is higher than in a healthy adult :: Viruses do that every day.
+## Test heterophile (Monospot) | Result negative | Day 10
+Does a negative heterophile test rule out mononucleosis?
++ No. Test for VCA IgM, VCA IgG and EBNA :: The heterophile test misses 10 to 15% of teenagers, and more small children.
+~ No. Repeat it in a week :: Possible, but the antibodies against the virus answer it now.
+- Yes, because the test is very sensitive :: It is not.
+- Yes, and so the cells must be from a leukemia after all :: One negative test does not change the smear.
+## VCA-IgM positive | EBNA negative | ALT 190
+What do you conclude?
++ A new Epstein-Barr infection, with a mild hepatitis :: EBNA appears only after two to four months.
+~ A new Epstein-Barr infection :: Yes, and ALT shows that the liver takes part.
+- An old infection :: Then EBNA would be positive.
+- An acute hepatitis B that happens to look like mononucleosis on the smear :: No test points there.
+## end
+Many different lymphocytes mean a reaction. Copies of one cell mean a tumor. If you are not sure, ask for a second pair of eyes.
+
+# auer | Bleeding gums | leuk | hard
+> 23:40. A 41-year-old is in the emergency room with bleeding gums and bruises. You are alone.
+## WBC 3.1 | Hgb 8.9 | Platelets 14 | Flag blasts?
+What do you do first?
++ Make a smear and look at it now :: Three low lines and a flag cannot wait for the morning.
+~ Phone the platelet count, and then make a smear :: The call is right. The smear will tell how urgent it is.
+- Wait for the day shift :: This may be a matter of hours.
+- Report it with "platelets low" and go on :: A flag is a question. Answer it.
+## Smear large cells full of granules | Some bundles of Auer rods | Nuclei folded
+What do you think of?
++ Acute promyelocytic leukemia :: Heavy granules and stacks of Auer rods.
+~ Acute myeloid leukemia :: It is one, and this type is an emergency of its own.
+- Chronic myeloid leukemia :: No Auer rods there, and the counts are high.
+- A left shift with toxic granulation from an infection of the gums :: Auer rods are never reactive.
+## PT 19 s | aPTT 44 s | Fibrinogen 78 | D-dimer very high
+What is happening?
++ DIC, set off by the granules of the leukemia :: They hold a strong starter of clotting.
+~ A clotting problem :: Be exact. DIC is what kills these patients in the first days.
+- Liver failure :: Possible, but the D-dimer and the cells explain it better.
+- Too much citrate, because the tube was not filled to the line :: Fibrinogen and D-dimer would not change like this.
+## Doctor on the phone | Time 00:05 | Pathologist at home
+What do you tell the doctor?
++ "Possible promyelocytic leukemia with DIC. I am calling the pathologist now." :: Treatment with ATRA starts on suspicion, before the gene test.
+~ "Platelets 14, PT 19, fibrinogen 78." :: All true, but the smear is the news.
+- "Please look at the results in the computer." :: Nobody will look for hours.
+- "Everything will be explained by the pathologist tomorrow at eight." :: Each hour counts.
+## end
+Few cells, many Auer rods and a low fibrinogen: call at once. The drug that saves this patient is started before the diagnosis is proven.
+
+# mixing | Before the tonsils | coag | medium
+> A healthy 6-year-old should have his tonsils out tomorrow. The aPTT is long.
+## PT 12.1 s | aPTT 58 s | Platelets 290 | Bleeding none
+What do you check before you think of diseases?
++ Was the tube full, free of clots and free of heparin? :: Most long aPTTs in well people come from the sample.
+~ Ask for a new sample :: Fine if the first one was bad. Look first.
+- Order a test for factor VIII at once :: Too early.
+- Cancel the operation :: That is for the surgeon to decide, with your result.
+## Sample good | Repeat 57 s | Mix 1:1 at once 55 s
+The mix with normal plasma does not correct. What does it mean?
++ An inhibitor :: Something in his plasma blocks the normal plasma as well.
+~ Something else than a simple lack of a factor :: Yes, and its name is an inhibitor.
+- A lack of factor VIII :: That would correct.
+- A lack of vitamin K, which many children of this age have in the winter :: The PT is normal.
+## dRVVT long | With phospholipid shorter | Factor VIII 110%
+Which inhibitor is it?
++ A lupus anticoagulant :: It needs phospholipid, and extra phospholipid soaks it up.
+~ An antiphospholipid antibody :: The larger family. This is the one that shows in clotting tests.
+- An antibody against factor VIII :: The factor is normal.
+- Heparin :: The thrombin time would tell. No heparin was given.
+## Child well | Recent cold | Surgery tomorrow
+What does it mean for the operation?
++ It does not make him bleed. In children it often comes after a virus and goes away :: The surgeon and a hematologist decide with that in mind.
+~ Repeat it in 12 weeks :: Good advice, and the answer for tomorrow is needed too.
+- He will bleed badly without factor VIII :: He has enough of it.
+- He needs plasma on the morning before the operation, and again afterward :: Plasma does not help here.
+## end
+Correct: a factor is missing. Does not correct: something blocks. The lupus anticoagulant has a frightening aPTT and causes clots, not bleeding.
+
+# dka | Fruity breath | carb | medium
+> 03:20. A 22-year-old arrives drowsy and breathes deep and fast.
+## Glucose 588 | Na 128 | K 5.9 | CO2 7
+What do you do with these results?
++ Phone glucose, potassium and CO2 now :: Several critical values belong in one call.
+~ Phone the glucose :: And the others as well.
+- Repeat all of them twice, and then report :: One check is enough. She is waiting.
+- Wait for the hemoglobin A1c :: It changes nothing tonight.
+## Cl 94 | CO2 7 | Na 128 | Gap ?
+What is the anion gap?
++ 27: high :: 128 - (94 + 7).
+~ High :: Yes, and the doctor follows the number.
+- 41: high :: You added in the wrong place.
+- 27: normal for a person with diabetes :: Normal is about 7 to 16.
+## pH 7.09 | pCO2 18 | HCO3 6 | Lactate 1.9
+Which disorder is it?
++ Metabolic acidosis, and the lungs try to help :: That is why she breathes so deep.
+~ Metabolic acidosis :: Yes. The low pCO2 is the answer of the lungs.
+- Respiratory alkalosis, because pCO2 is low :: The pH would be high.
+- Respiratory acidosis from a drug that slows down her breathing :: She breathes fast, and pCO2 is low.
+## Urine ketones moderate | Blood BHB 9.8 mmol/L | After 6 hours urine ketones large
+After six hours of insulin she is better, but the ketones on the strip went up. Why?
++ Beta-hydroxybutyrate turns into acetoacetate, and the strip sees only that :: Follow the blood level and the gap instead.
+~ The strip does not see all ketones :: Right idea. Say which one is missing.
+- The insulin does not work :: She is better, and so is her gap.
+- Somebody mixed up the urine samples of two patients during the night :: There is a simpler reason.
+## end
+High glucose, high gap and ketones: diabetic ketoacidosis. The urine strip misses the most important ketone.
+
+# chestpain | Two numbers, three hours | card | medium
+> A 58-year-old has had chest pressure for one hour.
+## hs-cTnI 11 ng/L | Limit 34 | Time 1 hour after onset
+What does the first result mean?
++ It is too early to rule out a heart attack :: Troponin needs some hours to rise.
+~ No heart damage yet that can be measured :: True, and say that a second sample is needed.
+- No heart attack :: Never from one early sample.
+- The assay does not work :: Low but measurable is what a good assay gives.
+## Next sample at 3 hours | Result 286 ng/L | Controls in range
+What do you do?
++ Phone it :: A steep rise over the limit.
+~ Report it with a flag :: The flag may be seen late.
+- Repeat it on a new sample in 24 hours :: Too late for the heart.
+- Hold it until the cardiologist asks for it by phone :: You know first. Speak first.
+## Doctor asks "Could it be false?" | Serum clear | Fibrin none
+Which thing could make troponin falsely high?
++ Heterophile antibodies in the patient :: They bridge the two antibodies of a sandwich assay.
+~ Small clots of fibrin in the serum :: Yes, that also happens. You checked, and there were none.
+- A high cholesterol :: No effect.
+- Aspirin that he took on the way to the hospital, one hour ago :: No effect.
+## Day 3 new pain | Troponin still 2,100 | CK-MB back to normal on day 2
+How can the laboratory show a second attack?
++ Two troponins some hours apart: a clear new rise :: More than 20% up speaks for new damage. A new rise of CK-MB says the same.
+~ CK-MB :: The classic answer, and right where it is still offered.
+- One troponin, since it is still high :: It is high from the first attack.
+- A myoglobin, because it is the most specific marker for the heart muscle :: Muscle anywhere makes it.
+## end
+One number is a photo, and two are a film. A rise or a fall makes the diagnosis.
+
+# stone | Yellow eyes | bili | easy
+> A 48-year-old has yellow eyes, dark urine and pale stools since yesterday.
+## Bilirubin 8.4 | Direct 6.9 | ALP 540 | ALT 130
+Before, in or after the liver?
++ After: the bile cannot flow :: Direct bilirubin and ALP lead.
+~ In or after the liver :: ALP is far higher than ALT. That decides.
+- Before: hemolysis :: Bilirubin would be indirect.
+- In: a virus :: ALT would be in the thousands.
+## GGT 610 | Lipase 40 | Hgb 14.0
+What does the GGT add?
++ The ALP comes from the bile ducts, and not from bone :: GGT does not come from bone.
+~ It shows a liver problem :: Yes. The point is that ALP and GGT rise together.
+- She drinks alcohol :: It can raise GGT, but it does not explain the ALP.
+- It rules out a stone in the bile duct :: It supports one.
+## Urine brown, yellow foam | Strip bilirubin 3+ | Urobilinogen 0.2
+What do you say about the urobilinogen?
++ It is very low, because no bile reaches the gut :: Bacteria make it there from bilirubin. The strip cannot show "none".
+~ It is normal, so ignore it :: 0.2 is the lowest block on the strip.
+- It should be high :: That is the picture of hemolysis.
+- The strip was stored in a damp place and must be thrown away now :: The other pads make sense.
+## PT 18 s | aPTT 33 s | Factor V 95%
+Why is the PT long?
++ No bile means no vitamin K :: It needs bile to be absorbed. Factor V is normal, so the liver still works.
+~ A lack of vitamin K :: Yes, and the reason is the missing bile.
+- Liver failure :: Factor V would be low.
+- Hemophilia A that nobody found before, since it is mild in some women :: PT would be normal.
+## end
+Pale stool, dark urine, high ALP and direct bilirubin: a blocked duct. Give vitamin K a thought before surgery.
+
+# antifreeze | The green drink | drug | hard
+> 19:05. A farm worker is confused. His friend says that he drank "something green from the garage".
+## Na 142 | Cl 102 | CO2 9 | Glucose 90 | BUN 14
+What is the anion gap?
++ 31 :: 142 - (102 + 9). Very high.
+~ Over 16, so high :: Yes. The number helps to follow him.
+- 9 :: That is the CO2.
+- 40, since chloride and CO2 must be subtracted from sodium one after the other :: 142 - 102 - 9 is still 31.
+## Measured 358 mOsm/kg | Calculated 294 | Ethanol under 10
+What does the gap of 64 tell you?
++ A large amount of a small molecule that is not ethanol :: Methanol, ethylene glycol or isopropanol.
+~ He drank an alcohol :: Yes, and ethanol is already ruled out.
+- The osmometer is wrong :: Check it, but believe it.
+- He is dehydrated :: Sodium would show that in both numbers.
+## Urine crystals like envelopes and needles | Calcium 7.1 | Creatinine 2.2
+Which one is it?
++ Ethylene glycol :: Its acid binds calcium and falls out as oxalate in the kidney.
+~ Methanol or ethylene glycol :: The crystals and the low calcium decide.
+- Methanol :: It hurts the eyes and makes no crystals.
+- Isopropanol :: It gives ketones, and no gap acidosis.
+## Level sent out, 2 days | Antidote fomepizole | Doctor waits
+What do you tell the doctor?
++ "All results fit ethylene glycol. The level takes two days." :: Treatment cannot wait for it.
+~ "The level takes two days." :: True, but you hold strong evidence already.
+- "We cannot say anything without the level." :: You can.
+- "The sample must be repeated next week, once he feels better" :: He may not live that long.
+## end
+Osmolal gap first, anion gap later: the alcohol becomes an acid. Oxalate crystals point to antifreeze.
+
+# discrep | Front and back disagree | abo | medium
+> A new patient, 83 years old, needs a type and screen before a hip operation.
+## Anti-A 0 | Anti-B 4+ | A1 cells weak/0 | B cells 0
+What is the problem?
++ The front says B. The back should show anti-A, and it does not :: A discrepancy: front and back must tell the same story.
+~ The back type is weak :: Right place. Say what it means.
+- There is no problem: type B :: You cannot report until both sides agree.
+- The front is wrong: the patient is AB :: Anti-A does not react at all.
+## Age 83 | IgG low | Screen negative
+What is the likely cause?
++ Antibodies fade with age :: Also with low IgG and in newborns.
+~ A technical error :: Always repeat first. It was the same.
+- A cold autoantibody :: It would make extra reactions, not missing ones.
+- A stem cell transplant that the family forgot to mention to the surgeon :: Ask about it, but age explains it.
+## Plan strengthen the reaction | Tubes 4 °C | Control own cells and O cells
+How do you bring out the weak anti-A?
++ Wait 15 to 30 minutes at room temperature, then at 4 °C with controls :: IgM likes the cold. The controls show that it is not a cold autoantibody.
+~ Spin it once more and look again :: Try it, but it is often not enough.
+- Warm it to 37 °C :: IgM gets weaker.
+- Add ficin to the A1 cells, and report whatever comes out of that :: Not the standard way for this.
+## A1-cells 1+ at 4 °C | Own-cells 0 | O-cells 0
+What do you report, and which red cells may he get?
++ Type B: he may get B or O :: Both sides now agree.
+~ Type B: he may get B :: Right. O would also be safe.
+- Type B: he may get B or AB :: AB cells carry A, and he makes anti-A.
+- Type unknown: he may get only plasma of type O until next year :: Type O plasma would hurt his B cells.
+## end
+Missing reaction in the back: think of age, babies and low antibodies. Extra reaction in the back: think of cold antibodies, anti-A1 and rouleaux.
+
+# kidd | Nine days later | dat | hard
+> A 52-year-old got two units after an operation. Now, on day 9, she is yellow and her hemoglobin has fallen.
+## Hgb 10.1 to 7.6 | Bilirubin 3.8 | LD 510 | Fever 38.0 °C
+Which reaction do you think of?
++ A delayed hemolytic reaction :: Days after the blood, with a falling hemoglobin.
+~ A hemolytic reaction :: Yes. After nine days it is a delayed one.
+- An allergic reaction :: That comes within minutes, with hives.
+- TRALI :: That comes within six hours, with trouble breathing.
+## DAT IgG 1+, mixed field | Screen before surgery negative | Screen now positive
+What does "mixed field" mean here?
++ Only some cells are coated: those of the donor :: Her own cells lack the antigen.
+~ Two kinds of red cells are in the tube :: Yes, hers and the donor's.
+- The reagent was mixed badly :: It is a real pattern.
+- Her own red cells are being attacked by her own warm autoantibody :: Then all cells would be coated.
+## Eluate reacts with Jk(a+) cells | Plasma the same | Her cells Jk(a-)
+What is the antibody?
++ Anti-Jk(a) :: The classic one: it fades, hides and comes back.
+~ An antibody of the Kidd system :: Yes, and it needs its exact name.
+- Anti-D :: Those cells do not follow the pattern.
+- Anti-Le(a) :: That one is cold and harmless.
+## Next order 2 units | Compatible needed | Record update
+What do you do for the next transfusion, and for all later ones?
++ Give Jk(a-) units with a full antiglobulin crossmatch, and mark her record for life :: Even when the screen is negative again.
+~ Give Jk(a-) units :: Right for today. The record protects her in ten years.
+- Give any unit that is compatible at immediate spin :: Immediate spin finds only ABO errors.
+- Wait until the antibody has gone, and then go back to normal units :: That is exactly how this happened.
+## end
+Kidd antibodies hide. A negative screen today does not cancel an antibody from last year. History counts for life.
+
+# rosette | Enough RhIG? | hdfn | medium
+> A type O, D negative mother has just had a type A, D positive baby. The birth was difficult.
+## Mother O neg | Baby A pos | Screen negative | RhIG at 28 weeks: yes
+Does she need RhIG after the birth?
++ Yes, within 72 hours :: D negative mother, D positive baby, and no own anti-D.
+~ Yes, but only if she wants more children :: It is offered to every such mother.
+- No, she had it at 28 weeks :: That dose does not last long enough.
+- No, because the ABO difference between them protects her completely :: It helps a little, and it is not enough.
+## Rosette positive | Meaning ? | Vials ready 1
+The rosette test is positive. What now?
++ Measure the bleed with Kleihauer-Betke or flow cytometry :: The screen cannot count.
+~ Give one vial, and measure the bleed as well :: Fine, if the rest of the dose follows in time.
+- Give one vial, and nothing else :: It may be too little.
+- Repeat the rosette test each day until it is negative :: You would miss the 72 hours.
+## KB 0.9% fetal cells | Volume 5,000 mL | Vial covers 30 mL
+How large is the bleed?
++ 45 mL of fetal blood :: 0.009 × 5,000.
+~ More than one vial covers :: Yes. Now the exact number.
+- 4.5 mL :: One zero is missing.
+- 450 mL, since the percentage must be multiplied by ten in newborns :: That would be more blood than the baby has.
+## Vials 45 ÷ 30 = 1.5 | Rule round, then add one | Time 20 hours
+How many vials?
++ 3 :: 1.5 rounds to 2. Add 1.
+~ 2 :: Enough by the sum, but the rule adds one for safety.
+- 1 :: Too few.
+- 4 :: One more than needed.
+## end
+Screen with the rosette, count with Kleihauer-Betke, round, and add one. All within 72 hours.
+
+# stopit | Ten minutes in | rxn | medium
+> 21:15. A nurse calls: "The blood has been running for ten minutes. He is shaking and his back hurts."
+## Temp 38.9 °C | BP 88/50 | Pulse 128 | Urine red
+What do you tell the nurse?
++ "Stop the blood. Keep the vein open with saline, with new tubing, and call the doctor." :: First stop it. All else comes after.
+~ "Stop the blood." :: The most important words. Add the saline.
+- "Slow it down and give something for the fever." :: Each milliliter can harm him.
+- "Send a urine sample first, and then we will decide together." :: Never wait with an open line.
+## Bag type A | Wristband type O | Name on the bag another patient
+What happened?
++ He got A cells, and he makes anti-A :: An acute hemolytic reaction from an ABO mistake.
+~ A mix-up :: Yes. Say it clearly: ABO incompatible.
+- An allergy :: No hives, and red urine.
+- A bacterial infection of the bag, since he has a high fever :: Possible in general. The names explain it here.
+## Plasma after pink | Plasma before yellow | DAT mixed field, positive | Haptoglobin low
+What do you do in the blood bank?
++ Repeat ABO and Rh on the samples from before and after, and on the bag :: Find out where the mistake was made.
+~ Report that hemolysis has been proven :: Yes, and go on to find the cause.
+- Throw away the bag :: It is evidence, and it may need a culture.
+- Prepare more type A units, because the doctor will ask for them soon :: He must get type O.
+## Other patient waits for blood | Same floor | Bag was meant for him
+Who else is in danger?
++ The other patient: he may get the wrong bag too. Call now :: Mix-ups come in pairs.
+~ Nobody, but check the other orders :: Checking is right. Do it first, and fast.
+- Nobody, since the mistake has been found :: Not yet for him.
+- The nurse, who must be reported to the police tonight :: Look for what went wrong in the system.
+## end
+Stop, saline, check the names. Then think of the second patient, because one wrong bag means two wrong patients.
+
+# syph | A test with two faces | infser | medium
+> A 27-year-old is 11 weeks pregnant. Her routine screening is reactive.
+## Treponemal reactive | RPR nonreactive | History none
+The laboratory starts with a treponemal immunoassay. What comes next?
++ A second, different treponemal test, such as TP-PA :: It decides between a false positive and an infection.
+~ Repeat the RPR in some weeks :: Also done, but the TP-PA answers it today.
+- Report "false positive" :: You do not know that yet.
+- Report "active syphilis" and phone it as a critical value :: You do not know that either.
+## TP-PA reactive | RPR nonreactive | Treated never
+What does it mean now?
++ Syphilis, now or in the past: very early, late or treated :: The history and the doctor decide. In pregnancy it is treated.
+~ An infection with *Treponema pallidum* :: Yes. The stage is still open.
+- A biological false positive :: That is a reactive RPR with a negative treponemal test.
+- A vaccine reaction, because treponemal tests turn positive after a flu shot :: No vaccine does that.
+## Two-weeks RPR 1:16 | Rash palms | Treatment penicillin
+What does the new RPR show?
++ A fresh infection: it was too early before :: The rash on the palms is the second stage.
+~ An active infection :: Yes, and it explains the first negative RPR.
+- An allergy to penicillin :: The rash came first.
+- A prozone, since the RPR has turned from negative to positive on its own :: A prozone hides a **high** titer.
+## Six-months RPR 1:2 | TP-PA reactive | Baby born healthy
+Did the treatment work?
++ Yes: the RPR fell from 16 to 2 :: Four times lower or more is the goal. TP-PA stays for life.
+~ Yes, because the baby is healthy :: Good news, but the titer is the proof.
+- No, because the TP-PA is still reactive :: It always will be.
+- No, because the RPR is not yet completely negative after half a year :: A low titer can stay.
+## end
+Two kinds of tests: the RPR follows the disease, and the treponemal test remembers it for life.
+
+# casts | Cola-colored urine | uamic | easy
+> A 9-year-old had strep throat two weeks ago. Now his urine is brown and his eyes are puffy.
+## Color brown | Blood 3+ | Protein 2+ | Leukocytes 1+
+Which three things can turn the blood pad positive?
++ Red cells, hemoglobin and myoglobin :: Only the microscope and the plasma tell which one.
+~ Red cells :: The most common, and there are two more.
+- Red cells, bilirubin and beets :: Those two color the urine, but not the pad.
+- Red cells, vitamin C and a high specific gravity :: Vitamin C hides blood.
+## Sediment 40 red cells per field | Shapes many odd ones | Casts red cell casts
+Where does the blood come from?
++ From the glomerulus :: A red cell cast is formed in the kidney, and the cells were bent on their way.
+~ From the kidney :: Yes, and more exactly from its filters.
+- From the bladder :: No casts are made there.
+- From a stone in the ureter, which also explains the puffy eyes :: A stone gives normal-looking red cells.
+## Casts dissolving | Sample 3 hours old | pH 8.0
+The second sample has no casts. Why?
++ It is old and alkaline, and casts dissolve :: Look within two hours, or keep it cold.
+~ It was spun too fast :: That can break them. Here age and pH explain it.
+- He is healthy again :: Not in one afternoon.
+- The first technician confused casts with fibers from a paper towel :: Fibers are flat and do not hold red cells.
+## ASO 800 | C3 low | C4 normal | Creatinine 1.3
+What is the diagnosis?
++ Glomerulonephritis after a strep infection :: ASO proves the infection, and the immune complexes use up C3.
+~ Glomerulonephritis :: Yes. ASO and C3 tell you which one.
+- Lupus, because C3 is low :: C4 would be low as well.
+- A urinary infection, since the pad for leukocytes is positive :: Red cell casts do not fit.
+## end
+A cast is a mold of the tubule. Red cells inside a cast mean that the filter itself is bleeding.
+
+# meningitis | Cloudy fluid | fluid | medium
+> 02:50. Three tubes of spinal fluid arrive from the emergency room. The patient is a 20-year-old student.
+## Tubes 3 | Look cloudy | Volume 4 mL | Antibiotics given 10 minutes ago
+Which tube goes where?
++ 1 chemistry and serology, 2 microbiology, 3 cell count :: The third holds the least blood from the needle.
+~ 2 to microbiology, and the rest as you like :: The cell count should come from the last one.
+- 1 microbiology, 2 cell count, 3 chemistry :: The first may hold skin bacteria.
+- All of them into the refrigerator until the morning, when more staff is here :: Cold kills *Neisseria*, and minutes count.
+## Cells 4,100 | Neutrophils 94% | Glucose 12 (blood 98) | Protein 260
+What does it look like?
++ Bacterial meningitis :: Many neutrophils, almost no glucose.
+~ Meningitis :: Yes, and the glucose says bacterial.
+- Viral meningitis :: Lymphocytes and a normal glucose.
+- A traumatic tap, since the number of cells is so high :: Those would be red cells.
+## Gram gram-negative diplococci | Inside neutrophils | Oxidase positive later
+What do you do with the Gram stain?
++ Phone it now :: Before the culture, before the report.
+~ Report it as *Neisseria meningitidis*, by phone :: The call is right. The stain alone gives shape and color, not the name.
+- Wait for the culture tomorrow :: Treatment and people around him cannot wait.
+- Write "contaminated", since these also live in the throat of healthy people :: Never in spinal fluid.
+## Culture grows on chocolate agar | Uses glucose, maltose | Work bench
+What about your own safety and the other students?
++ Work in the safety cabinet, and report it to public health :: Close contacts need an antibiotic.
+~ Work in the safety cabinet :: Yes. Laboratory workers have died from this organism.
+- Smell the plate to be sure :: Never smell a plate.
+- Do nothing special, because the patient already gets his treatment :: His roommates do not.
+## end
+Spinal fluid is always the first thing on the bench. Cells, glucose, Gram, phone. And never let it cool.
+
+# swarm | A stone and a smell | gnr | easy
+> A urine culture from a 70-year-old with a catheter. The plate smells of burnt chocolate.
+## Blood-agar waves over the whole plate | MacConkey colorless | Count over 100,000
+What are the waves?
++ Swarming :: The rods grow long and travel across the agar.
+~ Motility :: Yes, in a special form called swarming.
+- Contamination by a mold :: Molds are fuzzy.
+- A plate that was too wet when it was used :: It can spread colonies, but not in regular waves.
+## Oxidase negative | TSI K/A, H2S, gas | Urease positive in 2 hours
+Which organism is it?
++ *Proteus* :: Lactose negative, H2S positive and very fast urease.
+~ One of the Enterobacterales :: Yes. The urease tells which.
+- *Salmonella* :: Urease negative, and it does not swarm.
+- *Pseudomonas*, because it is also colorless on MacConkey agar :: That one is oxidase positive.
+## Indole negative | Ornithine positive | Urine pH 8.5
+Which species, and what does the pH mean?
++ *P. mirabilis*. Urease makes ammonia and an alkaline urine :: *P. vulgaris* is indole positive.
+~ *P. mirabilis* :: Yes. The pH comes from its urease.
+- *P. vulgaris* :: Indole would be positive.
+- *P. mirabilis*. The pH is high because the sample came from a catheter :: The catheter does not change the pH.
+## Sediment coffin-lid crystals | X-ray large stone | Name of the crystal ?
+What is the stone made of?
++ Triple phosphate, also called struvite :: Magnesium, ammonium and phosphate fall out in alkaline urine.
+~ Phosphate :: Yes. With ammonium and magnesium it is struvite.
+- Uric acid :: That needs an acid urine.
+- Calcium oxalate, since it is the most common stone of all :: Most common, but not here.
+## end
+Swarming, smell, urease: *Proteus*. It turns urine alkaline and builds stones that keep the infection going.
+
+# afbcase | Night sweats | mycf | hard
+> A 45-year-old has coughed for two months, sweats at night and has lost weight. Three sputum samples arrive.
+## Samples 3, on three days | Look thick | Request AFB
+Where do you open the samples?
++ In a biological safety cabinet, with BSL-3 practices and a respirator :: Droplets in the air are how laboratories get infected.
+~ In a biological safety cabinet :: Yes, and with the extra rules for *M. tuberculosis*.
+- On the open bench, with gloves :: Gloves do not protect the lungs.
+- On the open bench next to a window that you keep open during the work :: Moving air spreads it.
+## Step digest | NALC 0.5% | NaOH 4% | Time 15 minutes
+Why no longer than 15 minutes?
++ Too long also kills the mycobacteria :: The alkali harms all cells. They only last longer.
+~ To save time :: No. It protects the culture.
+- The sputum would dry out :: Not in 15 minutes.
+- The NALC would turn into a dye that later disturbs the stain :: It does not.
+## Auramine 2+ | Kinyoun red rods | PCR *M. tuberculosis*, *rpoB* change
+What do you report by phone?
++ AFB seen, *M. tuberculosis* found by PCR, and rifampin resistance is likely :: The *rpoB* change means that the usual treatment may fail.
+~ AFB seen :: True, and the PCR says much more.
+- Only the culture result in six weeks :: He would infect others until then.
+- Nothing, because one positive sample out of three proves nothing :: One is enough to act.
+## Culture still running | Media LJ and broth | Weeks 6 to 8
+Why is the culture still needed?
++ For the full susceptibility test, and to follow the treatment :: PCR also finds dead organisms.
+~ To confirm the PCR :: Yes, and above all for the drugs.
+- It is not needed any more :: It is.
+- To find out if the patient also has a fungus that looks the same :: That needs other media.
+## end
+Stain fast, PCR faster, culture for the drugs. And open the tube only in the cabinet.
+
+# travel | Fever every other day | para | medium
+> A 31-year-old came back from West Africa twelve days ago. She has a high fever and a headache.
+## Temp 40.1 °C | Hgb 10.2 | Platelets 68 | Request malaria
+Which smears do you make?
++ Thick and thin, from fresh EDTA blood, right away :: The thick one finds it, and the thin one names it.
+~ A thin smear :: It shows the species, but misses low numbers.
+- A thick smear on the next day, when the fever is back :: Never wait. Repeat every 12 to 24 hours if it is negative.
+- A smear from the buffy coat of a citrate tube :: Not the standard.
+## Thin small rings, often two in a cell | Edge "appliqué" forms | Cells not enlarged
+Which species is it?
++ *P. falciparum* :: Many fine rings, two dots, no large cells.
+~ *Plasmodium*, species open :: Better than a wrong name. But these signs are typical.
+- *P. vivax* :: Its host cells are large, with Schüffner dots.
+- *Babesia*, because the rings are so small :: Think of it after a tick bite in the Northeast.
+## Count 84 infected of 1,000 red cells | Report % | Doctor on the phone
+What is the parasitemia?
++ 8.4%: severe. Phone it now :: Over 5% is one of the signs of severe malaria.
+~ 8.4% :: Right. And it must be phoned.
+- 0.84% :: Divide by 1,000 and multiply by 100.
+- 84%, which means that almost all of her red cells are infected :: She would not be alive.
+## Next-day 2.1% | Treatment artesunate | Rings fewer
+Why do you count again each day?
++ To see if the drug works :: The number should fall quickly.
+~ To complete the record :: Also, but it guides the doctor.
+- To find a second species :: It can happen, but this is not the main reason.
+- Because the first smear loses its color after a day and cannot be kept :: Slides keep for years.
+## end
+A fever after a trip to the tropics is malaria until the smears say no. *Falciparum* is an emergency, and the percentage guides the treatment.

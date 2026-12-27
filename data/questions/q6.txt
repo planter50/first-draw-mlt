@@ -1,0 +1,286 @@
+@abo
+
+bb1 Which antibodies are present in the plasma of a type A patient?
+= Anti-B
+- Anti-A
+- Anti-A and anti-B
+- Neither
+: The ABO antibodies are naturally occurring and are made against whatever antigen the person lacks. This is why ABO is the only system with a reverse type.
+
+bb2 Anti-A 4+, anti-B 0, A1 cells 0, B cells 4+. What is the type?
+= A
+- B
+- O
+- AB
+: The forward type shows the A antigen, and the reverse shows anti-B. The two sides agree.
+
+bb2 Anti-A 0, anti-B 0, A1 cells 4+, B cells 4+. What is the type?
+= O
+- A
+- B
+- AB
+: Group O has no A or B antigen and makes both antibodies. It also makes an IgG anti-A,B that can cross the placenta.
+
+bb3 Anti-A 4+, anti-B 0, A1 cells 2+, B cells 4+. What is this, and what do you do?
+= A2 with anti-A1: test with *Dolichos biflorus*
+- A1 with a weak anti-B: test again tomorrow
+- O with a strong anti-B: test with anti-H
+- AB with a missing B: test with monoclonal anti-B
+: About 1 to 8% of A2 people make anti-A1, which reacts with A1 cells in the reverse type.
+
+bb2 An 80-year-old's forward type is clear but the reverse shows only weak reactions. What is the likely reason?
+= Antibodies get weaker with age
+- The sample is hemolyzed
+- The patient has an autoantibody
+- The patient is a subgroup of A
+: Newborns show the same thing for the opposite reason: they have not started making their own antibodies yet.
+
+bb2 A newborn's reverse type shows no antibodies at all. What does that mean?
+= Newborns do not make ABO antibodies yet
+- The baby must have the blood type AB
+- The sample was drawn from the mother
+- The baby has a severe immune deficiency
+: Any antibody present is the mother's, crossed over. Reverse typing is not done on babies under four months old.
+
+bb2 Which ABO type is the universal red cell donor, and which is the universal plasma donor?
+= O for red cells, and AB for plasma
+- AB for red cells, and O for plasma
+- O for both
+- AB for both
+: Red cells must lack the antigen; plasma must lack the antibody. So the two run in opposite directions.
+
+bb2 A type B patient needs plasma. Which types may be given?
+= B or AB
+- B or O
+- O only
+- Any type
+: Type O plasma holds anti-A and anti-B, which would attack the patient's own B cells.
+
+bb3 Which antigens are missing in the Bombay phenotype, and what does that mean for a transfusion?
+= A, B and H, so only Bombay blood is safe
+- B alone, so only type A blood is safe
+- A alone, so only type B blood is safe
+- H alone, so any type O blood is safe
+: A Bombay patient types as O but is incompatible with every ordinary O unit, because O cells carry plenty of H.
+
+@rh
+
+bb2 Which Rh antigen is the most likely to cause an antibody if a patient is exposed to it?
+= D
+- C
+- E
+- e
+: About 80% of D negative people who see D positive blood will make anti-D. That is why Rh is matched along with ABO.
+
+bb2 What does the haplotype R1 carry?
+= D, C and e
+- D, c and E
+- D, c and e
+- C and e, with no D
+: R means D is present. The subscript 1 or a single prime means C, and 2 or a double prime means E.
+
+bb2 A donor unit types D negative at immediate spin. What must be done before it is labeled D negative?
+= A weak D test
+- Nothing more
+- A full antibody screen
+- An antigen typing for C and E
+: Donors must be weak D tested, so a weakly D positive unit is not given to a D negative patient. Patients need no weak D test.
+
+bb2 Which antibody is second only to anti-D in how readily it is formed, and is unaffected by enzymes?
+= Anti-K
+- Anti-Fy(a)
+- Anti-Le(a)
+- Anti-M
+: Kell antigens survive enzyme treatment, while Duffy and MNS do not.
+
+bb2 Most Rh antibodies are IgG. When do they react best?
+= At 37 °C and with antiglobulin
+- At room temperature, right away
+- At 4 °C, after thirty minutes
+- Only after treatment with acid
+: Being IgG, they cross the placenta and can cause hemolytic disease of the newborn.
+
+bb3 A newborn of a D negative mother types weak D. What does the mother need?
+= RhIG, because the baby counts as D positive
+- Nothing, because weak D is not D positive
+- A transfusion
+- A second antibody screen only
+: Weak D cells can still provoke anti-D. Treat the baby as D positive for the mother's sake.
+
+@bgs
+
+bb2 Which antibody fades away between transfusions and then causes a delayed reaction?
+= Anti-Jk(a)
+- Anti-K
+- Anti-Le(a)
+- Anti-M
+: Kidd antibodies drop below detection and then come roaring back on a second exposure, often five to ten days later.
+
+bb2 Which antigens are missing in many people of West African descent, and what does that protect against?
+= Fy(a) and Fy(b), against *Plasmodium vivax*
+- K and k, against *Plasmodium falciparum*
+- Jk(a) and Jk(b), against infection with *Babesia*
+- M and N, against *Plasmodium malariae*
+: The Duffy antigen is the door that *Plasmodium vivax* uses to get into the red cell.
+
+bb2 What do ficin and papain do to Duffy and MNS antigens?
+= Destroy them
+- Make them stronger
+- Leave them unchanged
+- Destroy only the Duffy ones
+: Enzymes strengthen Rh, Kidd, Lewis, I and P1, and leave Kell alone. This makes an enzyme panel a useful way to separate a mixture of antibodies.
+
+bb2 A cold-reacting antibody is neutralized by saliva from a secretor. Which one is it?
+= Anti-Le(a)
+- Anti-I
+- Anti-M
+- Anti-P1
+: Lewis antigens are made in the tissues and float in the plasma, so soluble antigen can soak the antibody up.
+
+bb2 An antibody clumps all adult cells in the cold after an attack of pneumonia. Which antibody, and which organism?
+= Anti-I, after *Mycoplasma pneumoniae*
+- Anti-i, after infectious mononucleosis
+- Anti-P, after syphilis
+- Anti-M, after a urinary infection
+: Anti-i goes with infectious mononucleosis, and cord cells carry i rather than I.
+
+bb3 An antibody reacts more strongly with a cell from a homozygous donor than a heterozygous one. What is this called, and which system does not show it?
+= Dosage, which Kell does not show
+- Dosage, which Kidd does not show
+- Prozone, which Rh does not show
+- Neutralization, which Lewis does not show
+: Dosage matters because a weak antibody can be missed on a screen cell that is heterozygous.
+
+@absc
+
+bb2 The antibody screen is negative and the patient has no history of antibodies. Which crossmatch is enough?
+= An immediate spin or electronic crossmatch
+- A full antiglobulin crossmatch
+- No crossmatch at all
+- A crossmatch with enzyme-treated cells
+: An electronic crossmatch needs two concordant ABO types on record and a computer system that checks them.
+
+bb3 All three screen cells react at every phase and the autocontrol is positive. What should you think of?
+= A warm autoantibody
+- A single alloantibody
+- A cold autoantibody
+- A technical error only
+: An adsorption is needed to look for alloantibodies hiding underneath, which is what really matters for transfusion.
+
+bb3 One screen cell reacts at the antiglobulin phase only, and the autocontrol is negative. What do you do next?
+= Run an antibody identification panel
+- Issue blood with an immediate spin crossmatch
+- Repeat the screen with the same cells
+- Report that no antibody is present
+: A single reacting cell with a negative autocontrol is the picture of one alloantibody.
+
+bb3 How many cells must react and how many must not before an antibody can be named with confidence?
+= Three that react and three that do not
+- Two that react and two that do not
+- One that reacts, and no others at all
+- Five that react, and no negatives needed
+: This is the rule of three. Below it, the pattern could be chance.
+
+bb3 A crossmatch is incompatible but the antibody screen is negative. What is the likely cause?
+= An antibody to a rare antigen on the donor cell
+- An antibody to an antigen that everybody has
+- A reagent red cell that was used after its date
+- A cold autoantibody that reacts with every cell
+: The screen cells happen not to carry that antigen, so only the donor cell shows it.
+
+bb2 On a panel, a cell positive for K does not react. What may you conclude?
+= Anti-K can be ruled out
+- Anti-K must be the antibody
+- Nothing can be concluded from one cell
+- The panel must be repeated
+: A non-reacting cell rules out every antigen it carries. That is the whole method of ruling out.
+
+@xm
+
+bb2 A type O patient needs red cells. Which units may be given?
+= Type O only
+- O or A
+- Any type
+- O or AB
+: The patient has anti-A and anti-B, so any A or B cells would be destroyed.
+
+bb3 A patient with anti-K needs 2 units, and about 91% of donors are K negative. About how many units must be screened?
+= 3
+- 2
+- 10
+- 22
+: 2 ÷ 0.91 = 2.2, rounded up. With a rarer antigen such as Jk(a), where only 23% are negative, 2 units would need 9 screened.
+
+bb2 How long is a crossmatch sample good for in a patient transfused last week?
+= Three days
+- Seven days
+- Two weeks
+- One month
+: Pregnancy within the last three months counts the same way. A new exposure can raise a new antibody quickly.
+
+bb2 A unit has been out of the refrigerator for 45 minutes and the transfusion was cancelled. What happens to it?
+= It cannot be returned to stock
+- It can be returned if it still feels cold
+- It can be returned within an hour
+- It must be discarded only if the bag was spiked
+: Thirty minutes is the limit in most services. Temperature indicators on the bag are used where they are available.
+
+bb2 Which fluid may run in the same line as red cells?
+= Normal saline
+- Ringer's lactate
+- 5% dextrose in water
+- Half-normal saline with potassium
+: Calcium in Ringer's lactate can start a clot, and dextrose makes the cells swell and burst.
+
+bb2 Put the steps of issuing blood in order.
++ Check the order and the patient's history in the record
++ Confirm the ABO and Rh type on the current sample
++ Run the antibody screen
++ Select the unit and perform the crossmatch
++ Label the unit with the patient's identification
++ Two people check the unit against the patient at the bedside
+: The bedside check catches the error that kills: the right unit given to the wrong person.
+
+@dat
+
+bb2 A newborn of a type O mother has jaundice. Which test is run on the baby's cells, and what does it look for?
+= A direct antiglobulin test, looking for antibody already attached
+- An indirect antiglobulin test, looking for antibody in the plasma
+- An antibody screen on the baby
+- A reverse type on the baby
+: In ABO disease the DAT is often only weakly positive, because there are few A or B sites on a newborn's cells.
+
+bb2 Which test uses the antiglobulin phase to look for antibody in the plasma?
+= The indirect antiglobulin test
+- The direct antiglobulin test
+- The immediate spin crossmatch
+- A reverse type
+: The antibody screen, the panel and the antiglobulin crossmatch are all indirect tests.
+
+bb2 Why must check cells be added to every negative antiglobulin test?
+= To prove that active antiglobulin was in the tube
+- To prove that the centrifuge ran at the right speed
+- To confirm the ABO type of the patient once more
+- To show that the saline had the right pH that day
+: If the check cells fail to react, the test is invalid and must be repeated, however convincing the negative looked.
+
+bb2 A DAT is positive with anti-IgG and negative with anti-C3. What does that suggest?
+= A warm autoantibody
+- A cold autoantibody
+- Cold agglutinin disease
+- A normal result
+: A cold autoantibody usually gives complement only, because the IgM comes off as the sample warms.
+
+bb3 What is an eluate used for?
+= To free the antibody from red cells and name it
+- To remove complement from the patient's plasma
+- To wash loose antibody away before a DAT is done
+- To neutralize an antibody with soluble antigen
+: After a transfusion reaction or in autoimmune hemolysis, the eluate tells you what is actually bound to the cells.
+
+bb2 Sort each test or finding into what it belongs to.
+[The direct antiglobulin test] Hemolytic disease of the newborn|A suspected transfusion reaction|Autoimmune hemolysis
+[The indirect antiglobulin test] The antibody screen|An identification panel|The antiglobulin crossmatch
+[Enzymes strengthen] Rh|Kidd|Lewis|P1
+[Enzymes destroy] Duffy|MNS
+: Direct means already on the cell; indirect means still in the plasma.

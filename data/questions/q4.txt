@@ -1,0 +1,271 @@
+@carb
+
+ch1 Which fasting glucose, found twice, means diabetes?
+= 126 mg/dL or more
+- 100 mg/dL or more
+- 140 mg/dL or more
+- 200 mg/dL or more
+: 100 to 125 is prediabetes, and 70 to 99 is normal. A random glucose of 200 or more with symptoms also counts.
+
+ch2 Which HbA1c means diabetes?
+= 6.5% or more
+- 5.7% or more
+- 7.0% or more
+- 8.0% or more
+: 5.7 to 6.4% is prediabetes. Treatment usually aims below 7%.
+
+ch2 Why is HbA1c unreliable in sickle cell disease, and what is used instead?
+= The red cells do not live long enough, so fructosamine is used
+- The method cannot read it, so a glucose tolerance test is used
+- The hemoglobin interferes with the glucose, so C-peptide is used
+- It is perfectly reliable
+: Anything that shortens red cell life lowers the HbA1c falsely. Fructosamine reflects the last two to three weeks.
+
+ch2 A glucose sample sits unspun at room temperature for five hours. What happens, and which tube prevents it?
+= Glucose falls 5 to 7% an hour, and a gray tube prevents it
+- Glucose rises 5 to 7% an hour, and a green tube prevents it
+- Glucose does not change as long as the tube stays closed
+- Glucose falls 1% an hour, and a lavender tube prevents it
+: The cells go on using the glucose. Fluoride blocks the enzyme that starts glycolysis.
+
+ch2 Which test best separates type 1 from type 2 diabetes?
+= C-peptide
+- Fasting glucose
+- Hemoglobin A1c
+- Fructosamine
+: C-peptide is made in equal amounts with insulin, so it shows how much insulin the patient makes themselves. It is low or absent in type 1.
+
+ch2 A patient collapses with a glucose of 32 mg/dL. What do you do with the result?
+= Phone it at once, with read-back
+- Report it in the computer only
+- Repeat it three times beforehand
+- Wait for the next planned run
+: A glucose this low is critical in every laboratory. Act, then document.
+
+ch3 At two hours into a 75 g glucose tolerance test the value is 162 mg/dL. What does that mean?
+= Impaired glucose tolerance, which is prediabetes
+- Normal
+- Diabetes
+- The test must be repeated because the value is between cutoffs
+: Under 140 is normal at two hours, 140 to 199 is impaired, and 200 or more means diabetes.
+
+@lipid
+
+ch2 Total cholesterol 220, HDL 40, triglycerides 150 mg/dL. What is the calculated LDL?
+= 150 mg/dL
+- 180 mg/dL
+- 30 mg/dL
+- 110 mg/dL
+: Total - HDL - (triglycerides ÷ 5) = 220 - 40 - 30.
+
+ch2 When may the Friedewald formula not be used?
+= When triglycerides are over 400 mg/dL
+- When the HDL is under 40
+- When the patient has not fasted at all
+- When the LDL is over 160
+: Above that level the VLDL cholesterol is no longer about a fifth of the triglyceride, so the LDL must be measured directly.
+
+ch1 Which lipoprotein carries cholesterol back to the liver?
+= HDL
+- LDL
+- VLDL
+- Chylomicrons
+: This is why a high HDL lowers risk. LDL carries cholesterol out to the tissues, where it can build up in artery walls.
+
+ch2 A serum left overnight at 4 °C has a creamy layer on top and clear fluid below. What does that mean?
+= Chylomicrons are present
+- VLDL is raised
+- The sample is hemolyzed
+- The sample is contaminated
+: Chylomicrons float. A cloudy layer below instead means VLDL.
+
+ch2 How long should a patient fast for a full lipid panel, and why?
+= Nine to twelve hours, because triglycerides rise after a meal
+- Four hours, because cholesterol rises after a meal
+- Not at all: fasting changes nothing
+- Twenty-four hours, because HDL falls after a meal
+: Total cholesterol and HDL barely change with food. The triglyceride, and therefore the calculated LDL, do.
+
+@prot
+
+ch2 Electrophoresis shows a tall narrow spike in the gamma region. What is it, and what comes next?
+= A monoclonal protein, confirmed by immunofixation
+- Chronic inflammation, needing no further test
+- Nephrotic syndrome, needing a urine protein
+- A normal pattern
+: Immunofixation names the heavy and light chain. Then look for myeloma: bone pain, anemia, calcium and kidney failure.
+
+ch2 Albumin is low, the globulins are high, and the beta and gamma bands run together as a bridge. What is this?
+= Cirrhosis
+- Myeloma
+- Nephrotic syndrome
+- Acute inflammation
+: The bridge is IgA. A failing liver makes less albumin and more globulin.
+
+ch2 Total protein 8.4 g/dL with an albumin of 2.6 g/dL. What is the globulin, and is the A/G ratio normal?
+= 5.8 g/dL, and the ratio is reversed
+- 11.0 g/dL, and the ratio is normal
+- 5.8 g/dL, and the ratio is normal
+- 2.6 g/dL, and the ratio is reversed
+: Globulin = total - albumin. Normally albumin is the larger of the two, so a ratio under 1 is abnormal.
+
+ch2 Which protein rises within hours of an injury or infection?
+= C-reactive protein
+- Albumin
+- Transferrin
+- Prealbumin
+: Albumin and prealbumin fall instead, which is why they are called negative acute phase reactants.
+
+ch2 Almost no alpha-1 band is seen on electrophoresis. What is missing, and what does it cause?
+= Alpha-1 antitrypsin, with lung and liver disease
+- Haptoglobin, with repeated bouts of hemolysis
+- Transferrin, with a severe microcytic anemia
+- Ceruloplasmin, with copper in liver and brain
+: Alpha-1 antitrypsin makes up almost the whole band, so when it is missing the band almost disappears.
+
+ch2 Which protein is low in Wilson disease?
+= Ceruloplasmin
+- Haptoglobin
+- Alpha-1 antitrypsin
+- Transferrin
+: Copper builds up in the liver, brain and eyes.
+
+@enz
+
+ch2 Which enzyme is the most specific for liver cells?
+= ALT
+- AST
+- Alkaline phosphatase
+- Lactate dehydrogenase
+: AST is also in heart and muscle, and LD is in almost everything.
+
+ch2 Alkaline phosphatase is raised and the GGT is normal in an older man with bone pain. Where is the enzyme coming from?
+= Bone
+- The liver
+- The bile ducts
+- The placenta
+: GGT rises with the liver and the bile ducts but not with bone, so it tells the two apart.
+
+ch2 AST is more than twice the ALT, with a high GGT. What does this suggest?
+= Alcoholic liver disease
+- Acute viral hepatitis
+- A blocked bile duct
+- A recent heart attack
+: Viral hepatitis usually has an ALT higher than the AST, and both in the hundreds or thousands.
+
+ch2 Which enzyme is the most specific for the pancreas, and how long does it stay up?
+= Lipase, which stays raised longer than amylase
+- Amylase, which stays raised longer than lipase
+- AST
+- Alkaline phosphatase
+: Amylase also comes from the salivary glands, so lipase is the better test, especially late.
+
+ch2 Why must a sample for enzymes not be hemolyzed?
+= Red cells are full of LD and AST
+- Hemolysis destroys LD and AST
+- Hemolysis makes the serum acid
+- Red cells take up LD and AST
+: LD is the most affected, because red cells hold more than a hundred times as much as the plasma.
+
+ch3 What does a coupled enzyme assay follow at 340 nm?
+= NADH appearing or disappearing
+- The color of a dye
+- Light given off by the reaction
+- The scatter of immune complexes
+: NADH absorbs at 340 nm and NAD does not, so the change in absorbance follows the reaction rate.
+
+ch2 An LD-1 that is higher than LD-2 is called a flipped pattern. What does it point to?
+= Heart or red cells
+- Liver or bile duct
+- Skeletal muscle
+- Lung or spleen
+: Red cells are rich in LD-1 too, so a hemolyzed sample copies a heart attack.
+
+@card
+
+ch2 Which cardiac marker is the most specific, and how long does it stay raised?
+= Troponin, for 7 to 14 days
+- CK-MB, for 7 to 14 days
+- Myoglobin, for 3 to 5 days
+- AST, for 1 to 2 days
+: Troponin I and T are found almost only in heart muscle, which is why they replaced everything else.
+
+ch2 Chest pain began one hour ago. Which marker rises first?
+= Myoglobin
+- Troponin
+- CK-MB
+- BNP
+: It is fast but not specific, because skeletal muscle holds it too. A negative myoglobin early is more useful than a positive one.
+
+ch2 A patient had a heart attack three days ago and now has new chest pain. Which marker helps most?
+= CK-MB, because it has already returned to normal
+- Troponin, because it is the most specific
+- Myoglobin, because it rises first
+- BNP, because it shows strain
+: Troponin is still up from the first event, so it cannot show a second one.
+
+ch2 A breathless patient has a BNP of 1,200 pg/mL. What does that suggest?
+= Heart failure
+- An asthma attack
+- A pneumonia
+- A normal heart
+: A low BNP is good at ruling heart failure out, which matters when the cause of breathlessness is unclear.
+
+ch2 Put the cardiac markers in the order in which they rise after a heart attack.
++ Myoglobin, within one to four hours
++ Troponin, within three to six hours
++ CK-MB, within four to eight hours
++ Troponin peaks at twelve to twenty-four hours
++ Troponin stays raised for seven to fourteen days
+: The timing decides which marker answers the question in front of you.
+
+@nitro
+
+ch2 BUN 56 mg/dL with a creatinine of 1.4 mg/dL. What does the ratio suggest?
+= A cause before the kidney, such as dehydration
+- A disease of the kidney itself, such as nephritis
+- A blockage after the kidney, such as a stone
+- A normal kidney, with a diet low in protein
+: 56 ÷ 1.4 = 40. Over 20 points to a pre-renal cause, and 10 to 20 with both raised points at the kidney.
+
+ch2 Why is creatinine a better marker of kidney function than urea?
+= It is made at a steady rate from muscle
+- It is measured with a more precise method
+- It is removed by the tubules alone
+- It rises hours before urea does
+: Urea rises with a high protein diet, bleeding into the gut, steroids and dehydration.
+
+ch3 Urine creatinine 120 mg/dL, volume 1,440 mL in 24 hours, serum creatinine 1.5 mg/dL. What is the clearance?
+= 80 mL/min
+- 115 mL/min
+- 8 mL/min
+- 1,152 mL/min
+: U × V ÷ P with the volume as mL per minute: 120 × 1 ÷ 1.5. A 24-hour collection is exactly 1,440 minutes.
+
+ch2 Which marker of kidney function is not affected by muscle mass?
+= Cystatin C
+- Creatinine
+- Urea
+- Uric acid
+: It is useful in very muscular or very frail patients, where creatinine misleads.
+
+ch2 What is the earliest laboratory sign of diabetic kidney disease?
+= Small amounts of albumin in the urine
+- A creatinine that rises in the blood
+- An eGFR that falls under 60
+- Waxy casts in the urine sediment
+: The dipstick protein pad misses these small amounts, so a specific albumin test is needed.
+
+ch2 A patient brings in a 24-hour urine collection and says they threw away the last sample by mistake. What do you do?
+= Reject it and explain how to collect again
+- Run it and add a comment
+- Scale the result up
+- Run it only for creatinine
+: The first void is discarded and the last one is kept. A missed collection makes the result meaningless.
+
+ch2 Uric acid is high in a patient with a painful big toe. Which crystal would the joint fluid show, and how does it look under polarized light?
+= Monosodium urate: needles that are yellow when parallel to the slow axis
+- Calcium pyrophosphate: rhomboids that are blue when parallel
+- Cholesterol: flat plates
+- Cystine: hexagons
+: Strongly negative birefringence. Uric acid can be normal during an attack, so the crystal is the proof.

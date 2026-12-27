@@ -1,0 +1,282 @@
+# bili | Bilirubin and liver
+> Yellow skin has three causes. Two kinds of bilirubin and one urine strip tell them apart.
+## From heme to stool
+[order] The way of bilirubin
+Red cells are broken down in the spleen
+Heme becomes unconjugated bilirubin
+Albumin carries it to the liver
+The liver conjugates it (UDP-glucuronyl transferase)
+Bile takes it to the bowel
+Bacteria turn it into urobilinogen
+: Conjugated (direct) bilirubin is water-soluble. Only this kind can appear in **urine**.
+| | Unconjugated | Conjugated |
+| **Also called** | **Indirect** | **Direct** |
+| **Soluble in water** | No | **Yes** |
+| **In urine** | Never | Yes, if high |
+| **Needs an accelerator** (caffeine, methanol) | **Yes** | No |
+| **Danger** | **Kernicterus** in newborns | |
+**Indirect = total - direct.** Normal total: **0.2 to 1.2 mg/dL**.
+## Three kinds of jaundice
+| Kind | Total | Direct | Urine bilirubin | Urine urobilinogen |
+| **Before the liver** (hemolysis) | High | Normal | **Negative** | **High** |
+| **In the liver** (hepatitis) | High | High | Positive | Normal or high |
+| **After the liver** (blocked duct) | High | **High** | **Positive** | **Absent**, pale stool |
+[widget:bilipick]
+## Methods
+**Jendrassik-Grof** and **Evelyn-Malloy:** bilirubin with **diazotized sulfanilic acid** gives azobilirubin. Protect the sample from **light**, which can destroy up to half of it within an hour. Hemolysis lowers the result.
+## Inherited
+| Name | Problem | Bilirubin |
+| **Gilbert** | Mild enzyme lack. Harmless | Indirect, a little |
+| **Crigler-Najjar** | Enzyme missing. Severe | Indirect, very high |
+| **Dubin-Johnson, Rotor** | Cannot be sent out | **Direct** |
+**Newborns:** the enzyme is not ready, and many red cells die. Over about 18 to 20 mg/dL it can harm the brain. Light therapy helps.
+## The liver panel
+ALT and AST show **injury**. ALP and GGT show **bile flow**. **Albumin and PT** show how well the liver **works**.
+! In a failing liver, the enzymes can be **normal**, because few cells are left. Albumin is low, and PT is long.
+## Porphyrins
+Heme is built step by step. If an enzyme is missing, products pile up. **Acute intermittent porphyria:** belly pain, **PBG** and ALA in urine, which turns dark in the light. **Porphyria cutanea tarda:** blisters. **Lead:** ALA and zinc protoporphyrin.
+~ Newborn bilirubin tubes travel in foil. If one comes in bare on a sunny day, the result is too low.
+?q Total bilirubin 8.4, direct 7.6. Urine bilirubin is positive, and urobilinogen is absent. What is it?
+= A blocked bile duct
+* Hemolysis
+* Gilbert syndrome
+* Newborn jaundice
+: Mostly direct, and nothing reaches the bowel.
+
+# lytes | Electrolytes and osmolality
+> Four ions, one gap, and a potassium that is often the tube's fault.
+## The four
+| Ion | Normal | Where |
+| **Sodium** | 136 to 145 mmol/L | Outside the cells. Main partner of water |
+| **Potassium** | 3.5 to 5.1 | **Inside** the cells. Heart rhythm |
+| **Chloride** | 98 to 107 | Follows sodium |
+| **Bicarbonate** (total CO2) | 22 to 29 | Buffer |
+**Critical:** potassium under **2.8** or over **6.2** or so, and sodium under 120 or over 160. Call at once.
+## Sodium
+**High:** water loss, **diabetes insipidus**. **Low:** SIADH, diuretics, vomiting, heart failure.
+**ADH** saves **water**. **Aldosterone** saves **sodium** and throws out **potassium**.
+**False low sodium:** milky serum or very high protein with indirect ISE. High **glucose** pulls water out of cells and truly lowers sodium: about 1.6 for every 100 mg/dL.
+## Potassium
+**High:** kidney failure, acidosis, Addison disease, crushed muscle. **Low:** diuretics, vomiting, diarrhea, **insulin**, alkalosis.
+!! **False high potassium:** hemolysis, long tourniquet, fist pumping, old unspun or **refrigerated** blood, EDTA, very many platelets or white cells.
+[widget:kpick]
+## Anion gap
+**Na - (Cl + HCO3)** = **7 to 16** (without potassium).
+High gap acidosis: **MUDPILES**: methanol, uremia, diabetic ketoacidosis, propylene glycol, iron or isoniazid, lactic acid, ethylene glycol, salicylates.
+**Normal** gap acidosis: diarrhea, kidney tubule disease. Chloride is high.
+A **low** gap: low albumin, myeloma, or a lab error.
+[widget:gapcalc]
+## Osmolality
+**Calculated: 2 × Na + glucose ÷ 18 + BUN ÷ 2.8.** Normal **275 to 295 mOsm/kg**. Measured by **freezing point** depression.
+**Osmolal gap** = measured - calculated. Over **10** means that something else is there: **alcohols**.
+! Vapor pressure osmometers **miss alcohols**, because they evaporate. Use freezing point.
+## Methods and sweat
+Na, K and Cl: **ion-selective electrodes**. Sodium: glass. Potassium: **valinomycin**. **Sweat chloride** over **60** mmol/L: **cystic fibrosis**.
+[sort] SIADH or diabetes insipidus?
+SIADH: Low serum sodium | Concentrated urine
+Diabetes insipidus: High serum sodium | Very dilute urine
+: Too much ADH keeps water. Too little loses it.
+~ Potassium 6.8 with pink serum: do not report it as real. Say "hemolyzed" and ask for a new sample.
+?q Na 140, Cl 100, HCO3 10. What is the anion gap, and what does it mean?
+= 30, high: acids are present
+* 30, normal
+* 50, high: too much chloride
+* 10, normal
+: 140 - 110 = 30. Think of ketones, lactic acid, kidney failure or poison.
+
+# gas | Blood gases
+> Three numbers and two questions: which way is the pH, and who is to blame?
+## Normal (arterial)
+| Test | Normal |
+| **pH** | 7.35 to 7.45 |
+| **pCO2** | 35 to 45 mmHg |
+| **HCO3** | 22 to 26 mmol/L |
+| **pO2** | 80 to 100 mmHg |
+**Lungs** control CO2 (an acid) within minutes. **Kidneys** control bicarbonate (a base) over days.
+**Henderson-Hasselbalch:** pH = 6.1 + log (HCO3 ÷ (0.03 × pCO2)). The normal ratio of bicarbonate to carbonic acid is **20 to 1**.
+## Read it in three steps
+1. **pH:** under 7.35 is acid, over 7.45 is alkaline.
+2. **Who fits?** If **pCO2** explains it, it is **respiratory**. If **HCO3** explains it, it is **metabolic**.
+3. **Is the other one helping?** Then it is compensated: partly if the pH is still off, and fully if it is normal.
+| Disorder | pH | First change | Helper |
+| **Respiratory acidosis** | Low | pCO2 **up** | HCO3 up |
+| **Respiratory alkalosis** | High | pCO2 **down** | HCO3 down |
+| **Metabolic acidosis** | Low | HCO3 **down** | pCO2 down |
+| **Metabolic alkalosis** | High | HCO3 **up** | pCO2 up |
+! **ROME:** **R**espiratory **O**pposite (pH and pCO2 go opposite ways), **M**etabolic **E**qual (pH and HCO3 go the same way).
+[widget:abg]
+[sort] What causes it?
+Respiratory acidosis: COPD | Too much opioid
+Respiratory alkalosis: Panic and fast breathing
+Metabolic acidosis: Diabetic ketoacidosis | Diarrhea
+Metabolic alkalosis: Vomiting
+: Slow breathing keeps CO2. Vomiting loses acid.
+## The sample
+**Heparin** syringe, no air, on ice if it waits more than 30 minutes, and mix well.
+| Mistake | Effect |
+| **Air bubble** | pCO2 **down**, pH up, pO2 toward 150 |
+| **Waiting warm** | pO2 and pH **down**, pCO2 **up** (cells keep living) |
+| **Too much liquid heparin** | Diluted: pCO2 and HCO3 down |
+[widget:gaserror]
+## Electrodes
+**pH:** glass, against a reference electrode. **pCO2** (Severinghaus): a pH electrode behind a membrane. **pO2** (Clark): current. **HCO3** is **calculated**. **Co-oximetry** measures oxy-, carboxy- and methemoglobin.
+~ A pO2 of 140 on room air is not a healthy lung. It is an air bubble.
+?q pH 7.28, pCO2 62, HCO3 28. What is it?
+= Respiratory acidosis, partly compensated
+* Metabolic acidosis, partly compensated
+* Respiratory alkalosis
+* Metabolic alkalosis
+: Acid, and CO2 is high. Bicarbonate is rising to help.
+
+# miner | Calcium, iron and minerals
+> Small amounts, tight control, and a long list of ways to spoil the sample.
+## Calcium
+Total: **8.6 to 10.2 mg/dL**. Half is **ionized** (free and active), about 40% is bound to **albumin**.
+**Corrected calcium** = calcium + 0.8 × (4 - albumin). A low albumin lowers total calcium, and the ionized part stays normal.
+| Hormone | Calcium | Phosphorus |
+| **PTH** (parathyroid) | **Up** | **Down** |
+| **Vitamin D** | Up | Up |
+| **Calcitonin** (thyroid) | Down | Down |
+
+| Disease | Calcium | Phosphorus | PTH |
+| **Primary hyperparathyroidism** | **High** | Low | **High** |
+| **Hypoparathyroidism** | Low | High | **Low** |
+| **Cancer** | High | Varies | **Low** |
+| **Kidney failure** | Low | **High** | High |
+| **Vitamin D lack** | Low | Low | High |
+[widget:calcium]
+!! Ionized calcium: no air. If CO2 escapes, the pH rises, and ionized calcium **falls**. Never use EDTA, citrate or oxalate.
+Low calcium makes muscles cramp (tetany). High calcium: "stones, bones, groans."
+## Magnesium and phosphorus
+**Magnesium** 1.6 to 2.6 mg/dL. High when given for preeclampsia, low with alcohol. **Phosphorus** 2.5 to 4.5 mg/dL, higher in children. Both live **inside cells**: hemolysis raises them.
+## Iron
+Morning is highest. Iron travels on **transferrin** and is stored as **ferritin**.
+- **UIBC** = empty seats. **TIBC** = iron + UIBC.
+- **Saturation** = iron ÷ TIBC × 100.
+**Hemochromatosis:** saturation over **45 to 50%**, ferritin high, gene **HFE** (C282Y). Iron damages liver, heart and pancreas ("bronze diabetes").
+[widget:tibc]
+## Trace elements
+| Element | Clue |
+| **Copper** | **Wilson disease:** ceruloplasmin low, urine copper high, liver and brain |
+| **Zinc** | Lack: rash, slow healing, poor taste |
+| **Lead** | Children: whole blood in a special tube. **3.5 µg/dL** or more needs follow-up |
+Use **royal blue** tubes, which contain no metals.
+## Vitamins
+| Vitamin | Lack |
+| **A** | Night blindness |
+| **B1** (thiamine) | Beriberi, alcohol |
+| **B12, folate** | Large-cell anemia |
+| **C** | Scurvy |
+| **D** | Rickets. Measure **25-OH vitamin D** |
+| **K** | Bleeding, long PT |
+Fat-soluble: **A, D, E, K**.
+~ Calcium of 7.4 with an albumin of 2.0 corrects to 9.0. Check the albumin before anyone gives calcium.
+?q Calcium 12.1, phosphorus 2.0, PTH high. What is it?
+= Primary hyperparathyroidism
+* Hypoparathyroidism
+* Kidney failure
+* Vitamin D deficiency
+: Too much PTH takes calcium from bone and throws out phosphorus.
+
+# endo | Hormones
+> Every gland listens to a boss. Look at the boss and the gland together.
+## The chain of command
+**Hypothalamus → pituitary → gland.** When the gland makes enough, the pituitary becomes quiet: **negative feedback**.
+| Problem | Gland hormone | Pituitary hormone |
+| **Primary** (the gland) | High or low | **Opposite** |
+| **Secondary** (the pituitary) | High or low | **The same way** |
+## Thyroid
+Best first test: **TSH** (0.4 to 4.0 mIU/L or so).
+| State | TSH | Free T4 |
+| **Primary hypothyroid** (Hashimoto) | **High** | Low |
+| **Primary hyperthyroid** (Graves) | **Low** | High |
+| **Subclinical** | High or low | Normal |
+| **Secondary hypothyroid** | Low or normal | Low |
+Most T4 is bound to **TBG**. Pregnancy and estrogen raise TBG and **total** T4, but **free T4** stays normal. **T3** is the active one. Newborns are screened, because a lack harms the brain.
+[widget:thyroid]
+## Adrenal
+| Part | Hormone | Too much | Too little |
+| **Cortex** | **Cortisol** | **Cushing** | **Addison** |
+| **Cortex** | **Aldosterone** | **Conn:** high Na, low K | Low Na, high K |
+| **Medulla** | Epinephrine, norepinephrine | **Pheochromocytoma:** high blood pressure in attacks | |
+**Cortisol** is highest at about **8 a.m.** and lowest at midnight. In Cushing syndrome this rhythm is lost.
+- **Dexamethasone suppression:** a healthy pituitary goes quiet. No drop means Cushing.
+- **ACTH stimulation:** no rise means Addison.
+- **Pheochromocytoma:** plasma free **metanephrines**, urine VMA.
+[widget:adrenal]
+## Pituitary
+| Hormone | Too much | Too little |
+| **Growth hormone** | Giant, **acromegaly**. Measure **IGF-1** | Short |
+| **Prolactin** | Milk, no periods | |
+| **ADH** | SIADH | Diabetes insipidus |
+| **FSH, LH** | High after menopause or if the ovary fails | |
+Growth hormone comes in bursts, so one random value means little. It should **fall** after glucose.
+## Pregnancy
+**hCG** doubles about every 2 days, and peaks at 8 to 10 weeks. Too low for the date or slow to rise: ectopic pregnancy. Very high: twins or a **mole**. The test finds the **beta** chain, because the alpha chain is the same as in TSH, LH and FSH.
+Second trimester **quad screen:** AFP, hCG, unconjugated estriol, inhibin A. **Down syndrome:** AFP and estriol **low**, hCG and inhibin **high**.
+[sort] High or low TSH?
+High TSH: Hashimoto disease | Thyroid removed, no tablets
+Low TSH: Graves disease | Too many thyroid tablets
+: TSH works against the gland.
+~ Write the time on every cortisol tube. "14" is normal at 8 a.m. and far too high at midnight.
+?q TSH 0.01, free T4 high. What is it?
+= Primary hyperthyroidism
+* Primary hypothyroidism
+* Secondary hypothyroidism
+* Normal pregnancy
+: The gland makes too much, and the pituitary has gone quiet.
+
+# drug | Drugs and poisons
+> With some drugs, a little too much is a lot too much. Timing makes the number useful.
+## Peak and trough
+- **Trough:** just **before** the next dose. The lowest level.
+- **Peak:** after the dose. About 30 minutes after an IV dose ends, and 1 to 2 hours after a tablet.
+- **Steady state** is reached after about **5 half-lives**.
+[widget:tdm]
+Only the **free** part of a drug works. With low albumin, a normal total **phenytoin** can hide a toxic free level.
+| Drug | For | Watch |
+| **Digoxin** | Heart | Draw **8 hours** after the dose. Low potassium makes it more toxic |
+| **Phenytoin, carbamazepine, valproic acid** | Seizures | Free level if albumin is low |
+| **Lithium** | Bipolar disorder | 12 hours after the dose. **No lithium heparin tube** |
+| **Gentamicin, tobramycin, amikacin** | Infection | **Ears and kidneys**. Peak and trough |
+| **Vancomycin** | MRSA | Trough or AUC, kidneys |
+| **Tacrolimus, cyclosporine** | Transplant | **Whole blood** (EDTA) |
+| **Theophylline** | Asthma | Narrow range |
+| **Methotrexate** | Cancer | Leucovorin as rescue |
+Procainamide becomes **NAPA**, which also works. Primidone becomes **phenobarbital**.
+## Alcohols
+| Alcohol | Turns into | Danger |
+| **Ethanol** | Acetaldehyde, acetate | Legal limit 0.08% = 80 mg/dL |
+| **Methanol** | **Formic acid** | **Blindness** |
+| **Isopropanol** | **Acetone** | Ketones **without** acidosis |
+| **Ethylene glycol** (antifreeze) | **Oxalic acid** | Kidney failure, **oxalate crystals** |
+All raise the **osmolal gap**. Methanol and ethylene glycol also raise the **anion gap**.
+!! Clean the skin for an alcohol test **without** alcohol. Use benzalkonium or iodine-free soap, and keep the tube closed.
+[widget:toxpick]
+## Common poisons
+| Poison | Test | Antidote |
+| **Acetaminophen** | Level **4 hours or more** after. Rumack nomogram | N-acetylcysteine |
+| **Salicylate** | First fast breathing (alkalosis), then metabolic **acidosis** | Alkaline urine |
+| **Carbon monoxide** | **Co-oximetry**, cherry red | Oxygen |
+| **Lead** | Whole blood | Chelation |
+| **Cyanide** | Bitter almond, high lactate | Hydroxocobalamin |
+| **Organophosphate** | **Cholinesterase low** | Atropine |
+| **Arsenic, mercury** | Urine | Chelation |
+## Drugs of abuse
+**Screen** with an **immunoassay**, **confirm** with **GC-MS or LC-MS/MS**. Cocaine is found as **benzoylecgonine**, heroin as **6-MAM** and morphine, marijuana as **THC-COOH**.
+**Chain of custody:** every hand is written down. Check the urine for **temperature** (90 to 100 °F within 4 minutes), creatinine, pH and specific gravity, to find water or a substitute.
+[order] A drug test for a court
+Check the person's identity
+Collect and check the temperature
+Seal and sign in front of the person
+Screen by immunoassay
+Confirm by mass spectrometry
+Report and store
+: A screen alone is never enough for legal use.
+~ A drug level without the time of the last dose is only a number.
+?q A lithium level is ordered, and a green-top tube with lithium heparin arrives. What do you do?
+= Reject it and ask for a tube without lithium
+* Run it, and take 1.0 away
+* Run it as usual
+* Add EDTA
+: The tube itself contains lithium, so the result would be falsely high.
